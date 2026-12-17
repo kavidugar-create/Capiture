@@ -34,6 +34,8 @@ test('invited accounts keep independent saves, credentials, answers and sessions
     const fresh = await service.handle('login', { alias: 'sample_a', password })
     const signed = await session(fresh.cookie)
     assert.equal(signed.revision, 1)
+    // A save that lost a sync conflict must not stop the player from deleting the account.
+    await assert.rejects(service.handle('save', { revision: 0, storage: {} }, fresh.cookie, signed.tag), { status: 409 })
     await service.handle('delete', { password }, fresh.cookie, signed.tag)
     assert.equal((await session(fresh.cookie)).alias, null)
     assert.deepEqual(service.requests(), [])

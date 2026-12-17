@@ -26,10 +26,22 @@ export const eventDay = (ev: Pick<EventDef, 'role' | 'year' | 'date'>) => calend
 export const currentEventDef = (r: CampaignRun) => (r.index < r.positions.length ? getEvent(r.positions[r.index].eventId) : null)
 
 export const SUMMER_ROLES: Record<string, number> = { campus: 18000, local: 22000, skills: 16000, community: 18000 }
+/** Fortnightly summer pay in cents for a placement; null when content gives no usable amount (never NaN). */
+export function summerPayCents(placement: string, flagDollars: unknown): number | null {
+  if (Object.hasOwn(SUMMER_ROLES, placement)) return SUMMER_ROLES[placement]
+  const cents = typeof flagDollars === 'number' ? Math.round(flagDollars * 100) : NaN
+  return Number.isSafeInteger(cents) && cents >= 0 ? cents : null
+}
 const SUMMER_PAY: SeriesDates = { first: calendars.college.toDay(2, '06-15'), every: 14, last: calendars.college.toDay(2, '08-24') }
 const FEE_FLAGS = ['banking.fee_account', 'deposit_protection.fee_account']
 
-export const previewState = (r: CampaignRun): PreviewState => ({ accounts: r.accounts, lots: r.lots, prices: r.prices, brokerage: brokerageUnlocked(r) })
+export const previewState = (r: CampaignRun): PreviewState => ({
+  accounts: r.accounts,
+  lots: r.lots,
+  prices: r.prices,
+  brokerage: brokerageUnlocked(r),
+  arrears: { personal: arrearsTotal(r, 'personal'), business: arrearsTotal(r, 'business') },
+})
 
 /** Cash investing opens with the brokerage lesson (W218/B218/P218, C218 for college). */
 export function brokerageUnlocked(r: CampaignRun) {
@@ -500,7 +512,8 @@ export function chooseOption(ctx: Ctx, choiceId: string): Ctx {
     }
     if (ev.id === 'C225') {
       const placement = String(r.flags.summer_mode)
-      r.summerRoles.push({ role: placement, cents: SUMMER_ROLES[placement] ?? Number(r.flags.summer_pay) * 100, fromDay: SUMMER_PAY.first })
+      const cents = summerPayCents(placement, r.flags.summer_pay)
+      if (cents !== null) r.summerRoles.push({ role: placement, cents, fromDay: SUMMER_PAY.first })
     }
   }
   for (const t of choice.playstyles) r.tags[t] += 1

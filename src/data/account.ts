@@ -13,7 +13,7 @@ export const sampleAccount: PlayerAccount = {
   lessonsCompleted: 0,
   dailyChallenge: { topic: 'Budgeting Basics', answered: 0, total: 5, rewardCoins: 20 },
   nextCosmetic: { name: 'Graduation Cap', unlockLevel: 8 },
-  mastery: { topic: 'Lesson mastery', percent: 0 },
+  mastery: { topic: 'Lessons completed', percent: 0 },
   badges: [],
   accessories: ['Round Glasses', 'Teal Cap'],
   appearance: accountPreset,

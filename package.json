@@ -11,7 +11,8 @@
     "test": "node scripts/test.mjs",
     "local": "node server/local.mjs",
     "invite": "node server/local.mjs invite",
-    "test:accounts": "node --test server/accounts.check.mjs"
+    "test:accounts": "node --test server/accounts.check.mjs",
+    "content:report": "node scripts/content-report.mjs"
   },
   "dependencies": {
     "@fontsource/lilita-one": "^5.3.0",

@@ -58,15 +58,16 @@ export function ProgressSlots({ className = '' }: { className?: string }) {
         <SavingsGoalSlot />
         <ActivityCard
           accent="emerald"
-          ribbon={`${mastery.percent}% mastered`}
+          ribbon={`${mastery.percent}% done`}
           art={<Icon name="shield" className={art} />}
-          title={mastery.topic}
+          // Fixed label: older saves still store the previous topic text.
+          title="Lessons completed"
           action={mastered ? 'Review topic' : 'Continue learning'}
           done={mastered}
           onClick={go('learn')}
         >
-          <ProgressBar value={mastery.percent} max={100} fill="bg-cash-500" className="h-2.5 w-[80%]" label={`${mastery.topic} mastery`} />
-          Topic mastery
+          <ProgressBar value={mastery.percent} max={100} fill="bg-cash-500" className="h-2.5 w-[80%]" label="Lessons completed" />
+          Lesson explanations read
         </ActivityCard>
       </div>
     </section>

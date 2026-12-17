@@ -154,7 +154,7 @@ export function syncLives(state: GameState): GameState {
   const badges = [
     { count: 1, name: 'First Lesson' }, { count: 10, name: 'Study Regular' }, { count: lessons.length, name: 'Library Scholar' },
   ].filter(b => lessonsCompleted >= b.count).map(b => ({ id: 'lessons-' + b.count, name: b.name, description: b.count === 1 ? 'Completed a first lesson.' : 'Completed ' + b.count + ' lessons.' }))
-  return { ...state, lives, history, account: { ...account, fiCoins, lessonsCompleted, badges, mastery: { topic: 'Lesson mastery', percent } } }
+  return { ...state, lives, history, account: { ...account, fiCoins, lessonsCompleted, badges, mastery: { topic: 'Lessons completed', percent } } }
 }
 
 function runStep(ctx: engine.Ctx, s: CampaignOp): engine.Ctx {

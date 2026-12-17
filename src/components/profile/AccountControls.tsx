@@ -72,8 +72,10 @@ export function AccountControls() {
         restoreGuest(JSON.parse(await file.current.text()))
         location.reload()
       } else if (mode) {
-        if (mode === 'delete') await flushAccount()
+        // Deleting discards the save anyway, so a failed sync must never block it.
+        if (mode === 'delete') await flushAccount().catch(() => {})
         await request(mode, values)
+        if (mode === 'delete') allowExit()
         location.reload()
       }
     })
@@ -106,7 +108,7 @@ export function AccountControls() {
         {mode === 'register' && <><p>Invitations are for local testing. Use a nickname and a unique password. Keep the password somewhere safe.</p>
           <label>Invitation code<input className={input} name="invite" autoComplete="off" required /></label></>}
         {(mode === 'register' || mode === 'login') && <label>Account nickname<input className={input} name="alias" autoComplete="username" autoCapitalize="none" spellCheck={false} pattern="[a-z][a-z0-9_\-]{2,23}" required /></label>}
-        {mode === 'delete' && <p>This removes your account, saved game, first answers and active sessions from the account service. Download a copy first if you want to keep it.</p>}
+        {mode === 'delete' && <p>This removes your account, saved game, first answers and active sessions from the account service. Download a copy first if you want to keep it. If recent changes have not synced, deleting still works and those changes are discarded.</p>}
         {mode === 'clear' && <p>This removes Capiture’s game, tour, streak, league and recovery copies from this browser. Download a backup first if you want to keep playing later.</p>}
         {mode === 'restore' && <><p>This replaces this browser’s guest game with the game in your backup.</p><label>Guest backup<input className="mt-1 block max-w-full" type="file" accept=".json,application/json" onChange={e => { file.current = e.target.files?.[0] ?? null }} required /></label></>}
         {['login', 'register', 'delete'].includes(mode) && <label>Password<input className={input} name="password" type="password" minLength={12} maxLength={128} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} required /></label>}

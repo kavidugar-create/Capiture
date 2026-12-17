@@ -1,5 +1,5 @@
 import { ASSET_NAMES, formatUnits, quoteBuy, quoteSell, sellFifo, type Lot, type Prices } from './portfolio'
-import { ACCOUNT_NAMES } from './roles'
+import { ACCOUNT_NAMES, bucketOf, type Bucket } from './roles'
 import type { AccountId, ChoiceDef, MoneyOp } from './types'
 
 export function formatCents(cents: number, signed = false) {
@@ -17,6 +17,8 @@ export interface PreviewState {
   prices: Prices
   /** Cash investing is open (after the brokerage lesson). */
   brokerage: boolean
+  /** Unpaid costs per bucket: income settles these first, as the engine does. */
+  arrears?: Partial<Record<Bucket, number>>
 }
 
 export interface OpPreview {
@@ -34,6 +36,7 @@ export function previewChoice(b: PreviewState, choice: Pick<ChoiceDef, 'money'>)
   const bal: Partial<Record<AccountId, number>> = { ...b.accounts }
   const get = (a: AccountId) => bal[a] ?? 0
   const add = (a: AccountId, n: number) => (bal[a] = get(a) + n)
+  const owed: Partial<Record<Bucket, number>> = { ...b.arrears }
   let lots = b.lots
   const ops: OpPreview[] = []
   for (const op of choice.money) {
@@ -54,10 +57,15 @@ export function previewChoice(b: PreviewState, choice: Pick<ChoiceDef, 'money'>)
         }
         break
       }
-      case 'earn':
-        add(op.account, op.cents)
-        ops.push({ op, ok: true, amount: op.cents, text: `+${formatCents(op.cents)} to ${name(op.account)}` })
+      case 'earn': {
+        const bucket = bucketOf(op.account)
+        const settle = Math.min(op.cents, owed[bucket] ?? 0)
+        owed[bucket] = (owed[bucket] ?? 0) - settle
+        add(op.account, op.cents - settle)
+        const note = settle > 0 ? ` (${formatCents(settle)} goes to unpaid costs first)` : ''
+        ops.push({ op, ok: true, amount: op.cents, text: `+${formatCents(op.cents)} to ${name(op.account)}${note}` })
         break
+      }
       case 'schedule_income':
         ops.push({ op, ok: true, amount: op.cents, text: `+${formatCents(op.cents)} to ${name(op.account)} in ${op.afterDays} days (earned now, paid then)` })
         break
