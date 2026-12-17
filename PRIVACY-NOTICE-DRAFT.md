@@ -29,6 +29,16 @@ Like every website, the service that hosts the game ([hosting company]) gets bas
 
 Some lessons have "Learn more" links to government websites. Those sites only receive a visit if you click a link.
 
+## Cookies
+
+The public game does not use cookies, tracking pixels or advertising IDs. It uses your browser's storage only to save the game you are playing, so no cookie banner is shown. [Lawyer: confirm for the EU/UK if the game will be offered there.]
+
+## Our promises
+
+- We do not show ads, and we never sell or rent information.
+- We do not build profiles of players or use game data for anything except the game.
+- We keep information only as long as it is needed, then delete it (see `DATA-RETENTION-AND-SECURITY.md`).
+
 ## Keeping or deleting your progress
 
 - **Keep a copy:** Profile → Download backup. You can load it again with Restore backup.
@@ -41,7 +51,7 @@ Capiture is made for students, including children under 13. Because the game doe
 
 ## Schools and programs
 
-Teachers and programs can use Capiture without creating student accounts. [Lawyer: add anything schools typically need, for example a short statement for district privacy reviews.]
+Teachers and programs can use Capiture without creating student accounts. Because nothing about students reaches us, there is no student data for us to share, sell or delete. [Lawyer: add anything schools typically need, for example a short statement for district privacy reviews, and check state student-privacy laws such as California's SOPIPA.]
 
 ## If this changes
 

@@ -2,7 +2,7 @@
 
 Status key: **Done** = changed and checked in this repo. **Open** = still needs work. **Needs qualified review** = a question for a qualified adult, school administrator or lawyer. Nothing here is legal advice, and no item says what the law requires.
 
-Last updated: 2026-12-17.
+Last updated: 2026-12-17 (rules section added).
 
 ## Fixed in the first batch
 
@@ -14,6 +14,27 @@ Last updated: 2026-12-17.
 | "Lesson mastery" card renamed "Lessons completed" (it counts lesson explanations read, not correct answers) | Done |
 | `Start Capiture.command` no longer borrows Node from ChatGPT.app | Done |
 | `npm run content:report` prints reading level and repeated text (report only) | Done |
+
+## Fixed after the game review
+
+| Item | Status |
+|---|---|
+| First start: the welcome card now leads straight into play (the full profile and shop tour is in Profile → Replay Tutorial) | Done |
+| "Start this life" opens the first scene instead of returning to Home | Done |
+| Default nickname is "Player", not the game's name; old saves with the old default switch over | Done |
+| The game asks the browser to keep guest saves; Profile explains how saves can be lost; button renamed "Download backup" | Done |
+
+## Open from the game review
+
+| Item | Status |
+|---|---|
+| Lesson appears before the story in every scene; consider story first | Open (design decision) |
+| The grown-up stories repeat the same four choices in many scenes, and about 30 scenes per story are "practice on paper" with no effect | Open (writing work) |
+| No life matches a child's own age (allowance, first small job) | Open (design decision) |
+| Basketball Player, likely the favourite, unlocks last | Open (design decision) |
+| Progress can still be lost (Safari clears unused sites after about a week; shared school devices). Real fix needs accounts, which means collecting children's data | Open (needs a decision and qualified review) |
+| Hosting: GitHub Pages allows about 100 GB of traffic a month. A free host with no traffic cap (for example Cloudflare Pages) suits hundreds of thousands of players | Open (needs your account) |
+| No error reporting, so problems on players' devices are invisible. Adding it collects data | Open (decision) |
 
 ## Game and code
 
@@ -57,6 +78,27 @@ These are questions to bring to a qualified adult or lawyer, not answers. `PRIVA
 | Review and finish the public privacy notice in `PRIVACY-NOTICE-DRAFT.md` (fill in the organization, contact and host), then link it from the game | Draft written, needs qualified review |
 | Is the financial content accurate and clearly labeled as education, not financial advice? Have a qualified educator check the lessons | Needs qualified review |
 | Do the rival, streak and coin features count as engagement pressure that a school or parent would object to? | Needs qualified review |
+
+## Rules for a public children's learning game
+
+Researched 2026-12-17. These are pointers for a qualified reviewer, not legal advice.
+
+| Requirement | Where it comes from | What Capiture has | Status |
+|---|---|---|---|
+| Clear privacy notice for families | US COPPA (children under 13); UK Children's code; general privacy law | In-game Privacy & game data screen; `PRIVACY-NOTICE-DRAFT.md` | Draft ready; fill in operator and contact, review, then link it from the game |
+| Parent permission before collecting children's personal information | US COPPA | Guest game collects nothing on a server, so none is asked. Local account edition stores nicknames and passwords and does not ask parents | Needs qualified review before accounts are used with children |
+| Written data retention policy and written security program | Amended COPPA rule (compliance date April 22, 2026), for operators that collect children's data | `DATA-RETENTION-AND-SECURITY.md` | Draft ready; name an owner, set the account time limit, review |
+| No ads, no selling, no profiling of students; reasonable security; deletion | California SOPIPA and similar state student-privacy laws, for sites designed for K-12 use | No ads, analytics or selling in the code; promises written in the privacy notice draft | Done in code; needs qualified review |
+| Ways to see, download and delete data | COPPA parent rights; UK Children's code standard 15 | Profile: Download backup, Restore backup, Clear guest data; local accounts can delete themselves | Done |
+| High privacy by default, collect as little as possible | UK Children's code (if the game is offered in the UK) | Guest play by default, optional nickname, no real names asked | Done; confirm whether you will offer it outside the US |
+| Cookie consent banner | EU/UK ePrivacy rules | Not needed today: no cookies or tracking, storage only saves the game the player asked for | Done; recheck if analytics are ever added |
+| Terms of use, including "not financial advice" | General practice; protects the organization | `TERMS-OF-USE-DRAFT.md`; in-game note now says "This is not financial advice" | Draft ready, needs review |
+| Accessibility (WCAG 2.1 AA) | ADA Title II for public schools (deadline extended to April 26, 2027 for larger entities); schools often ask for a VPAT | `ACCESSIBILITY-STATEMENT-DRAFT.md`; keyboard dialogs, reduce-motion support, long timer option | Open: needs an accessibility audit before the statement is published |
+| Named operator and contact | Every notice above | Not set | Open: choose who runs Capiture and how families reach you |
+| Rights to the art, name and code | Copyright and trademark | Font and library credits in `licenses.txt`; art owner unknown; no LICENSE file; name not checked | Needs qualified review (see Ownership and licensing) |
+| App store rules (only if you ship to the Apple or Google stores) | Apple Kids category; Google Families policy | Not applicable to the website | Recheck if you make a store app |
+
+Sources: FTC amended COPPA rule (Federal Register, April 22, 2025); DOJ ADA Title II extension (Federal Register, April 20, 2026); California SOPIPA (Bus. & Prof. Code §§ 22584–22585); UK ICO Age Appropriate Design Code; UK ICO guidance on storage and access technologies.
 
 ## Before each release
 
