@@ -23,7 +23,7 @@ Last updated: 2026-12-17.
 | Unpaid bills have no fee or interest. Decision: keep it that way, and the text now says plainly what is still owed and that real late bills can add fees | Done |
 | `#/showcase` art sheet now opens only in local development | Done |
 | Lessons and quizzes rewritten in easier words and sorted into Level 1 Starter, Level 2 Builder and Level 3 Expert (lesson median about grade 3.3, was 8.7; quizzes about grade 1.3, was 5.9). A qualified educator should still read them | Done (needs educator review) |
-| Story scenes in the Adult, Business and Athlete packs are still at about grade 11–13 (see `npm run content:report`) | Open |
+| Story scenes in the Adult, Business and Athlete packs rewritten in plain words (scene median about grade 7–8.5, buttons about grade 2). College pack kept as written; 14 lowercase names fixed | Done, needs educator review |
 | Adult, Business and Athlete packs reuse about 76–80 reasons across 280 choices, and every outcome ends with the same sentence | Open |
 | Daily Challenge now pays 10 FiCoins per correct answer (was 20); coins already earned are kept. It still follows the device clock | Done |
 | Streak, rival with a head start, and 60-second timer: check they suit young players (a 10-minute option exists) | Open (design decision) |

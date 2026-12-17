@@ -1044,7 +1044,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Apply opportunity cost to social spending.",
-      "scenario": "{collegeName}, sam waves you over at the club fair. A photography club charges $20, a board-game group is free, and a volunteer group is looking for help setting up its table.",
+      "scenario": "{collegeName}, Sam waves you over at the club fair. A photography club charges $20, a board-game group is free, and a volunteer group is looking for help setting up its table.",
       "choices": [
         {
           "label": "Join photography for $20.",
@@ -1161,7 +1161,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Balance paid and free experiences against a spending plan.",
-      "scenario": "{collegeName}, sam has found a $30 concert, and Alex suggests free games downstairs. Morgan offers an extra shift, while you could also use the evening to finish an assigned reading.",
+      "scenario": "{collegeName}, Sam has found a $30 concert, and Alex suggests free games downstairs. Morgan offers an extra shift, while you could also use the evening to finish an assigned reading.",
       "choices": [
         {
           "label": "Go to the $30 concert.",
@@ -1407,7 +1407,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Evaluate an experience against other priorities.",
-      "scenario": "{collegeName}, sam proposes a Saturday trip with a clear $40 total cost. Alex would also enjoy a free campus festival. You have no academic deadline that day.",
+      "scenario": "{collegeName}, Sam proposes a Saturday trip with a clear $40 total cost. Alex would also enjoy a free campus festival. You have no academic deadline that day.",
       "choices": [
         {
           "label": "Join the $40 trip.",
@@ -2363,7 +2363,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Compare near-term earnings with preparation needs.",
-      "scenario": "{collegeName}, morgan offers a two-hour shift paying $30 take-home. A free tutoring session meets at the same time, and you also need a quiet evening after a demanding week.",
+      "scenario": "{collegeName}, Morgan offers a two-hour shift paying $30 take-home. A free tutoring session meets at the same time, and you also need a quiet evening after a demanding week.",
       "choices": [
         {
           "label": "Work; collect $30 in seven days.",
@@ -3494,7 +3494,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Evaluate compensation alongside workload.",
-      "scenario": "{collegeName}, morgan needs help leading a one-day inventory count. It pays a $25 net bonus, requires $5 of reimbursable-looking but explicitly nonreimbursed supplies, and includes training. You can also help briefly without leading.",
+      "scenario": "{collegeName}, Morgan needs help leading a one-day inventory count. It pays a $25 net bonus, requires $5 of reimbursable-looking but explicitly nonreimbursed supplies, and includes training. You can also help briefly without leading.",
       "choices": [
         {
           "label": "Lead the count; spend $5 and receive $25 in seven days.",
@@ -3756,7 +3756,7 @@
       "selection": "required",
       "reuse_scope": "college_only",
       "objective": "Compare full housing costs and commitments.",
-      "scenario": "{collegeName}, alex asks whether you might share an apartment next year. The example listing is $500 rent plus $80 utilities per person, with a $400 refundable deposit. You can investigate without signing or paying today.",
+      "scenario": "{collegeName}, Alex asks whether you might share an apartment next year. The example listing is $500 rent plus $80 utilities per person, with a $400 refundable deposit. You can investigate without signing or paying today.",
       "choices": [
         {
           "label": "Compare the apartment's annual cost with the dorm.",
@@ -3871,7 +3871,7 @@
       "selection": "variant",
       "reuse_scope": "college_only",
       "objective": "Clarify responsibilities before sharing costs.",
-      "scenario": "{collegeName}, alex wants to plan next year's shared setup. You have not signed a lease. A roommate worksheet is free, and a used shared kitchen kit costs $30 for your half if you choose to buy early.",
+      "scenario": "{collegeName}, Alex wants to plan next year's shared setup. You have not signed a lease. A roommate worksheet is free, and a used shared kitchen kit costs $30 for your half if you choose to buy early.",
       "choices": [
         {
           "label": "Complete the free responsibilities worksheet together.",
@@ -4103,7 +4103,7 @@
       "selection": "required",
       "reuse_scope": "all_characters",
       "objective": "Match saving and investing to when money is needed.",
-      "scenario": "{collegeName}, sam has started learning about investing. You are curious, but you also have a possible housing goal. This first discussion uses examples before any investment purchase.",
+      "scenario": "{collegeName}, Sam has started learning about investing. You are curious, but you also have a possible housing goal. This first discussion uses examples before any investment purchase.",
       "choices": [
         {
           "label": "Write down near-term needs before considering investments.",
@@ -4589,7 +4589,7 @@
       "selection": "required",
       "reuse_scope": "all_characters",
       "objective": "Understand ownership and price changes.",
-      "scenario": "{collegeName}, alex recognizes a company in a stock-market app and assumes a familiar brand must be safe. The campus educator offers fictional company cards showing profits, debt, and competing products.",
+      "scenario": "{collegeName}, Alex recognizes a company in a stock-market app and assumes a familiar brand must be safe. The campus educator offers fictional company cards showing profits, debt, and competing products.",
       "choices": [
         {
           "label": "Compare the company's strengths and risks.",
@@ -5119,7 +5119,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Understand dividends as part of total return.",
-      "scenario": "{collegeName}, alex points to an unusually high advertised yield. The educator shows a practice holding that paid a distribution while falling in value. You compare the complete result.",
+      "scenario": "{collegeName}, Alex points to an unusually high advertised yield. The educator shows a practice holding that paid a distribution while falling in value. You compare the complete result.",
       "choices": [
         {
           "label": "Calculate the total-return example.",
@@ -5790,7 +5790,7 @@
       "selection": "variant",
       "reuse_scope": "college_only",
       "objective": "Compare an opportunity after its costs and conditions.",
-      "scenario": "{collegeName}, rivera shares summer opportunities. The career office has free advising and a $15 networking workshop is optional. This event is research; the guaranteed summer work options are selected at the chapter ending.",
+      "scenario": "{collegeName}, Rivera shares summer opportunities. The career office has free advising and a $15 networking workshop is optional. This event is research; the guaranteed summer work options are selected at the chapter ending.",
       "choices": [
         {
           "label": "Compare written offers with the free adviser.",
@@ -5906,7 +5906,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Separate advertised income from the usable surplus.",
-      "scenario": "{collegeName}, morgan helps compare local summer roles. You can attend a free information session, pay $8 to visit one worksite, review written terms remotely, or discuss a campus role.",
+      "scenario": "{collegeName}, Morgan helps compare local summer roles. You can attend a free information session, pay $8 to visit one worksite, review written terms remotely, or discuss a campus role.",
       "choices": [
         {
           "label": "Attend the free information session.",
@@ -7203,7 +7203,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Set a sustainable boundary when someone requests support.",
-      "scenario": "{collegeName}, sam has an unexpected travel problem and asks for help. You can give $15, help find a free campus resource, offer time, or explain that you cannot contribute money today.",
+      "scenario": "{collegeName}, Sam has an unexpected travel problem and asks for help. You can give $15, help find a free campus resource, offer time, or explain that you cannot contribute money today.",
       "choices": [
         {
           "label": "Give $15 with no repayment expected.",
@@ -7671,7 +7671,7 @@
       "selection": "variant",
       "reuse_scope": "all_characters",
       "objective": "Separate short-term emotion from an investment plan.",
-      "scenario": "{collegeName}, alex wants to sell every practice holding after seeing a headline. Your panel distinguishes actual character holdings from practice examples. You can discuss a plan or make a limited sale if you own the relevant asset.",
+      "scenario": "{collegeName}, Alex wants to sell every practice holding after seeing a headline. Your panel distinguishes actual character holdings from practice examples. You can discuss a plan or make a limited sale if you own the relevant asset.",
       "choices": [
         {
           "label": "Review your goal without trading.",
