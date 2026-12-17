@@ -72,6 +72,9 @@ export interface QuizQuestion {
   explanation: string
 }
 
+/** Lesson levels, easiest first. */
+export type Difficulty = 'starter' | 'builder' | 'expert'
+
 export interface Lesson {
   id: string
   version: number
@@ -80,7 +83,7 @@ export interface Lesson {
   objective: string
   sentences: string[]
   quiz: QuizQuestion[]
-  difficulty: string
+  difficulty: Difficulty
   prerequisites: string[]
   sourceIds: string[]
   eventRefs: { character: RoleId; eventId: string; chapter: number; slot: number; required: boolean }[]

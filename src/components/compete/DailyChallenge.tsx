@@ -3,7 +3,7 @@ import { answerDaily, DAILY_COINS, useDaily } from '../../lib/daily'
 import { useGameDispatch } from '../../state/GameProvider'
 import { Icon } from '../ui/Icon'
 
-/** Five random questions a day in the Learn tab; each right first answer pays 20 FiCoins. */
+/** Five random questions a day in the Learn tab; each right first answer pays DAILY_COINS FiCoins. */
 export function DailyChallenge() {
   const dispatch = useGameDispatch()
   const { questions, answers, answered, correct, total } = useDaily()

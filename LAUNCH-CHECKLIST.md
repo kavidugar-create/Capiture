@@ -22,11 +22,12 @@ Last updated: 2026-12-17.
 | Two open tabs: already prevented. `src/main.tsx` starts the game in one tab at a time (Web Locks); a second tab waits until the first closes. Only very old browsers without Web Locks fall back to the save merge in `src/lib/saveStore.ts`, which can drop a move | Done (audit corrected) |
 | Unpaid bills have no fee or interest. Decision: keep it that way, and the text now says plainly what is still owed and that real late bills can add fees | Done |
 | `#/showcase` art sheet now opens only in local development | Done |
-| Reading level: lessons median about grade 8.7; Adult, Business and Athlete scenarios median grade 11–13 (see `npm run content:report`) | Open |
+| Lessons and quizzes rewritten in easier words and sorted into Level 1 Starter, Level 2 Builder and Level 3 Expert (lesson median about grade 3.3, was 8.7; quizzes about grade 1.3, was 5.9). A qualified educator should still read them | Done (needs educator review) |
+| Story scenes in the Adult, Business and Athlete packs are still at about grade 11–13 (see `npm run content:report`) | Open |
 | Adult, Business and Athlete packs reuse about 76–80 reasons across 280 choices, and every outcome ends with the same sentence | Open |
-| Daily coins (20 each) outweigh lesson coins (5 each) and follow the device clock | Open (design decision) |
+| Daily Challenge now pays 10 FiCoins per correct answer (was 20); coins already earned are kept. It still follows the device clock | Done |
 | Streak, rival with a head start, and 60-second timer: check they suit young players (a 10-minute option exists) | Open (design decision) |
-| Main JavaScript chunk is about 1 MB; slow on school Chromebooks or weak networks | Open |
+| Main JavaScript file is about 1.1 MB, mostly the four story packs, which every life needs at startup. Measured first download is about 290 KB compressed, under a common 300 KB guideline, so it is kept as is for now | Measured, kept |
 | Placeholder git identity ("Capiture local") on local commits | Open: set your own name and email |
 
 ## Already public
@@ -45,7 +46,7 @@ Last updated: 2026-12-17.
 
 ## Children's privacy and school use
 
-These are questions to bring to a qualified adult or lawyer, not answers.
+These are questions to bring to a qualified adult or lawyer, not answers. `PRIVACY-FACTS.md` lists what the game stores and sends, to hand to the reviewer.
 
 | Question | Status |
 |---|---|

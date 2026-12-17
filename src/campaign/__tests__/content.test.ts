@@ -59,18 +59,27 @@ describe('campaign packs', () => {
     assert.strictEqual(errors.some((e) => e.includes('not in the catalog')), true)
     assert.strictEqual(errors.some((e) => e.includes('does not mirror')), true)
 
-    const badCat = structuredClone(catalogRaw) as { lessons: { prerequisites: string[]; quiz: unknown[] }[] }
+    const badCat = structuredClone(catalogRaw) as { lessons: { prerequisites: string[]; quiz: unknown[]; difficulty: string }[] }
     badCat.lessons[0].prerequisites = [lessons[1].id]
     badCat.lessons[1].prerequisites = [lessons[0].id]
     badCat.lessons[2].quiz.pop()
+    badCat.lessons[3].difficulty = 'hard'
+    badCat.lessons[4].prerequisites = ['stocks']
     const lessonOf = new Map(Object.values(eventsById).map((e) => [e.id, e.lessonId]))
     const catErrors = validateCatalog(badCat, lessonOf)
     assert.strictEqual(catErrors.some((e) => e.includes('cycle')), true)
     assert.strictEqual(catErrors.some((e) => e.includes('two questions')), true)
+    assert.strictEqual(catErrors.some((e) => e.includes('difficulty must be')), true)
+    assert.strictEqual(catErrors.some((e) => e.includes('harder level')), true)
   })
 })
 
 describe('Learn catalog', () => {
+  it('puts every lesson in one of three levels, each with lessons', () => {
+    for (const level of ['starter', 'builder', 'expert']) assert.ok(lessons.some((l) => l.difficulty === level), level)
+    assert.strictEqual(lessons.every((l) => ['starter', 'builder', 'expert'].includes(l.difficulty)), true)
+  })
+
   it('has 80 lessons in 19 populated categories, each lesson in exactly one', () => {
     assert.equal((lessons).length, 80)
     assert.equal((categories).length, 19)

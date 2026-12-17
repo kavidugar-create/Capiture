@@ -202,38 +202,38 @@
       "version": 1,
       "category_id": "money",
       "title": "A Plan for Your Money",
-      "objective": "Explain a plan for your money and apply the concept to a financial comparison.",
+      "objective": "Make a simple plan for your money.",
       "sentences": [
-        "A budget assigns money to needs, saving, and things you value.",
-        "Plan using money actually available rather than hoped-for income.",
-        "Choosing one use leaves less for another, which is an opportunity cost.",
-        "Adjust the plan when your circumstances change."
+        "A budget is a plan for your money.",
+        "It shows what you need, what you save, and what you want.",
+        "Plan with money you really have, not money you hope to get.",
+        "When you spend on one thing, you have less for something else."
       ],
       "quiz": [
         {
           "prompt": "What does a budget do?",
           "options": [
-            "Plans how available money is used",
-            "Guarantees more income",
-            "Removes every surprise"
+            "Plans how you use your money",
+            "Gives you more money",
+            "Stops every surprise"
           ],
           "answer_index": 0,
-          "explanation": "A budget connects resources and priorities.",
+          "explanation": "A budget is a plan for the money you have.",
           "id": "budget.v1.q1"
         },
         {
-          "prompt": "You have $200 and plan $150 of necessities; what remains?",
+          "prompt": "You have $200. You plan $150 for things you need. How much is left?",
           "options": [
             "$350",
             "$150",
             "$50"
           ],
           "answer_index": 2,
-          "explanation": "Subtract necessities from available money.",
+          "explanation": "$200 take away $150 is $50.",
           "id": "budget.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -310,38 +310,38 @@
       "version": 1,
       "category_id": "banking",
       "title": "Choosing an Account",
-      "objective": "Explain choosing an account and apply the concept to a financial comparison.",
+      "objective": "Pick a bank account that fits you.",
       "sentences": [
-        "Checking supports frequent payments, while savings can hold money for later.",
-        "Compare fees, minimum balances, access, and conditions.",
-        "A debit card uses account funds rather than providing extra income.",
-        "Review statements and unfamiliar activity."
+        "Checking is for money you spend a lot.",
+        "Savings is for money you keep for later.",
+        "Look at the fees, and how easy it is to get your cash.",
+        "A debit card uses money that is in your account."
       ],
       "quiz": [
         {
-          "prompt": "Which detail matters when choosing checking?",
+          "prompt": "What matters most when you pick a checking account?",
           "options": [
-            "Card color alone",
-            "A promised stock return",
-            "Fees and access"
+            "The color of the card",
+            "A promise that you will get rich",
+            "Fees and how easy it is to use"
           ],
           "answer_index": 2,
-          "explanation": "Conditions affect cost and usability.",
+          "explanation": "Fees cost you money, and you need to reach your money.",
           "id": "banking.v1.q1"
         },
         {
-          "prompt": "A $5 monthly fee costs how much in 12 months?",
+          "prompt": "A bank charges $5 each month. How much is that in 12 months?",
           "options": [
             "$17",
             "$60",
             "$5"
           ],
           "answer_index": 1,
-          "explanation": "Multiply the monthly fee by 12.",
+          "explanation": "$5 times 12 months is $60.",
           "id": "banking.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -383,38 +383,38 @@
       "version": 1,
       "category_id": "income",
       "title": "Gross Is Not Take-Home",
-      "objective": "Explain gross is not take-home and apply the concept to a financial comparison.",
+      "objective": "Know the difference between what you earn and what you get.",
       "sentences": [
-        "Gross pay is earnings before deductions.",
-        "Net pay is what remains after deductions.",
-        "Use net pay when planning spendable money.",
-        "Review the pay statement and check hours or agreed compensation."
+        "Gross pay is what you earn before anything is taken out.",
+        "Net pay is what you take home after that.",
+        "Plan your spending with net pay.",
+        "Check your pay slip to make sure your hours are right."
       ],
       "quiz": [
         {
-          "prompt": "Which amount is take-home pay?",
+          "prompt": "Which amount is your take-home pay?",
           "options": [
-            "A borrowing limit",
+            "Money you can borrow",
             "Net pay",
             "Gross pay"
           ],
           "answer_index": 1,
-          "explanation": "Net pay reflects deductions.",
+          "explanation": "Net pay is what is left after money is taken out.",
           "id": "net_pay.v1.q1"
         },
         {
-          "prompt": "A fictional payment is $200 gross with $20 deductions; net is what?",
+          "prompt": "In a made-up example, you earn $200 and $20 is taken out. What is your net pay?",
           "options": [
             "$180",
             "$220",
             "$200"
           ],
           "answer_index": 0,
-          "explanation": "Subtract the example deductions; this is not a universal tax rate.",
+          "explanation": "$200 take away $20 is $180. Real amounts taken out can be different.",
           "id": "net_pay.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -463,38 +463,38 @@
       "version": 1,
       "category_id": "spending",
       "title": "Beyond the Sticker Price",
-      "objective": "Explain beyond the sticker price and apply the concept to a financial comparison.",
+      "objective": "Find the real cost of something before you buy it.",
       "sentences": [
-        "An advertised price may exclude required costs.",
-        "Include fees, maintenance, supplies, and practical restrictions.",
-        "Compare options that meet the same need.",
-        "The cheapest option is useful only if it actually works for you."
+        "The price on the tag may not be the whole cost.",
+        "Add any extra things you must buy to make it work.",
+        "Compare things that do the same job.",
+        "The cheapest one is only a good deal if it works for you."
       ],
       "quiz": [
         {
-          "prompt": "What belongs in a purchase comparison?",
+          "prompt": "What should you add when you compare prices?",
           "options": [
-            "Necessary extra costs",
-            "Only the headline price",
-            "Only the brand"
+            "Extra things you must buy",
+            "Only the price on the tag",
+            "Only the brand name"
           ],
           "answer_index": 0,
-          "explanation": "Required costs change the real total.",
+          "explanation": "Extra costs you must pay change the real total.",
           "id": "total_cost.v1.q1"
         },
         {
-          "prompt": "A $50 item needs a $10 required accessory; total is what?",
+          "prompt": "A toy costs $50. It needs a $10 part to work. What is the total?",
           "options": [
             "$50",
             "$40",
             "$60"
           ],
           "answer_index": 2,
-          "explanation": "Add the necessary accessory cost.",
+          "explanation": "$50 plus $10 is $60.",
           "id": "total_cost.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -571,38 +571,38 @@
       "version": 1,
       "category_id": "money",
       "title": "Priorities Can Differ",
-      "objective": "Explain priorities can differ and apply the concept to a financial comparison.",
+      "objective": "Tell needs and wants apart.",
       "sentences": [
-        "Needs support necessary living and responsibilities.",
-        "Wants can provide enjoyment and still deserve a place in a budget.",
-        "Circumstances change which expenses are urgent.",
-        "Compare a purchase with your own obligations rather than someone else's lifestyle."
+        "Needs are things you must have, like food and a home.",
+        "Wants are fun extras, and it is fine to plan for some.",
+        "What counts as a need can change over time.",
+        "Think about your own plans, not what a friend buys."
       ],
       "quiz": [
         {
-          "prompt": "Should everyone have exactly the same spending priorities?",
+          "prompt": "Should everyone spend money the same way?",
           "options": [
             "Yes, always",
-            "Only high earners can choose",
-            "No, circumstances differ"
+            "Only rich people get to choose",
+            "No, people have different needs"
           ],
           "answer_index": 2,
-          "explanation": "Needs and priorities depend on circumstances.",
+          "explanation": "Each person has their own needs and plans.",
           "id": "needs_wants.v1.q1"
         },
         {
-          "prompt": "A $30 optional purchase leaves what from $80?",
+          "prompt": "You have $80. You buy a $30 extra. How much is left?",
           "options": [
             "$30",
             "$50",
             "$110"
           ],
           "answer_index": 1,
-          "explanation": "Subtract the purchase from available money.",
+          "explanation": "$80 take away $30 is $50.",
           "id": "needs_wants.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -637,38 +637,38 @@
       "version": 1,
       "category_id": "spending",
       "title": "The Repeating Charge",
-      "objective": "Explain the repeating charge and apply the concept to a financial comparison.",
+      "objective": "Watch out for charges that repeat.",
       "sentences": [
-        "Subscriptions repeat under their terms until canceled.",
-        "A trial can turn into a paid renewal.",
-        "Compare ongoing cost with actual use and check cancellation rules.",
-        "Put renewal dates in a place you will review."
+        "A subscription charges you again and again until you stop it.",
+        "A free trial can turn into a paid plan.",
+        "Ask yourself if you use it enough to pay for it.",
+        "Write down when it renews so it does not surprise you."
       ],
       "quiz": [
         {
-          "prompt": "What should you check before a trial?",
+          "prompt": "What should you check before a free trial?",
           "options": [
-            "The app icon",
-            "Renewal cost and cancellation",
+            "The app picture",
+            "What it costs later and how to cancel",
             "Only the word free"
           ],
           "answer_index": 1,
-          "explanation": "The future charge is part of the offer.",
+          "explanation": "The charge after the trial is part of the deal.",
           "id": "subscriptions.v1.q1"
         },
         {
-          "prompt": "$8 monthly for three months totals what?",
+          "prompt": "An app costs $8 each month. How much is that for 3 months?",
           "options": [
             "$24",
             "$8",
             "$11"
           ],
           "answer_index": 0,
-          "explanation": "Multiply 8 by 3.",
+          "explanation": "$8 times 3 is $24.",
           "id": "subscriptions.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -717,38 +717,38 @@
       "version": 1,
       "category_id": "saving",
       "title": "A Cushion for Surprises",
-      "objective": "Explain a cushion for surprises and apply the concept to a financial comparison.",
+      "objective": "Save money for surprises.",
       "sentences": [
-        "An emergency fund holds accessible money for unplanned necessary expenses.",
-        "Using it appropriately is part of its purpose.",
-        "Compare repairs, replacements, and support before spending.",
-        "Rebuild the cushion at a pace that fits your situation."
+        "An emergency fund is money saved for surprise costs.",
+        "A broken bike or a lost phone can be a surprise cost.",
+        "It is OK to use it when a real surprise comes.",
+        "Then fill it back up a little at a time."
       ],
       "quiz": [
         {
-          "prompt": "Which fits an emergency fund?",
+          "prompt": "Which is a good use of an emergency fund?",
           "options": [
-            "An unexpected necessary repair",
-            "A planned gift",
-            "A guaranteed stock purchase"
+            "A surprise repair you need",
+            "A birthday gift you planned",
+            "Buying stocks"
           ],
           "answer_index": 0,
-          "explanation": "The fund is for unplanned necessary costs.",
+          "explanation": "The fund is for surprise costs you need to pay.",
           "id": "emergency.v1.q1"
         },
         {
-          "prompt": "Using $40 from $100 saved leaves what?",
+          "prompt": "You saved $100. You use $40 for a repair. How much is left?",
           "options": [
             "$140",
             "$40",
             "$60"
           ],
           "answer_index": 2,
-          "explanation": "Subtract the expense from savings.",
+          "explanation": "$100 take away $40 is $60.",
           "id": "emergency.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -797,38 +797,38 @@
       "version": 1,
       "category_id": "saving",
       "title": "Saving for a Known Cost",
-      "objective": "Explain saving for a known cost and apply the concept to a financial comparison.",
+      "objective": "Save ahead for a cost you know is coming.",
       "sentences": [
-        "A sinking fund sets money aside for a predictable expense.",
-        "An emergency fund serves a different purpose.",
-        "Goal labels organize existing money rather than creating more.",
-        "Change the goal when costs or priorities change."
+        "Some costs come every year, like a sports fee.",
+        "You can save a little at a time before it is due.",
+        "This is different from saving for surprises.",
+        "Naming a goal does not make more money, but it helps you plan."
       ],
       "quiz": [
         {
-          "prompt": "Which is a sinking-fund goal?",
+          "prompt": "Which one can you save for ahead of time?",
           "options": [
-            "A surprise breakdown",
-            "An investment guarantee",
-            "A known annual bill"
+            "A surprise flat tire",
+            "A promise of free money",
+            "A bill you know comes every year"
           ],
           "answer_index": 2,
-          "explanation": "A planned expense can be saved for ahead of time.",
+          "explanation": "You know it is coming, so you can plan for it.",
           "id": "saving_goal.v1.q1"
         },
         {
-          "prompt": "A $300 target with $120 already saved has what gap?",
+          "prompt": "Your goal is $300. You saved $120. How much more do you need?",
           "options": [
             "$120",
             "$180",
             "$420"
           ],
           "answer_index": 1,
-          "explanation": "Subtract progress from the target.",
+          "explanation": "$300 take away $120 is $180.",
           "id": "saving_goal.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -877,38 +877,38 @@
       "version": 1,
       "category_id": "decisions",
       "title": "Time Has a Cost Too",
-      "objective": "Explain time has a cost too and apply the concept to a financial comparison.",
+      "objective": "Remember that your time has value too.",
       "sentences": [
-        "Earning more can require more time or effort.",
-        "Compare extra income with obligations, rest, and other goals.",
-        "Paying for convenience can be reasonable when the saved time matters.",
-        "Neither working more nor spending less is automatically the best choice."
+        "Earning more money often takes more time or work.",
+        "Think about rest, school, and other plans too.",
+        "Sometimes paying to save time is a good choice.",
+        "Working more is not always the best answer."
       ],
       "quiz": [
         {
-          "prompt": "What belongs in an extra-work decision?",
+          "prompt": "What should you think about before taking extra work?",
           "options": [
             "Only what a friend does",
-            "Pay and existing commitments",
-            "Pay alone"
+            "The pay and what else you have to do",
+            "Only the pay"
           ],
           "answer_index": 1,
-          "explanation": "Time and workload affect the choice.",
+          "explanation": "Your time and your other plans matter too.",
           "id": "time_cost.v1.q1"
         },
         {
-          "prompt": "A $50 task requires $15 travel; what remains before other costs?",
+          "prompt": "A job pays $50. The bus there costs $15. How much is left?",
           "options": [
             "$35",
             "$65",
             "$50"
           ],
           "answer_index": 0,
-          "explanation": "Subtract the required travel expense.",
+          "explanation": "$50 take away $15 is $35.",
           "id": "time_cost.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -971,38 +971,38 @@
       "version": 1,
       "category_id": "credit",
       "title": "Borrowing Is Not Income",
-      "objective": "Explain borrowing is not income and apply the concept to a financial comparison.",
+      "objective": "Understand that borrowed money must be paid back.",
       "sentences": [
-        "Credit gives access to borrowed money under repayment terms.",
-        "A credit limit is not savings or income.",
-        "Purchases create obligations even if no cash leaves checking immediately.",
-        "Read the terms before deciding whether borrowing fits the need."
+        "Credit lets you borrow money now and pay it back later.",
+        "A credit limit is the most you can borrow.",
+        "It is not money you saved, and it is not income.",
+        "Read the rules before you decide to borrow."
       ],
       "quiz": [
         {
           "prompt": "What is a credit limit?",
           "options": [
-            "An amount available to borrow under terms",
+            "The most you are allowed to borrow",
             "A gift",
-            "Money already saved"
+            "Money you already saved"
           ],
           "answer_index": 0,
-          "explanation": "Borrowed money must be repaid.",
+          "explanation": "Borrowed money has to be paid back.",
           "id": "credit.v1.q1"
         },
         {
-          "prompt": "An $80 balance minus a $20 principal payment leaves what before new charges?",
+          "prompt": "You owe $80. You pay back $20. How much do you still owe?",
           "options": [
             "$100",
             "$0",
             "$60"
           ],
           "answer_index": 2,
-          "explanation": "Subtract the payment from the balance.",
+          "explanation": "$80 take away $20 is $60.",
           "id": "credit.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1044,38 +1044,38 @@
       "version": 1,
       "category_id": "credit",
       "title": "Reports and Scores",
-      "objective": "Explain reports and scores and apply the concept to a financial comparison.",
+      "objective": "Learn what a credit report and score are.",
       "sentences": [
-        "A credit report records information about borrowing history.",
-        "A credit score summarizes selected report information using a scoring model.",
-        "Review reports for accuracy and dispute errors through legitimate channels.",
-        "No single action guarantees a particular score change."
+        "A credit report lists how you have borrowed and paid back.",
+        "A credit score is a number made from that report.",
+        "Check your report, and fix mistakes the official way.",
+        "No one trick can promise a better score."
       ],
       "quiz": [
         {
-          "prompt": "Are a report and a score identical?",
+          "prompt": "Is a credit report the same as a credit score?",
           "options": [
             "Yes",
             "Only for students",
             "No"
           ],
           "answer_index": 2,
-          "explanation": "A report contains information; a score summarizes selected information.",
+          "explanation": "The report has the details. The score is a number made from them.",
           "id": "credit_report.v1.q1"
         },
         {
-          "prompt": "What should you do about an unfamiliar account?",
+          "prompt": "Your report shows an account you do not know. What should you do?",
           "options": [
             "Ignore it forever",
-            "Verify and dispute inaccurate information",
-            "Pay a stranger to erase it immediately"
+            "Check it and report the mistake",
+            "Pay a stranger to erase it"
           ],
           "answer_index": 1,
-          "explanation": "Use official channels to investigate.",
+          "explanation": "Use the official way to check and fix mistakes.",
           "id": "credit_report.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1110,38 +1110,38 @@
       "version": 1,
       "category_id": "credit",
       "title": "The Minimum Is Not the Total",
-      "objective": "Explain the minimum is not the total and apply the concept to a financial comparison.",
+      "objective": "See why paying only the minimum leaves debt.",
       "sentences": [
-        "A minimum payment is the required minimum for a statement, not full repayment.",
-        "Paying only it leaves a balance and may lead to interest.",
-        "Purchase grace periods depend on the agreement and balance status.",
-        "When applicable, full statement payment by the due date can avoid purchase interest."
+        "The minimum payment is the smallest amount you must pay this month.",
+        "It does not pay off what you owe.",
+        "What is left can grow with interest, which is a fee for borrowing.",
+        "Paying the full bill on time can often stop that fee."
       ],
       "quiz": [
         {
-          "prompt": "Does paying the minimum erase all debt?",
+          "prompt": "Does paying the minimum pay off all you owe?",
           "options": [
             "Only on weekends",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "An unpaid balance remains.",
+          "explanation": "Some of what you owe is still left.",
           "id": "minimum_payment.v1.q1"
         },
         {
-          "prompt": "A $100 statement minus $25 paid leaves what before interest?",
+          "prompt": "Your card bill is $100. You pay $25. How much is left before interest?",
           "options": [
             "$75",
             "$125",
             "$0"
           ],
           "answer_index": 0,
-          "explanation": "Subtract the payment; interest is separate.",
+          "explanation": "$100 take away $25 is $75.",
           "id": "minimum_payment.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [
         "credit"
       ],
@@ -1177,38 +1177,38 @@
       "version": 1,
       "category_id": "borrowing",
       "title": "Read the Whole Loan",
-      "objective": "Explain read the whole loan and apply the concept to a financial comparison.",
+      "objective": "Read the whole loan before you agree.",
       "sentences": [
-        "A loan has principal, costs, a term, and repayment conditions.",
-        "Compare total repayment rather than the smallest advertised payment.",
-        "Collateral and missed-payment consequences matter too.",
-        "Borrowing can solve a need while reducing future flexibility."
+        "A loan is money you borrow and pay back over time.",
+        "Look at the total you will pay back, not just one payment.",
+        "Find out what happens if you miss a payment.",
+        "A loan can help now but leave you less money later."
       ],
       "quiz": [
         {
-          "prompt": "What should a loan comparison include?",
+          "prompt": "What should you compare between two loans?",
           "options": [
-            "Total repayment and conditions",
+            "The total you pay back and the rules",
             "Only the first payment",
-            "Only the lender logo"
+            "Only the bank logo"
           ],
           "answer_index": 0,
-          "explanation": "The whole commitment affects cost and risk.",
+          "explanation": "The whole loan decides what it really costs.",
           "id": "loan_terms.v1.q1"
         },
         {
-          "prompt": "Four payments of $30 total what?",
+          "prompt": "A loan has 4 payments of $30. What is the total?",
           "options": [
             "$30",
             "$90",
             "$120"
           ],
           "answer_index": 2,
-          "explanation": "Multiply the payment by four.",
+          "explanation": "$30 times 4 is $120.",
           "id": "loan_terms.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1257,38 +1257,38 @@
       "version": 1,
       "category_id": "borrowing",
       "title": "Rates, Fees, and Total Cost",
-      "objective": "Explain rates, fees, and total cost and apply the concept to a financial comparison.",
+      "objective": "Compare the yearly cost of borrowing.",
       "sentences": [
-        "APR is a borrowing-cost measure expressed annually and can include certain fees under applicable rules.",
-        "Compare equivalent offers and read what is included.",
-        "A lower payment can still mean a longer and more expensive loan.",
-        "Calculate total repayment for the actual term."
+        "APR shows the cost of borrowing for one year.",
+        "Use it to compare loans that are alike.",
+        "A smaller monthly payment can mean a longer, costlier loan.",
+        "Add up every payment to see the real total."
       ],
       "quiz": [
         {
-          "prompt": "Can a smaller monthly payment mean higher total cost?",
+          "prompt": "Can a smaller monthly payment cost more in the end?",
           "options": [
             "Never",
-            "Only with cash purchases",
+            "Only when you pay cash",
             "Yes"
           ],
           "answer_index": 2,
-          "explanation": "A longer repayment term can increase total cost.",
+          "explanation": "More months of payments can add up to more money.",
           "id": "apr.v1.q1"
         },
         {
-          "prompt": "Twelve payments of $20 total what?",
+          "prompt": "A loan has 12 payments of $20. What is the total?",
           "options": [
             "$120",
             "$240",
             "$32"
           ],
           "answer_index": 1,
-          "explanation": "Multiply 12 by 20 before adding separately disclosed costs.",
+          "explanation": "12 times $20 is $240.",
           "id": "apr.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [
         "loan_terms"
       ],
@@ -1325,38 +1325,38 @@
       "version": 1,
       "category_id": "borrowing",
       "title": "Making a Repayment Plan",
-      "objective": "Explain making a repayment plan and apply the concept to a financial comparison.",
+      "objective": "Make a plan to pay back what you owe.",
       "sentences": [
-        "List balances, rates, and required payments before prioritizing debt.",
-        "Avalanche targets higher-rate debt first, while snowball targets smaller balances first.",
-        "Keep necessary payments and living costs in the plan.",
-        "Seek legitimate help when the schedule is not affordable."
+        "First, list each debt, its interest rate, and its payment.",
+        "The avalanche way pays the highest rate first.",
+        "The snowball way pays the smallest debt first.",
+        "If you cannot keep up, ask a trusted helper for real help."
       ],
       "quiz": [
         {
-          "prompt": "Which strategy prioritizes higher interest rates?",
+          "prompt": "Which way pays the highest interest rate first?",
           "options": [
-            "Random selection",
+            "Picking at random",
             "Avalanche",
             "Snowball"
           ],
           "answer_index": 1,
-          "explanation": "Avalanche targets the highest-rate balance first.",
+          "explanation": "Avalanche goes after the highest rate first.",
           "id": "debt_strategy.v1.q1"
         },
         {
-          "prompt": "A $200 balance with $50 of principal repaid becomes what?",
+          "prompt": "You owe $200. You pay back $50. How much is left?",
           "options": [
             "$150",
             "$250",
             "$50"
           ],
           "answer_index": 0,
-          "explanation": "Subtract the principal repayment.",
+          "explanation": "$200 take away $50 is $150.",
           "id": "debt_strategy.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1391,38 +1391,38 @@
       "version": 1,
       "category_id": "security",
       "title": "Pause and Verify",
-      "objective": "Explain pause and verify and apply the concept to a financial comparison.",
+      "objective": "Stop and check before you trust a message.",
       "sentences": [
-        "Scams often use urgency, secrecy, or impersonation.",
-        "Verify requests through an independent trusted channel.",
-        "Do not share passwords or verification codes with callers or messages.",
-        "A familiar name does not prove a request is genuine."
+        "Scammers try to rush you or tell you to keep a secret.",
+        "They may pretend to be a bank, a store, or a friend.",
+        "Never share a password or a login code.",
+        "Check by calling the real company yourself."
       ],
       "quiz": [
         {
-          "prompt": "How should you verify a suspicious request?",
+          "prompt": "How should you check a strange message?",
           "options": [
-            "Contact the organization independently",
-            "Use only its payment link",
-            "Share a login code"
+            "Contact the company yourself",
+            "Use the link in the message",
+            "Send your login code"
           ],
           "answer_index": 0,
-          "explanation": "An independent route avoids trusting the sender.",
+          "explanation": "Going to the company yourself means you are not trusting the sender.",
           "id": "fraud.v1.q1"
         },
         {
-          "prompt": "Does a message using your name prove it is genuine?",
+          "prompt": "Does a message that knows your name prove it is real?",
           "options": [
             "Yes",
             "Only if it says urgent",
             "No"
           ],
           "answer_index": 2,
-          "explanation": "Personal details can be copied.",
+          "explanation": "Scammers can find out names.",
           "id": "fraud.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1478,38 +1478,38 @@
       "version": 1,
       "category_id": "security",
       "title": "Protecting Account Access",
-      "objective": "Explain protecting account access and apply the concept to a financial comparison.",
+      "objective": "Keep your accounts safe.",
       "sentences": [
-        "Use strong unique passwords and available multifactor authentication.",
-        "Keep recovery information and verification codes private.",
-        "Review unfamiliar activity through official channels.",
-        "Security habits reduce risk without making fraud impossible."
+        "Make a strong password, and use a new one for each account.",
+        "Turn on extra login checks when you can.",
+        "Keep your login codes secret, even from callers.",
+        "Check your account. Tell an adult if something looks wrong."
       ],
       "quiz": [
         {
-          "prompt": "Should a caller receive your login code?",
+          "prompt": "Should you tell a caller your login code?",
           "options": [
-            "Yes if polite",
-            "Yes if they know your name",
+            "Yes, if they are polite",
+            "Yes, if they know your name",
             "No"
           ],
           "answer_index": 2,
-          "explanation": "Codes protect account access.",
+          "explanation": "The code keeps your account safe.",
           "id": "security.v1.q1"
         },
         {
-          "prompt": "What is a useful security habit?",
+          "prompt": "Which is a good safety habit?",
           "options": [
-            "Posting recovery codes",
-            "Reviewing unfamiliar transactions",
-            "Reusing one password everywhere"
+            "Posting your codes online",
+            "Checking for payments you did not make",
+            "Using one password everywhere"
           ],
           "answer_index": 1,
-          "explanation": "Reviewing activity can reveal problems.",
+          "explanation": "Checking your account helps you spot problems early.",
           "id": "security.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1551,38 +1551,38 @@
       "version": 1,
       "category_id": "tax",
       "title": "Withholding and the Final Bill",
-      "objective": "Explain withholding and the final bill and apply the concept to a financial comparison.",
+      "objective": "See how tax taken from pay compares to the tax you owe.",
       "sentences": [
-        "Withholding pays toward a possible tax liability during the year.",
-        "A return reconciles applicable tax with payments and other relevant information.",
-        "A refund is not guaranteed extra earnings.",
-        "Keep records and use reliable help for your situation."
+        "Some tax is taken out of your pay during the year.",
+        "At the end of the year, a tax return checks the real amount.",
+        "You might get some back, or you might owe more.",
+        "A refund is your own money coming back, not a prize."
       ],
       "quiz": [
         {
-          "prompt": "Does withholding always equal final tax liability?",
+          "prompt": "Is the tax taken from pay always the exact tax you owe?",
           "options": [
-            "Only for employees",
+            "Only for workers",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "The final result depends on the full applicable information.",
+          "explanation": "The final amount is worked out at the end of the year.",
           "id": "withholding.v1.q1"
         },
         {
-          "prompt": "In a simplified example, $120 paid toward a $100 bill leaves what difference?",
+          "prompt": "In a made-up example, $120 was taken out and the tax is $100. What is the difference?",
           "options": [
-            "$20 excess payment",
-            "$220 owed",
-            "$100 extra income"
+            "$20 paid too much",
+            "$220 still owed",
+            "$100 extra pay"
           ],
           "answer_index": 0,
-          "explanation": "The example has paid $20 more than that bill.",
+          "explanation": "$120 is $20 more than $100.",
           "id": "withholding.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1624,38 +1624,38 @@
       "version": 1,
       "category_id": "income",
       "title": "Comparing an Offer",
-      "objective": "Explain comparing an offer and apply the concept to a financial comparison.",
+      "objective": "Compare job offers the smart way.",
       "sentences": [
-        "Compensation includes more than a headline salary.",
-        "Compare expected take-home pay, costs, hours, benefits, and reliability.",
-        "Ask for clear written terms and prepare questions.",
-        "A larger number is not automatically a better fit."
+        "A job offer is more than the pay number.",
+        "Look at take-home pay, hours, travel cost, and benefits.",
+        "Ask for the deal in writing and ask your questions.",
+        "A bigger number is not always the better job."
       ],
       "quiz": [
         {
-          "prompt": "What belongs in comparing offers?",
+          "prompt": "What should you compare between two job offers?",
           "options": [
             "Pay, costs, benefits, and hours",
-            "The title alone",
-            "Gross pay alone"
+            "Only the job title",
+            "Only the pay before tax"
           ],
           "answer_index": 0,
-          "explanation": "The whole arrangement determines its value.",
+          "explanation": "The whole deal decides how good the job is.",
           "id": "negotiation.v1.q1"
         },
         {
-          "prompt": "$200 extra take-home with $80 added travel leaves what?",
+          "prompt": "A new job pays $200 more, but travel costs $80 more. How much better off are you?",
           "options": [
             "$280",
             "$80",
             "$120"
           ],
           "answer_index": 2,
-          "explanation": "Subtract the additional required cost.",
+          "explanation": "$200 take away $80 is $120.",
           "id": "negotiation.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1718,38 +1718,38 @@
       "version": 1,
       "category_id": "income",
       "title": "Benefits Are Part of Compensation",
-      "objective": "Explain benefits are part of compensation and apply the concept to a financial comparison.",
+      "objective": "Count job benefits as part of your pay.",
       "sentences": [
-        "Benefits can include insurance, paid leave, and retirement contributions.",
-        "Eligibility, employee costs, and restrictions vary.",
-        "Compare the benefits you can actually use with cash compensation.",
-        "Read the plan rather than assuming every employer offers the same terms."
+        "Some jobs give benefits, like health insurance or paid days off.",
+        "Each job has its own rules for who gets them.",
+        "Some benefits cost you a little from each paycheck.",
+        "Only count the benefits you will really use."
       ],
       "quiz": [
         {
-          "prompt": "What should you check in a benefit?",
+          "prompt": "What should you check about a job benefit?",
           "options": [
             "Only its name",
-            "Only a coworker's assumptions",
-            "Eligibility and employee costs"
+            "Only what a coworker guesses",
+            "Who can get it and what it costs you"
           ],
           "answer_index": 2,
-          "explanation": "The terms determine actual usefulness.",
+          "explanation": "The rules decide if the benefit helps you.",
           "id": "benefits.v1.q1"
         },
         {
-          "prompt": "A benefit costs you $20 each of four pay periods; total is what?",
+          "prompt": "A benefit costs you $20 from each of 4 paychecks. What is the total?",
           "options": [
             "$24",
             "$80",
             "$20"
           ],
           "answer_index": 1,
-          "explanation": "Multiply the employee cost by four.",
+          "explanation": "$20 times 4 is $80.",
           "id": "benefits.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1784,38 +1784,38 @@
       "version": 1,
       "category_id": "protection",
       "title": "What Coverage Protects",
-      "objective": "Explain what coverage protects and apply the concept to a financial comparison.",
+      "objective": "Learn what insurance does and does not cover.",
       "sentences": [
-        "Insurance covers specified risks under policy terms.",
-        "Premiums pay for coverage, while limits and exclusions define its boundaries.",
-        "A deductible may be your share of a covered loss.",
-        "Compare the policy with the risk and what you could afford to lose."
+        "Insurance helps pay for some kinds of loss, like a crash.",
+        "You pay a set price for it, called a premium.",
+        "It only covers what the policy lists.",
+        "A deductible is the part of a loss you pay yourself first."
       ],
       "quiz": [
         {
-          "prompt": "Does a policy cover every possible loss?",
+          "prompt": "Does insurance pay for every kind of loss?",
           "options": [
-            "Only when expensive",
+            "Only when it is expensive",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "Coverage depends on the actual terms.",
+          "explanation": "It only covers what the policy says.",
           "id": "insurance.v1.q1"
         },
         {
-          "prompt": "A simplified covered $300 loss with a $100 deductible leaves insurer payment of what?",
+          "prompt": "A covered loss is $300. Your deductible is $100. In this simple example, what does insurance pay?",
           "options": [
             "$200",
             "$300",
             "$100"
           ],
           "answer_index": 0,
-          "explanation": "Subtract the deductible, assuming sufficient applicable coverage.",
+          "explanation": "$300 take away your $100 is $200.",
           "id": "insurance.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1857,38 +1857,38 @@
       "version": 1,
       "category_id": "protection",
       "title": "Choosing a Deductible",
-      "objective": "Explain choosing a deductible and apply the concept to a financial comparison.",
+      "objective": "Choose a deductible you could afford to pay.",
       "sentences": [
-        "A deductible affects what you may pay on a covered claim.",
-        "A lower premium may come with a higher deductible or other differences.",
-        "Compare equivalent coverage and your available reserves.",
-        "A cheap premium is not the full risk cost."
+        "The deductible is what you pay first when you make a claim.",
+        "A cheaper plan often has a bigger deductible.",
+        "Make sure you have savings to pay it.",
+        "A low price is not the whole story."
       ],
       "quiz": [
         {
-          "prompt": "What should you compare alongside premium?",
+          "prompt": "What should you look at besides the price of insurance?",
           "options": [
-            "Deductible, coverage, and reserves",
-            "Only the color of the document",
-            "Only an advertisement"
+            "The deductible, what is covered, and your savings",
+            "Only the color of the paper",
+            "Only an ad"
           ],
           "answer_index": 0,
-          "explanation": "Lower price can shift more risk to you.",
+          "explanation": "A cheap plan can leave more for you to pay.",
           "id": "deductible.v1.q1"
         },
         {
-          "prompt": "A deductible rises from $100 to $250; increase is what?",
+          "prompt": "Your deductible goes from $100 to $250. How much did it go up?",
           "options": [
             "$350",
             "$100",
             "$150"
           ],
           "answer_index": 2,
-          "explanation": "Subtract the old deductible from the new one.",
+          "explanation": "$250 take away $100 is $150.",
           "id": "deductible.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1923,38 +1923,38 @@
       "version": 1,
       "category_id": "housing",
       "title": "Renting and Buying",
-      "objective": "Explain renting and buying and apply the concept to a financial comparison.",
+      "objective": "Add up the full cost of a home.",
       "sentences": [
-        "Housing costs include more than rent or a mortgage payment.",
-        "Include taxes, insurance, utilities, upkeep, fees, and moving costs where applicable.",
-        "Buying and renting offer different commitments and flexibility.",
-        "Compare the full cost with your expected time horizon."
+        "A home costs more than the rent or loan payment.",
+        "Add power, water, internet, repairs, and moving costs.",
+        "Renting is easier to leave, and buying is a longer promise.",
+        "Compare the full cost for how long you plan to stay."
       ],
       "quiz": [
         {
-          "prompt": "What belongs in housing affordability?",
+          "prompt": "What should you count when you see if a home is affordable?",
           "options": [
-            "Rent or mortgage alone",
-            "Only decoration costs",
-            "Full ongoing and upfront costs"
+            "Only the rent",
+            "Only decorations",
+            "All the costs, now and every month"
           ],
           "answer_index": 2,
-          "explanation": "Other necessary housing expenses matter.",
+          "explanation": "Other home costs matter too.",
           "id": "housing.v1.q1"
         },
         {
-          "prompt": "$500 rent plus $80 utilities totals what?",
+          "prompt": "Rent is $500 and power and water are $80. What is the total each month?",
           "options": [
             "$420",
             "$580",
             "$500"
           ],
           "answer_index": 1,
-          "explanation": "Add the required costs.",
+          "explanation": "$500 plus $80 is $580.",
           "id": "housing.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -1989,38 +1989,38 @@
       "version": 1,
       "category_id": "housing",
       "title": "Before You Sign",
-      "objective": "Explain before you sign and apply the concept to a financial comparison.",
+      "objective": "Read a lease before you sign.",
       "sentences": [
-        "A lease or service contract creates obligations under its terms.",
-        "Review duration, payments, deposits, exit rules, and responsibility for damage.",
-        "Ask for clarification before committing.",
-        "A refundable deposit still ties up accessible money."
+        "A lease is a promise to pay rent and follow the rules.",
+        "Check how long it lasts, what you pay, and how to leave early.",
+        "Ask questions before you sign.",
+        "A deposit you get back later still cannot be spent now."
       ],
       "quiz": [
         {
-          "prompt": "Does refundable mean a deposit remains spendable while held?",
+          "prompt": "Can you spend a deposit while the landlord holds it?",
           "options": [
-            "Only if large",
+            "Only if it is big",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "Money held as a deposit is not currently available to spend.",
+          "explanation": "Money held as a deposit is not yours to spend right now.",
           "id": "lease.v1.q1"
         },
         {
-          "prompt": "$700 upfront rent plus a $300 deposit requires what cash?",
+          "prompt": "You pay $700 of rent and a $300 deposit at the start. How much cash do you need?",
           "options": [
             "$1,000",
             "$700",
             "$400"
           ],
           "answer_index": 0,
-          "explanation": "Add both upfront cash requirements; they may have different accounting treatment.",
+          "explanation": "$700 plus $300 is $1,000.",
           "id": "lease.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -2055,38 +2055,38 @@
       "version": 1,
       "category_id": "planning",
       "title": "Review Before the Next Step",
-      "objective": "Explain review before the next step and apply the concept to a financial comparison.",
+      "objective": "Look back at your money before the next step.",
       "sentences": [
-        "Review available money, investments, debts, and upcoming commitments together.",
-        "Compare results with your original plan and circumstances.",
-        "Separate transfers from income and investment value changes from cash.",
-        "Choose an achievable next step rather than a perfect-looking balance."
+        "Look at your money, what you own, and what you owe.",
+        "Check how it went compared to your plan.",
+        "Moving money between your own accounts is not new money.",
+        "Pick one next step you can really do."
       ],
       "quiz": [
         {
-          "prompt": "What should a review include?",
+          "prompt": "What should a money check-up look at?",
           "options": [
-            "Assets, obligations, and goals",
-            "Cash alone",
-            "FiCoins alone"
+            "What you have, what you owe, and your goals",
+            "Only cash",
+            "Only FiCoins"
           ],
           "answer_index": 0,
-          "explanation": "Different measures reveal different parts of the situation.",
+          "explanation": "Each part shows something different.",
           "id": "reflection.v1.q1"
         },
         {
-          "prompt": "$100 checking plus $150 savings equals what before other assets and debts?",
+          "prompt": "You have $100 in checking and $150 in savings. How much is that together?",
           "options": [
             "$50",
             "$150",
             "$250"
           ],
           "answer_index": 2,
-          "explanation": "Add the accounts without double counting transfers.",
+          "explanation": "$100 plus $150 is $250.",
           "id": "reflection.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -2135,38 +2135,38 @@
       "version": 1,
       "category_id": "money",
       "title": "Timing Can Change the Answer",
-      "objective": "Explain timing can change the answer and apply the concept to a financial comparison.",
+      "objective": "Plan for when money comes in and goes out.",
       "sentences": [
-        "Cash flow tracks when money arrives and leaves.",
-        "A profitable month can still have a shortage before payment arrives.",
-        "Put income and bill dates on the same calendar.",
-        "A delayed payment is not cash you can already spend."
+        "Cash flow is when money comes in and when it goes out.",
+        "A bill can be due before you get paid.",
+        "Put paydays and bill days on the same calendar.",
+        "Money you are still waiting for is not ready to spend."
       ],
       "quiz": [
         {
-          "prompt": "Can a positive monthly total hide a temporary shortage?",
+          "prompt": "Can you run short even if you earn enough this month?",
           "options": [
             "No",
-            "Only for students",
+            "Only students can",
             "Yes"
           ],
           "answer_index": 2,
-          "explanation": "Payment timing can leave a gap.",
+          "explanation": "If a bill comes before payday, you can be short for a while.",
           "id": "cash_flow.v1.q1"
         },
         {
-          "prompt": "$100 available with an $80 bill before payday leaves what?",
+          "prompt": "You have $100. An $80 bill is due before payday. How much is left?",
           "options": [
             "$80",
             "$20",
             "$180"
           ],
           "answer_index": 1,
-          "explanation": "Only current available money covers that bill.",
+          "explanation": "$100 take away $80 is $20.",
           "id": "cash_flow.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -2208,38 +2208,38 @@
       "version": 1,
       "category_id": "economy",
       "title": "What Money Can Buy",
-      "objective": "Explain what money can buy and apply the concept to a financial comparison.",
+      "objective": "See how rising prices change what money buys.",
       "sentences": [
-        "Inflation is a rise in the general price level.",
-        "Personal expenses can change differently from the overall measure.",
-        "If relevant prices rise while your money stays fixed, purchasing power falls.",
-        "Review actual costs instead of assuming pay rises at the same rate."
+        "Inflation means prices in general go up over time.",
+        "If prices rise and your money stays the same, it buys less.",
+        "The things you buy may rise faster or slower than others.",
+        "Check real prices instead of guessing."
       ],
       "quiz": [
         {
-          "prompt": "What happens when prices rise but available money does not?",
+          "prompt": "Prices go up, but your money stays the same. What happens?",
           "options": [
-            "Nothing can change",
-            "Purchasing power falls",
-            "Purchasing power must rise"
+            "Nothing changes",
+            "Your money buys less",
+            "Your money buys more"
           ],
           "answer_index": 1,
-          "explanation": "The same money buys less of the affected goods.",
+          "explanation": "The same money now buys fewer things.",
           "id": "inflation.v1.q1"
         },
         {
-          "prompt": "A $10 price rises to $11; percentage rise is what?",
+          "prompt": "A $10 snack now costs $11. By what percent did it go up?",
           "options": [
             "10 percent",
             "1 percent",
             "50 percent"
           ],
           "answer_index": 0,
-          "explanation": "A $1 rise is one tenth of $10.",
+          "explanation": "A $1 rise is one tenth of $10, which is 10 percent.",
           "id": "inflation.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -2281,38 +2281,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Soon or Later?",
-      "objective": "Explain soon or later? and apply the concept to a financial comparison.",
+      "objective": "Decide when to save and when to invest.",
       "sentences": [
-        "Savings and investments serve different goals.",
-        "Volatile assets can fall when money is needed soon.",
-        "A longer horizon may allow more time for fluctuations but does not guarantee profit.",
-        "Match risk with when and why you need the money."
+        "Saving keeps money safe for soon.",
+        "Investing can grow money over many years, but it can also drop.",
+        "Do not invest money you need for a bill next month.",
+        "Pick based on when you will need the money."
       ],
       "quiz": [
         {
-          "prompt": "Which money is poorly suited to volatile stocks?",
+          "prompt": "Which money should NOT go into stocks that go up and down?",
           "options": [
-            "Next month's necessary bill money",
-            "A flexible distant goal",
-            "Money not needed soon"
+            "Money for next month's bill",
+            "Money for a goal far away",
+            "Money you will not need for years"
           ],
           "answer_index": 0,
-          "explanation": "Near-term obligations need reliable access and value.",
+          "explanation": "Money you need soon should stay safe and easy to reach.",
           "id": "saving_investing.v1.q1"
         },
         {
           "prompt": "Can an investment lose value?",
           "options": [
-            "No if popular",
-            "No after one week",
+            "No, if it is popular",
+            "No, after one week",
             "Yes"
           ],
           "answer_index": 2,
-          "explanation": "Investment results are uncertain.",
+          "explanation": "No one knows for sure how an investment will do.",
           "id": "saving_investing.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "sec_products",
@@ -2361,38 +2361,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Willing Versus Able",
-      "objective": "Explain willing versus able and apply the concept to a financial comparison.",
+      "objective": "Know the difference between wanting risk and affording it.",
       "sentences": [
-        "Risk tolerance is how comfortable you feel with uncertainty.",
-        "Risk capacity is how much loss your finances can withstand.",
-        "They can differ even for the same person.",
-        "Consider goals, obligations, support, and time horizon before taking risk."
+        "Risk tolerance is how calm you feel when money goes up and down.",
+        "Risk capacity is how much loss your money plan can handle.",
+        "You might feel brave but not be able to afford a loss.",
+        "Think about your bills and goals before you take a risk."
       ],
       "quiz": [
         {
-          "prompt": "Does feeling comfortable prove you can afford a loss?",
+          "prompt": "If you feel OK with risk, does that mean you can afford a loss?",
           "options": [
             "Yes",
-            "Only for high earners",
+            "Only if you earn a lot",
             "No"
           ],
           "answer_index": 2,
-          "explanation": "Willingness and financial capacity are different.",
+          "explanation": "Feeling OK and being able to afford it are different.",
           "id": "risk_capacity.v1.q1"
         },
         {
-          "prompt": "A $100 holding falls 20 percent; value becomes what?",
+          "prompt": "Something worth $100 drops 20 percent. What is it worth now?",
           "options": [
             "$20",
             "$80",
             "$120"
           ],
           "answer_index": 1,
-          "explanation": "A 20 percent loss is $20.",
+          "explanation": "20 percent of $100 is $20, and $100 take away $20 is $80.",
           "id": "risk_capacity.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "sec_products",
@@ -2427,38 +2427,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Growth on Earlier Growth",
-      "objective": "Explain growth on earlier growth and apply the concept to a financial comparison.",
+      "objective": "See how growth can grow on itself.",
       "sentences": [
-        "Compounding includes returns on earlier returns.",
-        "Time, contributions, costs, and the actual sequence of returns affect outcomes.",
-        "Real investments do not grow at a fixed guaranteed rate.",
-        "A calculator illustrates assumptions rather than predicting your future."
+        "Compound growth means you earn on your earlier earnings too.",
+        "More time and more saving can help it grow.",
+        "Real investments do not grow the same amount every year.",
+        "A calculator shows a guess, not a promise."
       ],
       "quiz": [
         {
-          "prompt": "Does a fixed-rate investment illustration guarantee that result?",
+          "prompt": "Does a growth chart with a fixed rate promise that result?",
           "options": [
             "Only over ten years",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "The illustration depends on assumptions.",
+          "explanation": "The chart is based on a guess.",
           "id": "compound.v1.q1"
         },
         {
-          "prompt": "Hypothetically, $100 growing 10 percent twice becomes what?",
+          "prompt": "In a made-up example, $100 grows 10 percent two years in a row. What is it worth?",
           "options": [
             "$121",
             "$120",
             "$110"
           ],
           "answer_index": 0,
-          "explanation": "100 becomes 110, then 121.",
+          "explanation": "$100 becomes $110, then $110 becomes $121.",
           "id": "compound.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "sec_products",
@@ -2493,38 +2493,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Owning a Share",
-      "objective": "Explain owning a share and apply the concept to a financial comparison.",
+      "objective": "Learn what owning a share of a company means.",
       "sentences": [
-        "A stock represents ownership in a company.",
-        "Prices change as buyers and sellers reassess the business and expectations.",
-        "Some companies pay dividends, but payments can change or stop.",
-        "One company exposes you to company-specific risk."
+        "A stock is a small piece of ownership in a company.",
+        "Its price moves as people change their view of the company.",
+        "Some companies share profits as dividends, but they can stop.",
+        "Owning just one company means one bad year can hurt a lot."
       ],
       "quiz": [
         {
-          "prompt": "What does a share represent?",
+          "prompt": "What does one share of stock mean?",
           "options": [
-            "Ownership in a company",
-            "A bank deposit",
-            "Guaranteed repayment"
+            "You own a small piece of a company",
+            "You have money in a bank",
+            "You are sure to be paid back"
           ],
           "answer_index": 0,
-          "explanation": "Common shares are an ownership interest.",
+          "explanation": "A share is a piece of ownership.",
           "id": "stocks.v1.q1"
         },
         {
-          "prompt": "A share moves from $20 to $15; change is what?",
+          "prompt": "A share goes from $20 to $15. How much did it change?",
           "options": [
-            "Plus $5",
-            "Minus $20",
-            "Minus $5"
+            "Up $5",
+            "Down $20",
+            "Down $5"
           ],
           "answer_index": 2,
-          "explanation": "Subtract the original price from the new price.",
+          "explanation": "$15 is $5 less than $20.",
           "id": "stocks.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "saving_investing"
       ],
@@ -2568,38 +2568,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Look at Total Return",
-      "objective": "Explain look at total return and apply the concept to a financial comparison.",
+      "objective": "Count all the ways an investment changes.",
       "sentences": [
-        "A dividend distributes value to holders under the investment's terms.",
-        "It can change or stop.",
-        "Total return includes distributions and market value changes.",
-        "A large yield alone does not establish safety or suitability."
+        "A dividend is a payment some companies give to owners.",
+        "Dividends can go up, go down, or stop.",
+        "Total return adds the dividends and the change in price.",
+        "A big dividend alone does not make an investment safe."
       ],
       "quiz": [
         {
-          "prompt": "What belongs in total return?",
+          "prompt": "What counts in total return?",
           "options": [
-            "Dividends alone",
-            "Only the original price",
-            "Income and price change"
+            "Only dividends",
+            "Only the first price",
+            "Payments and price changes"
           ],
           "answer_index": 2,
-          "explanation": "Both components matter.",
+          "explanation": "Both parts matter.",
           "id": "dividends.v1.q1"
         },
         {
-          "prompt": "A holding loses $5 in value and pays $2; combined change is what?",
+          "prompt": "An investment drops $5 in price and pays $2. What is the total change?",
           "options": [
-            "Plus $2",
-            "Minus $3",
-            "Plus $7"
+            "Up $2",
+            "Down $3",
+            "Up $7"
           ],
           "answer_index": 1,
-          "explanation": "Add negative 5 and positive 2 before costs.",
+          "explanation": "Down $5 plus up $2 is down $3.",
           "id": "dividends.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sec_products",
@@ -2641,38 +2641,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Lending Through a Bond",
-      "objective": "Explain lending through a bond and apply the concept to a financial comparison.",
+      "objective": "Learn how a bond works.",
       "sentences": [
-        "A bond is a debt investment with specified obligations.",
-        "Interest, maturity, default risk, and price changes all matter.",
-        "Selling before maturity can produce a loss or gain.",
-        "A bond fund differs from holding one bond to maturity."
+        "A bond is a loan you make to a company or government.",
+        "They promise to pay you interest and pay you back later.",
+        "If you sell before the end date, you might get more or less.",
+        "The one who borrowed might also fail to pay you back."
       ],
       "quiz": [
         {
-          "prompt": "A bond generally represents what?",
+          "prompt": "What is a bond, most of the time?",
           "options": [
-            "A guaranteed lottery prize",
-            "Lending to an issuer",
-            "Common stock ownership"
+            "A sure lottery prize",
+            "A loan you give to someone",
+            "A share of a company"
           ],
           "answer_index": 1,
-          "explanation": "Bonds are debt investments.",
+          "explanation": "With a bond, you are the lender.",
           "id": "bonds.v1.q1"
         },
         {
-          "prompt": "$4 annual interest on $100 principal is what percentage?",
+          "prompt": "A bond pays $4 a year on $100. What percent is that?",
           "options": [
             "4 percent",
             "40 percent",
             "104 percent"
           ],
           "answer_index": 0,
-          "explanation": "Divide 4 by 100; this is only a sample.",
+          "explanation": "$4 out of $100 is 4 percent. This is just an example.",
           "id": "bonds.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sec_products",
@@ -2714,38 +2714,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "What a Fund Holds",
-      "objective": "Explain what a fund holds and apply the concept to a financial comparison.",
+      "objective": "Look inside a fund before you buy it.",
       "sentences": [
-        "A fund pools money to hold investments.",
-        "ETFs and mutual funds are structures, while indexing describes a strategy.",
-        "Check holdings, purpose, risk, and costs.",
-        "A narrow fund can remain concentrated despite owning several assets."
+        "A fund puts many people's money together to buy many investments.",
+        "ETFs and mutual funds are two kinds of funds.",
+        "Check what the fund owns, what it costs, and how risky it is.",
+        "Some funds still own mostly the same kind of thing."
       ],
       "quiz": [
         {
-          "prompt": "Does every ETF provide broad diversification?",
+          "prompt": "Does every ETF spread your money widely?",
           "options": [
             "No",
             "Yes",
-            "Only with a short name"
+            "Only if it has a short name"
           ],
           "answer_index": 0,
-          "explanation": "The actual holdings determine concentration.",
+          "explanation": "What the fund owns decides how spread out it is.",
           "id": "funds.v1.q1"
         },
         {
-          "prompt": "What does an index strategy aim to do?",
+          "prompt": "What does an index fund try to do?",
           "options": [
-            "Guarantee profit",
-            "Avoid every decline",
-            "Track a specified index"
+            "Promise a profit",
+            "Never go down",
+            "Follow a chosen list of investments"
           ],
           "answer_index": 2,
-          "explanation": "Tracking does not guarantee a return.",
+          "explanation": "It tries to match a list, but it can still go down.",
           "id": "funds.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "stocks"
       ],
@@ -2782,38 +2782,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Spreading Exposure",
-      "objective": "Explain spreading exposure and apply the concept to a financial comparison.",
+      "objective": "Spread your money so one loss hurts less.",
       "sentences": [
-        "Diversification spreads exposure among different investments.",
-        "It can reduce some risks without preventing all losses.",
-        "Several funds can overlap heavily.",
-        "Look through the labels to understand the underlying holdings."
+        "Diversifying means spreading money across many investments.",
+        "If one does badly, the others can help.",
+        "It lowers some risk, but you can still lose money.",
+        "Two funds can own the same things, so check what is inside."
       ],
       "quiz": [
         {
-          "prompt": "Can diversified investments still lose value?",
+          "prompt": "Can a spread-out mix still lose money?",
           "options": [
             "No",
             "Only without dividends",
             "Yes"
           ],
           "answer_index": 2,
-          "explanation": "Diversification is not a guarantee against loss.",
+          "explanation": "Spreading out lowers risk but does not remove it.",
           "id": "diversification.v1.q1"
         },
         {
-          "prompt": "Two funds both concentrated in the same sector may have what issue?",
+          "prompt": "Two funds both own mostly the same kind of company. What is the problem?",
           "options": [
-            "No relationship",
-            "Overlapping risk",
-            "Guaranteed safety"
+            "They have nothing in common",
+            "They share the same risk",
+            "They are sure to be safe"
           ],
           "answer_index": 1,
-          "explanation": "Different labels can hide similar exposure.",
+          "explanation": "Different names can hide the same risk.",
           "id": "diversification.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "funds"
       ],
@@ -2857,38 +2857,38 @@
       "version": 1,
       "category_id": "markets",
       "title": "The Account and the Investment",
-      "objective": "Explain the account and the investment and apply the concept to a financial comparison.",
+      "objective": "Know the difference between an account and what is in it.",
       "sentences": [
         "A brokerage account holds cash and investments.",
-        "Funding it does not automatically buy a holding.",
-        "Cash accounts use available funds while margin involves borrowing and additional risk.",
-        "Brokerage protection does not cover ordinary market losses."
+        "Putting cash in does not buy anything by itself.",
+        "Margin means borrowing to invest, which adds more risk.",
+        "Brokerage protection does not cover normal market drops."
       ],
       "quiz": [
         {
           "prompt": "Is a brokerage account itself a stock?",
           "options": [
-            "Only when funded",
+            "Only when it has money",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "The account is a container.",
+          "explanation": "The account is like a box that holds investments.",
           "id": "brokerage.v1.q1"
         },
         {
-          "prompt": "What does margin add?",
+          "prompt": "What does using margin add?",
           "options": [
-            "Borrowing and added risk",
-            "Guaranteed gain",
-            "Deposit insurance for stocks"
+            "Borrowing and more risk",
+            "A sure gain",
+            "Bank insurance for stocks"
           ],
           "answer_index": 0,
-          "explanation": "Borrowing can magnify losses.",
+          "explanation": "Borrowing can make losses bigger.",
           "id": "brokerage.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "saving_investing"
       ],
@@ -2932,38 +2932,38 @@
       "version": 1,
       "category_id": "markets",
       "title": "Market or Limit?",
-      "objective": "Explain market or limit? and apply the concept to a financial comparison.",
+      "objective": "Choose between a market order and a limit order.",
       "sentences": [
-        "A market order prioritizes execution without guaranteeing the displayed price.",
-        "A limit order sets a price condition and may not fill.",
-        "Understand the order before confirming.",
-        "An unfilled order creates no holding."
+        "A market order buys or sells right away at the next price.",
+        "That price may be a little different from what you saw.",
+        "A limit order only goes through at your price or better.",
+        "If a limit order never goes through, you own nothing new."
       ],
       "quiz": [
         {
-          "prompt": "Which order specifies a price condition?",
+          "prompt": "Which order lets you set your price?",
           "options": [
             "Limit",
             "Market",
             "Savings transfer"
           ],
           "answer_index": 0,
-          "explanation": "A limit controls the acceptable buy or sell price.",
+          "explanation": "A limit order sets the price you will accept.",
           "id": "orders.v1.q1"
         },
         {
-          "prompt": "Can a limit order remain unfilled?",
+          "prompt": "Can a limit order never go through?",
           "options": [
             "No",
-            "Only if profitable",
+            "Only if it makes money",
             "Yes"
           ],
           "answer_index": 2,
-          "explanation": "The market may not meet its condition.",
+          "explanation": "The price may never reach your limit.",
           "id": "orders.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "brokerage"
       ],
@@ -3014,38 +3014,38 @@
       "version": 1,
       "category_id": "markets",
       "title": "Small Fees Add Up",
-      "objective": "Explain small fees add up and apply the concept to a financial comparison.",
+      "objective": "See how small fees add up.",
       "sentences": [
-        "Fees reduce what an investor retains.",
-        "Percentage and fixed charges can affect small and large accounts differently.",
-        "Compare equivalent services and holdings.",
-        "Lower cost does not remove market risk."
+        "Fees take a bite out of what you keep.",
+        "Some fees are a set amount and some are a percent.",
+        "Compare fees for things that are alike.",
+        "A low fee does not make an investment safe."
       ],
       "quiz": [
         {
-          "prompt": "What do fees do to retained returns?",
+          "prompt": "What do fees do to what you keep?",
           "options": [
-            "Guarantee them",
-            "Eliminate risk",
-            "Reduce them"
+            "Make it sure",
+            "Remove all risk",
+            "Make it smaller"
           ],
           "answer_index": 2,
-          "explanation": "Fees are costs.",
+          "explanation": "Fees are a cost.",
           "id": "fees.v1.q1"
         },
         {
-          "prompt": "One percent of $1,000 is what?",
+          "prompt": "What is 1 percent of $1,000?",
           "options": [
             "$1",
             "$10",
             "$100"
           ],
           "answer_index": 1,
-          "explanation": "One percent is one part in one hundred.",
+          "explanation": "1 percent means 1 out of every 100, so it is $10.",
           "id": "fees.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sec_products",
@@ -3087,38 +3087,38 @@
       "version": 1,
       "category_id": "decisions",
       "title": "Check the Source",
-      "objective": "Explain check the source and apply the concept to a financial comparison.",
+      "objective": "Check where money advice comes from.",
       "sentences": [
-        "A confident claim is not proof.",
-        "Review evidence, uncertainty, compensation, and conflicts of interest.",
-        "Compare with independent reliable sources.",
-        "Another person's goals may differ from yours."
+        "Sounding sure is not the same as being right.",
+        "Ask who is paying the person giving advice.",
+        "Check with other trusted sources.",
+        "Their goals may not be your goals."
       ],
       "quiz": [
         {
-          "prompt": "Why check a promoter's compensation?",
+          "prompt": "Why ask if someone is paid to promote an investment?",
           "options": [
-            "To guarantee profit",
-            "To identify possible conflicts",
-            "To guarantee they are wrong"
+            "To be sure of a profit",
+            "To spot a reason they might be biased",
+            "To prove they are wrong"
           ],
           "answer_index": 1,
-          "explanation": "Incentives can influence a claim.",
+          "explanation": "Being paid can change what someone says.",
           "id": "research.v1.q1"
         },
         {
-          "prompt": "Does follower count prove suitability?",
+          "prompt": "Do lots of followers prove advice is right for you?",
           "options": [
             "No",
             "Yes",
-            "Only above one million"
+            "Only over a million"
           ],
           "answer_index": 0,
-          "explanation": "Popularity is not evidence of suitability.",
+          "explanation": "Being popular does not mean it fits you.",
           "id": "research.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -3160,38 +3160,38 @@
       "version": 1,
       "category_id": "decisions",
       "title": "A Price Move Is Not a Plan",
-      "objective": "Explain a price move is not a plan and apply the concept to a financial comparison.",
+      "objective": "Stay calm when prices move.",
       "sentences": [
-        "A recent price change does not establish what comes next.",
-        "Revisit your goal, time horizon, and need for cash before trading.",
-        "Holding and selling both involve trade-offs.",
-        "No reasonable decision guarantees a favorable outcome."
+        "A price that just went up can still go down.",
+        "Before you trade, think about your goal and when you need the money.",
+        "Keeping and selling both have good and bad sides.",
+        "No smart choice can promise a good result."
       ],
       "quiz": [
         {
-          "prompt": "Does a recent gain guarantee another?",
+          "prompt": "Does a recent rise promise another rise?",
           "options": [
             "No",
             "Yes",
             "Only for famous companies"
           ],
           "answer_index": 0,
-          "explanation": "Past movements do not determine future results.",
+          "explanation": "The past does not decide what happens next.",
           "id": "market_behavior.v1.q1"
         },
         {
-          "prompt": "A $20 holding is worth $18; current change is what?",
+          "prompt": "You bought something for $20. It is worth $18 now. What is the change?",
           "options": [
-            "Plus $2",
-            "Minus $18",
-            "Minus $2"
+            "Up $2",
+            "Down $18",
+            "Down $2"
           ],
           "answer_index": 2,
-          "explanation": "Compare current value with the original value.",
+          "explanation": "$18 is $2 less than $20.",
           "id": "market_behavior.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -3247,38 +3247,38 @@
       "version": 1,
       "category_id": "retirement",
       "title": "Accounts for a Future Goal",
-      "objective": "Explain accounts for a future goal and apply the concept to a financial comparison.",
+      "objective": "Learn what a retirement account is for.",
       "sentences": [
-        "Retirement planning prepares for spending beyond current earning years.",
-        "Account types have eligibility, tax, contribution, and withdrawal rules.",
-        "An account may hold investments rather than being an investment itself.",
-        "Verify applicable rules and choose holdings deliberately."
+        "Retirement is when people stop working, often when they are older.",
+        "Retirement accounts help people save for that time.",
+        "Each kind has its own rules about putting money in and taking it out.",
+        "The account holds investments, so you still choose what to buy."
       ],
       "quiz": [
         {
-          "prompt": "Is a retirement account identical to a particular fund?",
+          "prompt": "Is a retirement account the same as one fund?",
           "options": [
             "Yes",
-            "Only after retirement",
+            "Only after you retire",
             "No"
           ],
           "answer_index": 2,
-          "explanation": "The account and holdings are different.",
+          "explanation": "The account and what it holds are different things.",
           "id": "retirement.v1.q1"
         },
         {
-          "prompt": "Does contributing cash automatically specify how it is invested?",
+          "prompt": "Does putting cash in the account choose your investments for you?",
           "options": [
             "Only on payday",
-            "Not necessarily",
+            "Not always",
             "Always"
           ],
           "answer_index": 1,
-          "explanation": "Account funding and investment selection can be separate steps.",
+          "explanation": "Adding money and picking investments can be two steps.",
           "id": "retirement.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sec_products",
@@ -3313,38 +3313,38 @@
       "version": 1,
       "category_id": "retirement",
       "title": "Understand the Match",
-      "objective": "Explain understand the match and apply the concept to a financial comparison.",
+      "objective": "Understand an employer match.",
       "sentences": [
-        "An employer may add retirement contributions under a plan formula.",
-        "Eligibility, contribution requirements, and vesting vary.",
-        "Read the actual plan before counting benefits.",
-        "A match does not remove investment risk or every other financial priority."
+        "Some jobs add money to your retirement account when you save.",
+        "This is called a match.",
+        "Each plan has its own rules for how much and when.",
+        "Read the real plan before you count on the match."
       ],
       "quiz": [
         {
-          "prompt": "What must you check before counting a match?",
+          "prompt": "What must you check before you count on a match?",
           "options": [
-            "Only the account logo",
-            "Plan formula and eligibility",
-            "Only a coworker's guess"
+            "Only the logo",
+            "The plan's rules and who can join",
+            "A coworker's guess"
           ],
           "answer_index": 1,
-          "explanation": "The plan defines the contribution.",
+          "explanation": "The plan decides the match.",
           "id": "employer_match.v1.q1"
         },
         {
-          "prompt": "A fictional plan matches half of a qualifying $100 contribution; match is what?",
+          "prompt": "A made-up plan adds half of what you save. You save $100. How much is the match?",
           "options": [
             "$50",
             "$100",
             "$150"
           ],
           "answer_index": 0,
-          "explanation": "Half of 100 is 50.",
+          "explanation": "Half of $100 is $50.",
           "id": "employer_match.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "retirement"
       ],
@@ -3381,38 +3381,38 @@
       "version": 1,
       "category_id": "retirement",
       "title": "Tax Timing in Retirement Accounts",
-      "objective": "Explain tax timing in retirement accounts and apply the concept to a financial comparison.",
+      "objective": "Compare when you pay tax on retirement savings.",
       "sentences": [
-        "Traditional and Roth arrangements differ in tax treatment.",
-        "Eligibility and qualified withdrawal rules matter.",
-        "Which is suitable depends on circumstances and future uncertainty.",
-        "Verify current rules rather than assuming one always wins."
+        "Roth and traditional accounts handle tax at different times.",
+        "With one you pay tax now, and with the other you pay later.",
+        "Which is better depends on the person.",
+        "Rules change, so check the current ones."
       ],
       "quiz": [
         {
-          "prompt": "Is one tax treatment best for everyone?",
+          "prompt": "Is one kind of account best for everyone?",
           "options": [
             "No",
             "Yes",
-            "Only for celebrities"
+            "Only for famous people"
           ],
           "answer_index": 0,
-          "explanation": "Circumstances and applicable rules differ.",
+          "explanation": "People and rules are different.",
           "id": "roth_traditional.v1.q1"
         },
         {
-          "prompt": "What should you verify before using an account?",
+          "prompt": "What should you check before you use one?",
           "options": [
-            "Only a nickname",
-            "Only recent fund returns",
-            "Eligibility and tax rules"
+            "Only its nickname",
+            "Only how its funds did last year",
+            "Who can use it and its tax rules"
           ],
           "answer_index": 2,
-          "explanation": "Account rules affect the decision.",
+          "explanation": "The rules affect the choice.",
           "id": "roth_traditional.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "retirement"
       ],
@@ -3449,38 +3449,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "A Mix That Fits the Goal",
-      "objective": "Explain a mix that fits the goal and apply the concept to a financial comparison.",
+      "objective": "Pick a mix of investments that fits your goal.",
       "sentences": [
-        "Asset allocation is how a portfolio is divided among asset types.",
-        "Match the mix to goals, time horizon, and ability to absorb losses.",
-        "Check concentration and overlap.",
-        "A suitable mix still has uncertain returns."
+        "Asset allocation is how you split money between kinds of investments.",
+        "Match the mix to your goal and when you need the money.",
+        "Check that you do not own too much of one thing.",
+        "Even a good mix can go down."
       ],
       "quiz": [
         {
-          "prompt": "What should guide allocation?",
+          "prompt": "What should guide your mix?",
           "options": [
-            "Only last week's winner",
-            "Only a friend's mix",
-            "Goals, horizon, and loss capacity"
+            "Last week's winner",
+            "A friend's mix",
+            "Your goals, time, and how much loss you can handle"
           ],
           "answer_index": 2,
-          "explanation": "The portfolio should fit the owner's situation.",
+          "explanation": "The mix should fit you.",
           "id": "allocation.v1.q1"
         },
         {
-          "prompt": "A $100 portfolio with $60 stock exposure has what stock share?",
+          "prompt": "You have $100. $60 is in stocks. What percent is in stocks?",
           "options": [
             "160 percent",
             "60 percent",
             "40 percent"
           ],
           "answer_index": 1,
-          "explanation": "60 divided by 100 is 60 percent.",
+          "explanation": "$60 out of $100 is 60 percent.",
           "id": "allocation.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "diversification"
       ],
@@ -3517,38 +3517,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Returning to Your Intended Mix",
-      "objective": "Explain returning to your intended mix and apply the concept to a financial comparison.",
+      "objective": "Bring your mix back to your plan.",
       "sentences": [
-        "Price changes can move a portfolio away from its intended allocation.",
-        "Rebalancing adjusts the mix toward a chosen plan.",
-        "Consider costs, taxes, and new contributions.",
-        "It is different from constantly chasing recent winners."
+        "Prices move, so your mix can drift from your plan.",
+        "Rebalancing moves it back toward the plan.",
+        "Think about fees and taxes when you do it.",
+        "It is not the same as chasing what went up last."
       ],
       "quiz": [
         {
-          "prompt": "What is rebalancing intended to do?",
+          "prompt": "What is rebalancing for?",
           "options": [
-            "Pick the next winner",
-            "Restore a planned mix",
-            "Guarantee profit"
+            "Picking the next winner",
+            "Getting back to your planned mix",
+            "Making a sure profit"
           ],
           "answer_index": 1,
-          "explanation": "It manages allocation rather than predicting prices.",
+          "explanation": "It keeps your mix on plan instead of guessing prices.",
           "id": "rebalancing.v1.q1"
         },
         {
-          "prompt": "A $100 portfolio has $70 stocks but a $60 target; excess is what?",
+          "prompt": "You have $100. Stocks are $70, but your plan says $60. How much extra is in stocks?",
           "options": [
             "$10",
             "$130",
             "$60"
           ],
           "answer_index": 0,
-          "explanation": "Compare current stock value with the target.",
+          "explanation": "$70 take away $60 is $10.",
           "id": "rebalancing.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "allocation"
       ],
@@ -3585,38 +3585,38 @@
       "version": 1,
       "category_id": "income",
       "title": "When Income Changes",
-      "objective": "Explain when income changes and apply the concept to a financial comparison.",
+      "objective": "Plan for pay that goes up and down.",
       "sentences": [
-        "Income can vary or stop while commitments continue.",
-        "Plan using reliable resources and realistic scenarios.",
-        "Accessible reserves and flexible costs can help bridge gaps.",
-        "A high earning period is not a guarantee of future income."
+        "Pay can change or stop, but bills keep coming.",
+        "Plan with money you can count on.",
+        "Savings and costs you can cut can help in slow times.",
+        "A great month does not promise the next one."
       ],
       "quiz": [
         {
-          "prompt": "Does a strong month guarantee the next?",
+          "prompt": "Does one great month promise the next?",
           "options": [
             "No",
             "Yes",
-            "Only with a contract title"
+            "Only with a contract"
           ],
           "answer_index": 0,
-          "explanation": "Income can change under actual terms and circumstances.",
+          "explanation": "Pay can change.",
           "id": "income_uncertainty.v1.q1"
         },
         {
-          "prompt": "A $300 reserve covering $100 of expenses each month lasts how long without other changes?",
+          "prompt": "You have $300 saved and spend $100 each month. How long will it last?",
           "options": [
             "One month",
             "Six months",
             "Three months"
           ],
           "answer_index": 2,
-          "explanation": "Divide reserves by monthly expenses.",
+          "explanation": "$300 split into $100 months is 3 months.",
           "id": "income_uncertainty.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -3651,38 +3651,38 @@
       "version": 1,
       "category_id": "contracts",
       "title": "Read What You Are Promising",
-      "objective": "Explain read what you are promising and apply the concept to a financial comparison.",
+      "objective": "Read what you promise in a contract.",
       "sentences": [
-        "Contracts define payments, duties, timing, and other conditions.",
-        "A headline amount may depend on milestones or other requirements.",
-        "Review exit rules and obligations before agreeing.",
-        "Seek qualified help for terms you do not understand."
+        "A contract says who pays, who does what, and when.",
+        "The big number may only come if you finish certain steps.",
+        "Check how to get out and what you must do.",
+        "Ask a trusted adult or expert about anything unclear."
       ],
       "quiz": [
         {
-          "prompt": "Does a headline contract amount explain all conditions?",
+          "prompt": "Does the big number in a contract tell you everything?",
           "options": [
             "Yes",
-            "Only if large",
+            "Only if it is large",
             "No"
           ],
           "answer_index": 2,
-          "explanation": "Terms determine what must happen and when.",
+          "explanation": "The rules say what must happen and when.",
           "id": "contracts.v1.q1"
         },
         {
-          "prompt": "A $1,000 contract pays $400 first; unpaid remainder is what?",
+          "prompt": "A $1,000 contract pays $400 first. How much is still to come?",
           "options": [
             "$400",
             "$600",
             "$1,400"
           ],
           "answer_index": 1,
-          "explanation": "Subtract the initial payment from the total.",
+          "explanation": "$1,000 take away $400 is $600.",
           "id": "contracts.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -3717,38 +3717,38 @@
       "version": 1,
       "category_id": "contracts",
       "title": "Advice Has Terms Too",
-      "objective": "Explain advice has terms too and apply the concept to a financial comparison.",
+      "objective": "Check a money adviser before you hire one.",
       "sentences": [
-        "Financial professionals have different roles and compensation.",
-        "Check registration, background, services, fees, and conflicts through appropriate independent sources.",
-        "A professional cannot guarantee market outcomes.",
-        "Understand what you are paying for before agreeing."
+        "Money advisers do different jobs and get paid in different ways.",
+        "Look up their background, fees, and any reason to be biased.",
+        "No adviser can promise how markets will do.",
+        "Know what you are paying for before you agree."
       ],
       "quiz": [
         {
           "prompt": "What should you check about an adviser?",
           "options": [
-            "Only an office address",
-            "Credentials, background, fees, and conflicts",
-            "Only fame"
+            "Only their address",
+            "Their background, fees, and possible bias",
+            "Only if they are famous"
           ],
           "answer_index": 1,
-          "explanation": "Independent checks and terms matter.",
+          "explanation": "Checking on your own and knowing the fees matters.",
           "id": "adviser.v1.q1"
         },
         {
-          "prompt": "A hypothetical 1 percent fee on $10,000 is what for that calculation?",
+          "prompt": "A made-up fee is 1 percent of $10,000. How much is it?",
           "options": [
             "$100",
             "$1,000",
             "$10"
           ],
           "answer_index": 0,
-          "explanation": "Multiply 10000 by 0.01; actual billing terms may differ.",
+          "explanation": "1 percent of $10,000 is $100. Real fees can work differently.",
           "id": "adviser.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sec_advisers"
@@ -3782,38 +3782,38 @@
       "version": 1,
       "category_id": "business",
       "title": "Revenue Is Not Profit",
-      "objective": "Explain revenue is not profit and apply the concept to a financial comparison.",
+      "objective": "Tell revenue and profit apart.",
       "sentences": [
-        "Revenue is money earned from sales before expenses.",
-        "Profit subtracts relevant costs under the accounting method used.",
-        "Cash available can differ from either figure because of timing.",
-        "Keep business records that distinguish all three."
+        "Revenue is all the money a business takes in from sales.",
+        "Profit is what is left after paying the costs.",
+        "Cash in the bank can be different because of timing.",
+        "Good records keep these three apart."
       ],
       "quiz": [
         {
-          "prompt": "Is revenue automatically profit?",
+          "prompt": "Is revenue the same as profit?",
           "options": [
             "No",
             "Yes",
             "Only for small businesses"
           ],
           "answer_index": 0,
-          "explanation": "Costs must be considered.",
+          "explanation": "You still have to take away the costs.",
           "id": "revenue_profit.v1.q1"
         },
         {
-          "prompt": "$500 revenue minus $350 costs leaves what before other expenses and taxes?",
+          "prompt": "Sales are $500 and costs are $350. What is left before other costs and taxes?",
           "options": [
             "$850",
             "$350",
             "$150"
           ],
           "answer_index": 2,
-          "explanation": "Subtract the stated costs.",
+          "explanation": "$500 take away $350 is $150.",
           "id": "revenue_profit.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "sba_finance"
@@ -3847,38 +3847,38 @@
       "version": 1,
       "category_id": "business",
       "title": "Costs That Move Differently",
-      "objective": "Explain costs that move differently and apply the concept to a financial comparison.",
+      "objective": "Sort costs that stay the same from costs that change.",
       "sentences": [
-        "Fixed costs do not change directly with each extra unit within a relevant range.",
-        "Variable costs change with activity.",
-        "Both belong in a realistic budget.",
-        "A cost can behave differently at another scale or under another contract."
+        "Fixed costs stay the same when you make more, like rent.",
+        "Variable costs grow when you make more, like materials.",
+        "A good plan counts both kinds.",
+        "A cost can change type if the business grows a lot."
       ],
       "quiz": [
         {
-          "prompt": "Which is typically variable in a simple production example?",
+          "prompt": "Which cost grows when you make more items?",
           "options": [
-            "A fixed monthly workspace fee",
-            "A fixed software license",
-            "Materials per item"
+            "A set monthly rent",
+            "A set software fee",
+            "Materials for each item"
           ],
           "answer_index": 2,
-          "explanation": "Materials increase as more items are produced.",
+          "explanation": "More items need more materials.",
           "id": "fixed_variable.v1.q1"
         },
         {
-          "prompt": "$5 materials for each of 10 items totals what?",
+          "prompt": "Materials cost $5 for each item. You make 10. What is the total?",
           "options": [
             "$5",
             "$50",
             "$15"
           ],
           "answer_index": 1,
-          "explanation": "Multiply unit cost by quantity.",
+          "explanation": "$5 times 10 is $50.",
           "id": "fixed_variable.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "sba_finance"
@@ -3912,38 +3912,38 @@
       "version": 1,
       "category_id": "business",
       "title": "Covering the Costs",
-      "objective": "Explain covering the costs and apply the concept to a financial comparison.",
+      "objective": "Find how many sales cover your costs.",
       "sentences": [
-        "Break-even is where revenue covers the stated costs.",
-        "Contribution per unit is price minus variable cost.",
-        "Divide relevant fixed costs by positive contribution to estimate required units.",
-        "Check the assumptions before treating the result as a forecast."
+        "Break-even is when sales just cover the costs.",
+        "Contribution is the price minus the cost of making one item.",
+        "Divide fixed costs by contribution to find how many to sell.",
+        "The answer is a guess, so check what you assumed."
       ],
       "quiz": [
         {
-          "prompt": "What is contribution per unit?",
+          "prompt": "What is contribution for each item?",
           "options": [
-            "Revenue without costs",
-            "Price minus variable cost",
-            "Price plus every debt"
+            "Sales with no costs",
+            "Price minus the cost to make it",
+            "Price plus all debts"
           ],
           "answer_index": 1,
-          "explanation": "Contribution helps cover fixed costs.",
+          "explanation": "Contribution helps pay the fixed costs.",
           "id": "break_even.v1.q1"
         },
         {
-          "prompt": "$100 fixed cost and $10 contribution per item require how many items to break even?",
+          "prompt": "Fixed costs are $100. Each item adds $10. How many items to break even?",
           "options": [
             "10",
             "100",
             "5"
           ],
           "answer_index": 0,
-          "explanation": "Divide 100 by 10.",
+          "explanation": "$100 split by $10 is 10 items.",
           "id": "break_even.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "fixed_variable"
       ],
@@ -3979,38 +3979,38 @@
       "version": 1,
       "category_id": "business",
       "title": "A Price That Can Work",
-      "objective": "Explain a price that can work and apply the concept to a financial comparison.",
+      "objective": "Set a price that can work.",
       "sentences": [
-        "Pricing should account for costs, customer value, and realistic demand.",
-        "Discounting may increase sales without improving profit.",
-        "Compare the contribution and workload of an offer.",
-        "A higher price also does not guarantee customers will buy."
+        "A good price covers costs and fits what buyers will pay.",
+        "A sale can bring more buyers but less profit.",
+        "Check how much each sale really adds.",
+        "A higher price does not promise people will buy."
       ],
       "quiz": [
         {
-          "prompt": "Can a discount increase sales while reducing profit?",
+          "prompt": "Can a discount bring more sales but less profit?",
           "options": [
             "Yes",
             "No",
-            "Only for large firms"
+            "Only for big companies"
           ],
           "answer_index": 0,
-          "explanation": "More volume may not cover lower contribution.",
+          "explanation": "Selling more at a lower profit may not be enough.",
           "id": "pricing.v1.q1"
         },
         {
-          "prompt": "Price $50 minus variable cost $30 gives what contribution?",
+          "prompt": "The price is $50 and it costs $30 to make. What is the contribution?",
           "options": [
             "$80",
             "$30",
             "$20"
           ],
           "answer_index": 2,
-          "explanation": "Subtract variable cost from price.",
+          "explanation": "$50 take away $30 is $20.",
           "id": "pricing.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "revenue_profit"
       ],
@@ -4046,38 +4046,38 @@
       "version": 1,
       "category_id": "business",
       "title": "An Invoice Is Not Cash",
-      "objective": "Explain an invoice is not cash and apply the concept to a financial comparison.",
+      "objective": "Remember that a bill you sent is not cash yet.",
       "sentences": [
-        "Accounts receivable are amounts customers owe.",
-        "They are not already available bank funds.",
-        "Payment timing, clear terms, and follow-up affect cash flow.",
-        "Do not spend an expected receipt as though it has cleared."
+        "Receivables are money customers still owe you.",
+        "It is not in the bank yet.",
+        "Clear due dates and reminders help you get paid.",
+        "Do not spend it until it really arrives."
       ],
       "quiz": [
         {
-          "prompt": "Is an unpaid invoice spendable bank cash?",
+          "prompt": "Can you spend money a customer has not paid yet?",
           "options": [
             "Yes",
-            "Only after printing it",
+            "Only after printing the bill",
             "No"
           ],
           "answer_index": 2,
-          "explanation": "It is a claim to payment, not cleared cash.",
+          "explanation": "It is owed to you, but it is not cash yet.",
           "id": "receivables.v1.q1"
         },
         {
-          "prompt": "$600 invoiced with $200 collected leaves what receivable?",
+          "prompt": "You billed $600 and got $200. How much is still owed?",
           "options": [
             "$200",
             "$400",
             "$800"
           ],
           "answer_index": 1,
-          "explanation": "Subtract collected money from the invoice.",
+          "explanation": "$600 take away $200 is $400.",
           "id": "receivables.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sba_finance"
@@ -4111,38 +4111,38 @@
       "version": 1,
       "category_id": "business",
       "title": "Funding the Gap",
-      "objective": "Explain funding the gap and apply the concept to a financial comparison.",
+      "objective": "Plan cash for work you will be paid for later.",
       "sentences": [
-        "Operations may require cash before a customer pays.",
-        "Forecast the gap between receipts and required payments.",
-        "A large contract can create pressure despite expected profit.",
-        "Compare deposits, phased work, reserves, and financing under clear terms."
+        "A business may have to pay costs before customers pay.",
+        "Plan for that gap between paying and getting paid.",
+        "A big job can cause cash trouble even if it makes a profit.",
+        "Deposits, steps, savings, or a clear loan can fill the gap."
       ],
       "quiz": [
         {
-          "prompt": "Can a profitable contract cause a cash shortage?",
+          "prompt": "Can a job that makes a profit still leave you short of cash?",
           "options": [
-            "Only when free",
+            "Only when it is free",
             "Yes",
             "No"
           ],
           "answer_index": 1,
-          "explanation": "Costs can arrive before receipts.",
+          "explanation": "Costs can come before the payment.",
           "id": "working_capital.v1.q1"
         },
         {
-          "prompt": "$500 upfront costs with $300 available leaves what gap?",
+          "prompt": "A job needs $500 up front. You have $300. How big is the gap?",
           "options": [
             "$200",
             "$800",
             "$300"
           ],
           "answer_index": 0,
-          "explanation": "Subtract available cash from required cost.",
+          "explanation": "$500 take away $300 is $200.",
           "id": "working_capital.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sba_finance"
@@ -4176,38 +4176,38 @@
       "version": 1,
       "category_id": "business",
       "title": "Borrowing or Sharing Ownership",
-      "objective": "Explain borrowing or sharing ownership and apply the concept to a financial comparison.",
+      "objective": "Compare borrowing money with selling part of a business.",
       "sentences": [
-        "Debt creates repayment obligations under terms.",
-        "Equity gives an ownership interest and can change control and future profit shares.",
-        "Compare costs, risk, flexibility, and expectations.",
-        "Neither source is free money."
+        "Debt means borrowing money and paying it back.",
+        "Equity means selling part of the business to an investor.",
+        "An investor may get a say and a share of future profit.",
+        "Neither way is free money."
       ],
       "quiz": [
         {
-          "prompt": "What does equity financing exchange?",
+          "prompt": "What does a business give up with equity?",
           "options": [
-            "An ownership interest",
-            "A guaranteed gift",
-            "Nothing"
+            "Part of the ownership",
+            "Nothing, it is a gift",
+            "Nothing at all"
           ],
           "answer_index": 0,
-          "explanation": "Investors receive an interest under agreed terms.",
+          "explanation": "Investors get a part of the business.",
           "id": "debt_equity.v1.q1"
         },
         {
-          "prompt": "Does borrowing ordinarily require repayment under terms?",
+          "prompt": "Does borrowed money usually have to be paid back?",
           "options": [
             "No",
-            "Only when profitable",
+            "Only if the business does well",
             "Yes"
           ],
           "answer_index": 2,
-          "explanation": "Debt creates obligations independent of hoped-for success.",
+          "explanation": "A loan must be paid back even if things go badly.",
           "id": "debt_equity.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sba_finance"
@@ -4241,38 +4241,38 @@
       "version": 1,
       "category_id": "business",
       "title": "A Smaller Slice of a Changed Pie",
-      "objective": "Explain a smaller slice of a changed pie and apply the concept to a financial comparison.",
+      "objective": "See how new owners change your share.",
       "sentences": [
-        "Issuing ownership interests can reduce an existing owner's percentage.",
-        "The business may gain resources in exchange.",
-        "Consider valuation, control, and agreement terms.",
-        "A smaller percentage is not automatically a worse outcome."
+        "When a business adds new owners, your slice can get smaller.",
+        "In return, the business may get money to grow.",
+        "Check how much the business is worth and who gets control.",
+        "A smaller slice of a bigger business is not always worse."
       ],
       "quiz": [
         {
-          "prompt": "What is ownership dilution?",
+          "prompt": "What is dilution?",
           "options": [
             "A bank fee",
-            "Guaranteed business failure",
-            "A reduction in an existing percentage interest"
+            "A sure business failure",
+            "Your share of ownership getting smaller"
           ],
           "answer_index": 2,
-          "explanation": "New ownership can change relative shares.",
+          "explanation": "New owners change how big each slice is.",
           "id": "dilution.v1.q1"
         },
         {
-          "prompt": "If 100 old shares remain and 100 new shares are issued, the old shares represent what of 200 total?",
+          "prompt": "You own 100 shares. The business adds 100 new shares. What part of all 200 is yours?",
           "options": [
             "25 percent",
             "50 percent",
             "100 percent"
           ],
           "answer_index": 1,
-          "explanation": "100 divided by 200 equals half.",
+          "explanation": "100 out of 200 is half, or 50 percent.",
           "id": "dilution.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "debt_equity"
       ],
@@ -4308,38 +4308,38 @@
       "version": 1,
       "category_id": "business",
       "title": "Business Money and Personal Money",
-      "objective": "Explain business money and personal money and apply the concept to a financial comparison.",
+      "objective": "Keep business money and personal money apart.",
       "sentences": [
-        "Business and personal funds serve different responsibilities.",
-        "Record transfers between them clearly.",
-        "An owner draw is not a new customer sale.",
-        "A business account balance is not automatically money safe to spend personally."
+        "Business money and personal money have different jobs.",
+        "Write down every move between them.",
+        "An owner draw is when the owner pays themself from the business.",
+        "A draw is not a new sale."
       ],
       "quiz": [
         {
           "prompt": "Is an owner draw a new sale?",
           "options": [
-            "Only above $100",
+            "Only over $100",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "It transfers existing funds.",
+          "explanation": "It just moves money the business already had.",
           "id": "separate_funds.v1.q1"
         },
         {
-          "prompt": "$500 business cash with a $100 draw leaves what business cash before other changes?",
+          "prompt": "The business has $500. The owner takes a $100 draw. What does the business have left?",
           "options": [
             "$400",
             "$600",
             "$100"
           ],
           "answer_index": 0,
-          "explanation": "The personal account receives the same transfer; combined cash is unchanged.",
+          "explanation": "$500 take away $100 is $400. The owner's own account gets the $100.",
           "id": "separate_funds.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "sba_finance"
@@ -4373,38 +4373,38 @@
       "version": 1,
       "category_id": "tax",
       "title": "Setting Aside Is Not Paying Tax",
-      "objective": "Explain setting aside is not paying tax and apply the concept to a financial comparison.",
+      "objective": "Save for taxes you will owe later.",
       "sentences": [
-        "Income without sufficient withholding can create a future tax obligation.",
-        "Keep records and estimate using qualified help and applicable rules.",
-        "A reserve is money set aside, not a tax payment or a deduction by itself.",
-        "Review the estimate when income changes."
+        "Some pay has no tax taken out, so tax may be due later.",
+        "A tax reserve is money you set aside for that bill.",
+        "Setting money aside is not the same as paying the tax.",
+        "Get trusted help to guess the amount, and check it again."
       ],
       "quiz": [
         {
-          "prompt": "Does moving money to a reserve mean tax is paid?",
+          "prompt": "Does moving money into a tax reserve mean the tax is paid?",
           "options": [
             "No",
             "Yes",
-            "Only if labeled tax"
+            "Only if you name it tax"
           ],
           "answer_index": 0,
-          "explanation": "A reserve remains an asset until an actual payment.",
+          "explanation": "The money is still yours until you really pay.",
           "id": "tax_reserve.v1.q1"
         },
         {
-          "prompt": "Moving $40 from $200 into a reserve leaves unrestricted cash of what?",
+          "prompt": "You have $200 and move $40 into a tax reserve. How much is free to use?",
           "options": [
             "$240",
             "$40",
             "$160"
           ],
           "answer_index": 2,
-          "explanation": "The combined cash remains $200.",
+          "explanation": "$200 take away $40 is $160. You still have $200 in total.",
           "id": "tax_reserve.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -4439,38 +4439,38 @@
       "version": 1,
       "category_id": "business",
       "title": "What Is Owned and Owed",
-      "objective": "Explain what is owned and owed and apply the concept to a financial comparison.",
+      "objective": "Read what a business owns and owes.",
       "sentences": [
-        "A balance sheet summarizes assets, liabilities, and equity at a point in time.",
-        "Cash is only one asset.",
-        "Loans and unpaid obligations belong among liabilities.",
-        "Profit over a period is a different measure."
+        "A balance sheet lists what a business owns and what it owes.",
+        "Cash is only one thing a business owns.",
+        "Loans and unpaid bills are things it owes.",
+        "Profit over a month is a different number."
       ],
       "quiz": [
         {
-          "prompt": "Does a balance sheet describe only cash?",
+          "prompt": "Does a balance sheet show only cash?",
           "options": [
             "Yes",
-            "Only for a small firm",
+            "Only for a small business",
             "No"
           ],
           "answer_index": 2,
-          "explanation": "It includes other assets and liabilities.",
+          "explanation": "It shows everything owned and owed.",
           "id": "balance_sheet.v1.q1"
         },
         {
-          "prompt": "$1,000 assets minus $600 liabilities gives what equity?",
+          "prompt": "A business owns $1,000 of things and owes $600. What is left for the owner?",
           "options": [
             "$600",
             "$400",
             "$1,600"
           ],
           "answer_index": 1,
-          "explanation": "Subtract liabilities from assets.",
+          "explanation": "$1,000 take away $600 is $400.",
           "id": "balance_sheet.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "sba_finance"
@@ -4504,38 +4504,38 @@
       "version": 1,
       "category_id": "decisions",
       "title": "What Matters From Here",
-      "objective": "Explain what matters from here and apply the concept to a financial comparison.",
+      "objective": "Decide based on what happens next.",
       "sentences": [
-        "A sunk cost has already been incurred and cannot be recovered by the next decision.",
-        "It does not by itself justify more spending.",
-        "Compare future costs, benefits, and alternatives.",
-        "Changing direction can be reasonable when information changes."
+        "A sunk cost is money already spent that you cannot get back.",
+        "It is not a good reason to spend even more.",
+        "Think about what each choice will cost and give you from now on.",
+        "It is OK to change your mind when you learn something new."
       ],
       "quiz": [
         {
-          "prompt": "Should past spending alone force another purchase?",
+          "prompt": "Should money you already spent make you buy more?",
           "options": [
-            "Only if embarrassing",
+            "Only if you feel silly",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "The next decision depends on future consequences.",
+          "explanation": "Think about what comes next, not what is gone.",
           "id": "sunk_cost.v1.q1"
         },
         {
-          "prompt": "A $20 research trip does not provide how much of a new $100 payment?",
+          "prompt": "You spent $20 last week. How much of a new $100 bill does that $20 pay?",
           "options": [
-            "Any of the new $100",
+            "None of it",
             "Exactly $20",
             "Exactly $80"
           ],
           "answer_index": 0,
-          "explanation": "The earlier cost is not available money.",
+          "explanation": "Money already spent cannot pay a new bill.",
           "id": "sunk_cost.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -4577,38 +4577,38 @@
       "version": 1,
       "category_id": "housing",
       "title": "Property Is an Investment Too",
-      "objective": "Explain property is an investment too and apply the concept to a financial comparison.",
+      "objective": "See the costs that come with owning property.",
       "sentences": [
-        "Property can have income, costs, debt, and uncertain value.",
-        "Maintenance, vacancies, fees, taxes, and insurance affect results.",
-        "Selling can take time and cost money.",
-        "A rental headline is not guaranteed profit or ready cash."
+        "Owning a home to rent out brings rent, costs, and risk.",
+        "Repairs, empty months, taxes, and insurance cut into the rent.",
+        "Selling a home can take a long time and cost money.",
+        "A big rent number is not the same as profit."
       ],
       "quiz": [
         {
-          "prompt": "Is advertised rent the same as profit?",
+          "prompt": "Is the rent you collect the same as profit?",
           "options": [
             "No",
             "Yes",
-            "Only with tenants"
+            "Only with renters"
           ],
           "answer_index": 0,
-          "explanation": "Expenses and financing must be considered.",
+          "explanation": "You still have to pay the costs.",
           "id": "real_estate.v1.q1"
         },
         {
-          "prompt": "$1,000 rent minus $700 stated costs leaves what before other items?",
+          "prompt": "Rent is $1,000 and costs are $700. What is left before other costs?",
           "options": [
             "$1,700",
             "$700",
             "$300"
           ],
           "answer_index": 2,
-          "explanation": "Subtract the stated costs.",
+          "explanation": "$1,000 take away $700 is $300.",
           "id": "real_estate.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -4643,38 +4643,38 @@
       "version": 1,
       "category_id": "planning",
       "title": "Giving With a Plan",
-      "objective": "Explain giving with a plan and apply the concept to a financial comparison.",
+      "objective": "Give in a way that fits your plan.",
       "sentences": [
-        "Giving can reflect personal values and support others.",
-        "Verify the recipient and any conditions.",
-        "Choose an amount that fits obligations and resources.",
-        "Do not assume every donation creates a tax benefit."
+        "Giving can help others and show what you care about.",
+        "Check that the group or person is real.",
+        "Give an amount that still lets you pay your bills.",
+        "A gift does not always lower your taxes."
       ],
       "quiz": [
         {
-          "prompt": "What should you verify before donating?",
+          "prompt": "What should you check before you give money?",
           "options": [
             "Only an urgent message",
-            "Only a celebrity endorsement",
-            "The recipient and use of funds"
+            "Only a famous person's post",
+            "Who gets it and how it will be used"
           ],
           "answer_index": 2,
-          "explanation": "Check independently that the recipient is legitimate.",
+          "explanation": "Make sure the group is real on your own.",
           "id": "giving.v1.q1"
         },
         {
-          "prompt": "A $15 gift from $60 leaves what?",
+          "prompt": "You have $60 and give $15. How much is left?",
           "options": [
             "$15",
             "$45",
             "$75"
           ],
           "answer_index": 1,
-          "explanation": "Subtract the gift.",
+          "explanation": "$60 take away $15 is $45.",
           "id": "giving.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -4709,38 +4709,38 @@
       "version": 1,
       "category_id": "decisions",
       "title": "Helping Without Overpromising",
-      "objective": "Explain helping without overpromising and apply the concept to a financial comparison.",
+      "objective": "Help others without promising too much.",
       "sentences": [
-        "Support can involve money, time, or practical help.",
-        "Check your own commitments before promising money.",
-        "Clarify whether money is a gift or loan.",
-        "Declining a payment does not mean you cannot care about someone."
+        "You can help with money, time, or a hand.",
+        "Check your own bills before you promise money.",
+        "Say clearly if money is a gift or a loan.",
+        "Saying no to money does not mean you do not care."
       ],
       "quiz": [
         {
-          "prompt": "Must helpful support always involve money?",
+          "prompt": "Does helping someone always mean giving money?",
           "options": [
             "Only for family",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "Time and practical help can matter.",
+          "explanation": "Time and help count too.",
           "id": "boundaries.v1.q1"
         },
         {
-          "prompt": "A $25 gift from $100 leaves what?",
+          "prompt": "You have $100 and give a $25 gift. How much is left?",
           "options": [
             "$75",
             "$125",
             "$25"
           ],
           "answer_index": 0,
-          "explanation": "Subtract the gift.",
+          "explanation": "$100 take away $25 is $75.",
           "id": "boundaries.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -4782,38 +4782,38 @@
       "version": 1,
       "category_id": "saving",
       "title": "Accessible When Needed",
-      "objective": "Explain accessible when needed and apply the concept to a financial comparison.",
+      "objective": "Know which money you can reach fast.",
       "sentences": [
-        "Liquidity describes how readily an asset can be turned into usable money.",
-        "Selling may take time or expose you to a loss.",
-        "A valuable asset is not always suitable for an imminent bill.",
-        "Match accessible resources with payment timing."
+        "Liquidity means how fast you can turn something into cash.",
+        "Selling something can take time and may lose money.",
+        "Something valuable may not help with a bill due today.",
+        "Keep enough cash you can reach for bills that are due soon."
       ],
       "quiz": [
         {
-          "prompt": "Does a valuable asset always solve a bill due today?",
+          "prompt": "Can something valuable always pay a bill due today?",
           "options": [
             "No",
             "Yes",
-            "Only if called an investment"
+            "Only if it is called an investment"
           ],
           "answer_index": 0,
-          "explanation": "Access and timing matter.",
+          "explanation": "How fast you can get the money matters.",
           "id": "liquidity.v1.q1"
         },
         {
-          "prompt": "$80 accessible cash against a $100 bill leaves what gap?",
+          "prompt": "You have $80 you can reach. The bill is $100. How short are you?",
           "options": [
             "$180",
             "$80",
             "$20"
           ],
           "answer_index": 2,
-          "explanation": "Subtract accessible money from the bill.",
+          "explanation": "$100 take away $80 is $20.",
           "id": "liquidity.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -4848,38 +4848,38 @@
       "version": 1,
       "category_id": "security",
       "title": "The Too-Good Promise",
-      "objective": "Explain the too-good promise and apply the concept to a financial comparison.",
+      "objective": "Spot a promise that is too good to be true.",
       "sentences": [
-        "High returns without risk are a warning sign.",
-        "Check the investment and promoter independently.",
-        "Secrecy, urgency, and recruitment pressure deserve scrutiny.",
-        "Choosing not to send money preserves options while you investigate."
+        "Be careful when someone promises big money with no risk.",
+        "Check the person and the offer on your own.",
+        "Watch out if they rush you, ask for secrets, or want your friends to join.",
+        "You can wait. Do not send money while you check."
       ],
       "quiz": [
         {
-          "prompt": "Which is a warning sign?",
+          "prompt": "Which one is a warning sign?",
           "options": [
-            "Clear discussion of losses",
-            "Time to review documents",
-            "Guaranteed high return with no risk"
+            "They tell you how you could lose money",
+            "They give you time to read",
+            "They promise big money with no risk"
           ],
           "answer_index": 2,
-          "explanation": "The promise hides or denies risk.",
+          "explanation": "Real investments always have some risk.",
           "id": "guaranteed_return.v1.q1"
         },
         {
-          "prompt": "Does a testimonial establish that returns are guaranteed?",
+          "prompt": "Does a happy customer story prove the money is guaranteed?",
           "options": [
             "Only on video",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "A testimonial is not a guarantee or independent verification.",
+          "explanation": "A story is not a promise or proof.",
           "id": "guaranteed_return.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -4914,38 +4914,38 @@
       "version": 1,
       "category_id": "investing",
       "title": "Measuring the Whole Result",
-      "objective": "Explain measuring the whole result and apply the concept to a financial comparison.",
+      "objective": "Measure how an investment really did.",
       "sentences": [
-        "Performance includes income and value changes over a stated period.",
-        "Compare costs and relevant risk as well as returns.",
-        "Deposits are not investment gains.",
-        "Distinguish realized results from changes in holdings not sold."
+        "Performance is how much an investment grew or fell over time.",
+        "Count payments and price changes, and take away fees.",
+        "Money you add yourself is not a gain.",
+        "A gain only becomes cash when you sell."
       ],
       "quiz": [
         {
-          "prompt": "Is a new contribution an investment return?",
+          "prompt": "Is money you add yourself a gain?",
           "options": [
-            "Only in a portfolio",
+            "Only in an investment account",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "It is money added by the owner.",
+          "explanation": "It is your own money, not growth.",
           "id": "performance.v1.q1"
         },
         {
-          "prompt": "A $100 holding plus a $20 contribution ends at $125; gain before other adjustments is what?",
+          "prompt": "You had $100, added $20, and now have $125. What is the gain?",
           "options": [
             "$5",
             "$25",
             "$20"
           ],
           "answer_index": 0,
-          "explanation": "Subtract the starting amount and added contribution.",
+          "explanation": "$125 take away $100 and the $20 you added is $5.",
           "id": "performance.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [
         "saving_investing"
       ],
@@ -4982,38 +4982,38 @@
       "version": 1,
       "category_id": "planning",
       "title": "Keeping Important Details Current",
-      "objective": "Explain keeping important details current and apply the concept to a financial comparison.",
+      "objective": "Keep important account details up to date.",
       "sentences": [
-        "Some accounts and policies use beneficiary designations.",
-        "Review them when circumstances change.",
-        "Estate documents and account rules can interact in ways requiring qualified help.",
-        "A will alone does not explain every account's treatment."
+        "Some accounts let you name who gets the money if you die.",
+        "That person is called a beneficiary.",
+        "Check these names when your life changes.",
+        "These rules can be tricky, so families often get expert help."
       ],
       "quiz": [
         {
-          "prompt": "What can a beneficiary review help check?",
+          "prompt": "What does a beneficiary check help you see?",
           "options": [
-            "Who is designated under applicable terms",
-            "Guaranteed investment profit",
-            "Your credit-card limit"
+            "Who is named to get the money",
+            "A sure investment profit",
+            "Your credit card limit"
           ],
           "answer_index": 0,
-          "explanation": "Designations affect specified account or policy arrangements.",
+          "explanation": "The name on file decides who gets that account.",
           "id": "beneficiaries.v1.q1"
         },
         {
-          "prompt": "Should important changes prompt a review?",
+          "prompt": "Should big life changes make you check these names?",
           "options": [
             "Never",
-            "Only after retirement",
+            "Only after you retire",
             "Yes"
           ],
           "answer_index": 2,
-          "explanation": "Relevant life changes can make old instructions unsuitable.",
+          "explanation": "Old choices may not fit anymore.",
           "id": "beneficiaries.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -5048,38 +5048,38 @@
       "version": 1,
       "category_id": "borrowing",
       "title": "A Clear Interest Example",
-      "objective": "Explain a clear interest example and apply the concept to a financial comparison.",
+      "objective": "Work out a simple interest example.",
       "sentences": [
-        "Simple interest uses principal, rate, and time under stated assumptions.",
-        "Real agreements may use different calculation methods or include fees.",
-        "Read the applicable formula and schedule.",
-        "An illustration is not a quote for an actual product."
+        "Interest is a fee for using money.",
+        "Simple interest needs three numbers. They are the amount, the rate, and the time.",
+        "Real banks may work it out in other ways.",
+        "An example is practice, not a real offer."
       ],
       "quiz": [
         {
-          "prompt": "What inputs does simple interest use?",
+          "prompt": "What three numbers does simple interest use?",
           "options": [
             "Only a monthly payment",
-            "Only a brand",
-            "Principal, rate, and time"
+            "Only a brand name",
+            "The amount, the rate, and the time"
           ],
           "answer_index": 2,
-          "explanation": "The calculation requires all three inputs.",
+          "explanation": "You need all three to work it out.",
           "id": "simple_interest.v1.q1"
         },
         {
-          "prompt": "$100 at 5 percent simple annual interest for one year produces what interest?",
+          "prompt": "$100 earns 5 percent simple interest for one year. How much interest is that?",
           "options": [
             "$105",
             "$5",
             "$50"
           ],
           "answer_index": 1,
-          "explanation": "Multiply 100 by 0.05 by 1.",
+          "explanation": "5 percent of $100 is $5.",
           "id": "simple_interest.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -5114,38 +5114,38 @@
       "version": 1,
       "category_id": "banking",
       "title": "Know What Is Protected",
-      "objective": "Explain know what is protected and apply the concept to a financial comparison.",
+      "objective": "Know what kind of money is protected.",
       "sentences": [
-        "Eligible bank or credit-union deposits can have government-backed insurance subject to coverage rules.",
-        "Check the institution, ownership category, and applicable limits.",
-        "Stocks and funds are not insured deposits merely because an app offers them.",
-        "Brokerage protection does not insure ordinary market losses."
+        "Money in a real bank account is often protected by the government, up to a limit.",
+        "Check that the bank is covered and what the limit is.",
+        "Stocks and funds are not protected this way, even in a banking app.",
+        "No one protects you from normal market drops."
       ],
       "quiz": [
         {
-          "prompt": "Is a stock an insured bank deposit?",
+          "prompt": "Is a stock a protected bank deposit?",
           "options": [
-            "Only in a familiar app",
+            "Only in an app you know",
             "No",
             "Yes"
           ],
           "answer_index": 1,
-          "explanation": "Product type matters.",
+          "explanation": "The kind of product matters.",
           "id": "deposit_protection.v1.q1"
         },
         {
-          "prompt": "What should you verify about deposit protection?",
+          "prompt": "What should you check about deposit protection?",
           "options": [
-            "Institution and applicable coverage rules",
+            "The bank and its coverage rules",
             "Only the logo",
-            "Only an interest advertisement"
+            "Only an ad for interest"
           ],
           "answer_index": 0,
-          "explanation": "Coverage depends on the institution and arrangement.",
+          "explanation": "Coverage depends on the bank and the account.",
           "id": "deposit_protection.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -5180,38 +5180,38 @@
       "version": 1,
       "category_id": "planning",
       "title": "A Sustainable Next Chapter",
-      "objective": "Explain a sustainable next chapter and apply the concept to a financial comparison.",
+      "objective": "Test your plan before the next chapter.",
       "sentences": [
-        "A financial review should test what happens if income changes or a cost arrives early.",
-        "Check accessible reserves, commitments, protection, and concentrated risks.",
-        "A plan can be revised without erasing what you learned.",
-        "Financial progress should support a sustainable life."
+        "A good plan asks, \"What if my pay changes or a bill comes early?\"",
+        "Check your savings, your bills, and any big risks.",
+        "You can change a plan and keep what you learned.",
+        "Money plans should help you live a steady life."
       ],
       "quiz": [
         {
-          "prompt": "What makes a useful final plan?",
+          "prompt": "What makes a good final plan?",
           "options": [
-            "Testing realistic changes and commitments",
-            "Assuming income always rises",
+            "Testing real changes and bills",
+            "Expecting pay to always go up",
             "Counting hoped-for gains as cash"
           ],
           "answer_index": 0,
-          "explanation": "A workable plan leaves room for uncertainty.",
+          "explanation": "A good plan leaves room for surprises.",
           "id": "risk_review.v1.q1"
         },
         {
-          "prompt": "Two months of $100 necessities require what before other costs?",
+          "prompt": "You need $100 each month for basics. How much for 2 months?",
           "options": [
             "$100",
             "$50",
             "$200"
           ],
           "answer_index": 2,
-          "explanation": "Multiply the monthly cost by two.",
+          "explanation": "$100 times 2 is $200.",
           "id": "risk_review.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "cfpb_youth",
@@ -5246,38 +5246,38 @@
       "version": 1,
       "category_id": "income",
       "title": "A Scholarship Application",
-      "objective": "Distinguish grants and scholarships from loans.",
+      "objective": "Know which school money you pay back.",
       "sentences": [
-        "Scholarships and grants generally do not require repayment when their conditions are met.",
-        "Loans must be repaid under their terms.",
-        "Check eligibility, deadlines, and renewal requirements before relying on an award.",
-        "Applying does not guarantee receiving money."
+        "A scholarship or grant is school money you usually do not pay back.",
+        "A loan is money you must pay back.",
+        "Check the rules, due dates, and how to keep the award.",
+        "Applying does not mean you will win."
       ],
       "quiz": [
         {
-          "prompt": "Which normally needs repayment?",
-          "explanation": "Loans are borrowed funds.",
+          "prompt": "Which one do you normally pay back?",
+          "explanation": "A loan is borrowed money.",
           "options": [
             "A loan",
-            "An eligible scholarship used under its conditions",
-            "A grant used under its conditions"
+            "A scholarship, if you follow its rules",
+            "A grant, if you follow its rules"
           ],
           "answer_index": 0,
           "id": "college_scholarship.v1.q1"
         },
         {
-          "prompt": "Is an application the same as a confirmed award?",
-          "explanation": "Budget with confirmed resources rather than hoped-for awards.",
+          "prompt": "Is sending an application the same as winning the award?",
+          "explanation": "Plan with money you know you will get.",
           "options": [
             "Yes, always",
-            "Only if submitted early",
+            "Only if you send it early",
             "No"
           ],
           "answer_index": 2,
           "id": "college_scholarship.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5298,28 +5298,28 @@
       "version": 1,
       "category_id": "spending",
       "title": "Selling What You No Longer Use",
-      "objective": "Account for selling costs and safe payment.",
+      "objective": "Sell things you do not use, safely.",
       "sentences": [
-        "Selling an unused item can free money without adding work hours.",
-        "Sale proceeds are not the same as profit from a business.",
-        "Account for fees and check that payment is genuine.",
-        "Use safe exchange methods rather than trusting a payment screenshot."
+        "Selling old things can get you cash without more work.",
+        "Selling a few old things is not a business.",
+        "Remember any fees for selling.",
+        "Wait for the money to arrive. Then hand over the item."
       ],
       "quiz": [
         {
-          "prompt": "What should you verify before handing over an item?",
-          "explanation": "Screenshots can be misleading.",
+          "prompt": "What should you check before you give the item to a buyer?",
+          "explanation": "Pictures of payments can be fake.",
           "options": [
-            "A buyer's screenshot alone",
-            "A promise of later payment",
-            "Payment actually received"
+            "A picture of a payment",
+            "A promise to pay later",
+            "That the money really arrived"
           ],
           "answer_index": 2,
           "id": "college_resale.v1.q1"
         },
         {
-          "prompt": "A sale is $30 with a $5 fee; what do you receive?",
-          "explanation": "Subtract the fee from the sale proceeds.",
+          "prompt": "You sell something for $30 and the fee is $5. How much do you get?",
+          "explanation": "$30 take away $5 is $25.",
           "options": [
             "$30",
             "$25",
@@ -5329,7 +5329,7 @@
           "id": "college_resale.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5350,28 +5350,28 @@
       "version": 1,
       "category_id": "decisions",
       "title": "Before the First Final",
-      "objective": "Plan time alongside financial commitments.",
+      "objective": "Plan your time as well as your money.",
       "sentences": [
-        "A useful plan accounts for deadlines as well as spending.",
-        "Preparation can reduce last-minute pressure.",
-        "Paid help is not automatically better than free support.",
-        "Choose resources that fit the task and your schedule."
+        "A good plan includes time and due dates, not just money.",
+        "Getting ready early means less rushing at the end.",
+        "Paid help is not always better than free help.",
+        "Pick help that fits the job and your schedule."
       ],
       "quiz": [
         {
           "prompt": "What can a plan include besides money?",
-          "explanation": "Time planning supports realistic commitments.",
+          "explanation": "Planning your time helps you keep your promises.",
           "options": [
-            "Time and deadlines",
-            "Guaranteed exam results",
-            "Only purchases"
+            "Time and due dates",
+            "A promise of good grades",
+            "Only things to buy"
           ],
           "answer_index": 0,
           "id": "college_preparation.v1.q1"
         },
         {
-          "prompt": "You need four study hours and finish one; how many remain?",
-          "explanation": "Subtract completed time from the plan.",
+          "prompt": "You need 4 hours to study. You finished 1. How many are left?",
+          "explanation": "4 take away 1 is 3.",
           "options": [
             "Five",
             "One",
@@ -5381,7 +5381,7 @@
           "id": "college_preparation.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5409,28 +5409,28 @@
       "version": 1,
       "category_id": "income",
       "title": "What Your Aid Actually Covers",
-      "objective": "Distinguish confirmed grants, loans, and unmet costs.",
+      "objective": "Read what your school aid really covers.",
       "sentences": [
-        "An aid offer can combine grants, scholarships, work-study, and loans.",
-        "Loans create repayment obligations, while other awards have their own conditions.",
-        "Compare confirmed aid with the full education cost.",
-        "Contact the aid office when an item or condition is unclear."
+        "An aid offer can mix grants, scholarships, work, and loans.",
+        "Loans must be paid back, and the others have their own rules.",
+        "Compare the aid you are sure of with the full cost of school.",
+        "Ask the aid office about anything you do not understand."
       ],
       "quiz": [
         {
-          "prompt": "Which aid is borrowed money?",
-          "explanation": "A loan creates a repayment obligation.",
+          "prompt": "Which kind of aid is borrowed money?",
+          "explanation": "A loan must be paid back.",
           "options": [
             "A student loan",
-            "A qualifying grant used correctly",
-            "A qualifying scholarship used correctly"
+            "A grant used the right way",
+            "A scholarship used the right way"
           ],
           "answer_index": 0,
           "id": "college_financial_aid.v1.q1"
         },
         {
-          "prompt": "Costs are $1,000 and confirmed grant aid is $700; what remains before other funding?",
-          "explanation": "Subtract confirmed aid from costs.",
+          "prompt": "School costs $1,000. You are sure of $700 in grants. How much is left to pay?",
+          "explanation": "$1,000 take away $700 is $300.",
           "options": [
             "$700",
             "$1,700",
@@ -5440,7 +5440,7 @@
           "id": "college_financial_aid.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5461,28 +5461,28 @@
       "version": 1,
       "category_id": "income",
       "title": "Learning a Skill for Work",
-      "objective": "Compare training cost with uncertain future value.",
+      "objective": "Choose classes and courses that build real skills.",
       "sentences": [
-        "Training can build useful skills but does not guarantee a job.",
-        "Compare price, quality, time, and relevance.",
-        "Free resources may teach the same skill as a paid course.",
-        "Judge a course by what it helps you do rather than a promised salary."
+        "Learning a skill can help you get work, but it is not a promise.",
+        "Compare the price, the quality, and the time it takes.",
+        "A free class may teach the same thing as a paid one.",
+        "Judge a course by what it helps you do."
       ],
       "quiz": [
         {
-          "prompt": "Does paying for a course guarantee higher income?",
-          "explanation": "Training outcomes remain uncertain.",
+          "prompt": "Does paying for a course promise you more money later?",
+          "explanation": "No one knows for sure how a course will pay off.",
           "options": [
             "No",
             "Yes",
-            "Only if the advertisement says so"
+            "Only if the ad says so"
           ],
           "answer_index": 0,
           "id": "college_human_capital.v1.q1"
         },
         {
-          "prompt": "A $40 course and $10 materials total what?",
-          "explanation": "Include required materials.",
+          "prompt": "A course costs $40 and supplies cost $10. What is the total?",
+          "explanation": "$40 plus $10 is $50.",
           "options": [
             "$40",
             "$30",
@@ -5492,7 +5492,7 @@
           "id": "college_human_capital.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5513,28 +5513,28 @@
       "version": 1,
       "category_id": "planning",
       "title": "Next Year's Address",
-      "objective": "Compare full housing costs and commitments.",
+      "objective": "Compare the full cost of a place to live.",
       "sentences": [
-        "Housing cost includes more than advertised rent.",
-        "Utilities, deposits, transport, furniture, and lease terms can change affordability.",
-        "A refundable deposit ties up money even when it is not an expense.",
-        "Compare the full arrangement before signing."
+        "Rent is only part of what a place costs.",
+        "Power, water, deposits, travel, and furniture add up.",
+        "A deposit you get back later still ties up your money now.",
+        "Compare the whole deal before you sign."
       ],
       "quiz": [
         {
-          "prompt": "What should you add to advertised rent?",
-          "explanation": "The full cost determines affordability.",
+          "prompt": "What should you add to the rent?",
+          "explanation": "The full cost decides if you can afford it.",
           "options": [
             "Nothing",
             "Only decorations",
-            "Required utilities and other housing costs"
+            "Power, water, and other home costs"
           ],
           "answer_index": 2,
           "id": "college_housing.v1.q1"
         },
         {
-          "prompt": "Rent is $500 and utilities $80; monthly cost is what?",
-          "explanation": "Add rent and utilities.",
+          "prompt": "Rent is $500 and power and water are $80. What is the monthly cost?",
+          "explanation": "$500 plus $80 is $580.",
           "options": [
             "$420",
             "$580",
@@ -5544,7 +5544,7 @@
           "id": "college_housing.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5572,28 +5572,28 @@
       "version": 1,
       "category_id": "housing",
       "title": "The Roommate Agreement",
-      "objective": "Clarify responsibilities before sharing costs.",
+      "objective": "Agree on how to share costs with roommates.",
       "sentences": [
-        "Shared expenses need clear agreements.",
-        "Discuss who pays, when money is due, and how changes will be handled.",
-        "A friendly promise is not a substitute for understanding a lease.",
-        "Agreeing early can prevent confusion without guaranteeing there will never be conflict."
+        "When you share costs, agree on the plan out loud.",
+        "Decide who pays what, and when.",
+        "A friendly promise is not the same as reading the lease.",
+        "Agreeing early helps, but it does not stop every argument."
       ],
       "quiz": [
         {
-          "prompt": "What should roommates clarify?",
-          "explanation": "Clear responsibilities reduce misunderstandings.",
+          "prompt": "What should roommates agree on?",
+          "explanation": "Clear jobs mean fewer mix-ups.",
           "options": [
             "Only who asked first",
-            "Amounts, due dates, and responsibilities",
+            "Amounts, due dates, and who does what",
             "Only room colors"
           ],
           "answer_index": 1,
           "id": "college_shared_costs.v1.q1"
         },
         {
-          "prompt": "A shared $60 item split equally between two people costs each what?",
-          "explanation": "Divide by two.",
+          "prompt": "Two roommates split a $60 item evenly. How much does each pay?",
+          "explanation": "$60 split by 2 is $30.",
           "options": [
             "$30",
             "$60",
@@ -5603,7 +5603,7 @@
           "id": "college_shared_costs.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "starter",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5624,19 +5624,19 @@
       "version": 1,
       "category_id": "business",
       "title": "A Side-Gig Offer",
-      "objective": "Distinguish revenue from expenses and uncertain tax obligations.",
+      "objective": "Keep track of money from side jobs.",
       "sentences": [
-        "Gig income may arrive without automatic tax withholding.",
-        "Track payments and related expenses.",
-        "Revenue is the amount received before subtracting costs.",
-        "Set aside records and get reliable help with applicable taxes."
+        "Side-job pay often has no tax taken out.",
+        "Write down what you earn and what you spend for the job.",
+        "Revenue is what you get paid before costs.",
+        "Keep records, and get trusted help with taxes."
       ],
       "quiz": [
         {
-          "prompt": "A client payment before costs is what?",
-          "explanation": "Costs still need to be considered.",
+          "prompt": "What is a payment from a client before costs?",
+          "explanation": "You still have to take away costs.",
           "options": [
-            "Guaranteed profit",
+            "A sure profit",
             "A tax refund",
             "Revenue"
           ],
@@ -5644,8 +5644,8 @@
           "id": "college_gig_income.v1.q1"
         },
         {
-          "prompt": "A $50 payment needs $10 materials; what remains before taxes?",
-          "explanation": "Subtract materials; tax treatment is a separate issue.",
+          "prompt": "A job pays $50 and needs $10 of supplies. What is left before taxes?",
+          "explanation": "$50 take away $10 is $40.",
           "options": [
             "$50",
             "$40",
@@ -5655,7 +5655,7 @@
           "id": "college_gig_income.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5676,28 +5676,28 @@
       "version": 1,
       "category_id": "income",
       "title": "Choose Your Summer",
-      "objective": "Choose a sustainable income and time arrangement.",
+      "objective": "Pick a summer plan that fits your goals.",
       "sentences": [
-        "A workable plan balances income with costs and commitments.",
-        "Higher earnings can require more time or effort.",
-        "Compare realistic take-home pay and necessary expenses.",
-        "Your choice can be revised when circumstances change."
+        "A good summer plan balances pay, costs, and other plans.",
+        "More pay can mean more hours or harder work.",
+        "Compare take-home pay with what you must spend.",
+        "You can change the plan if things change."
       ],
       "quiz": [
         {
-          "prompt": "What should guide a summer work choice?",
-          "explanation": "The best fit depends on several priorities.",
+          "prompt": "What should help you choose summer work?",
+          "explanation": "The best choice fits all your plans.",
           "options": [
-            "Income, costs, commitments, and goals",
-            "Only the largest number",
-            "Only a friend's preference"
+            "Pay, costs, other plans, and goals",
+            "Only the biggest number",
+            "Only what a friend wants"
           ],
           "answer_index": 0,
           "id": "college_summer_plan.v1.q1"
         },
         {
-          "prompt": "A $180 fortnightly take-home payment minus $140 necessities leaves what?",
-          "explanation": "Subtract the necessities from take-home pay.",
+          "prompt": "You take home $180 every two weeks and need $140 for basics. What is left?",
+          "explanation": "$180 take away $140 is $40.",
           "options": [
             "$320",
             "$140",
@@ -5707,7 +5707,7 @@
           "id": "college_summer_plan.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "builder",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",
@@ -5728,28 +5728,28 @@
       "version": 1,
       "category_id": "retirement",
       "title": "A Plan Longer Than One Summer",
-      "objective": "Connect diversification, compounding, and retirement account concepts.",
+      "objective": "Make a money plan for many years.",
       "sentences": [
-        "Long-term investing combines contributions, time, costs, and uncertain returns.",
-        "Compound growth includes returns on earlier returns, but actual investment results fluctuate.",
-        "Retirement accounts have eligibility and tax rules and can hold investments rather than being investments themselves.",
-        "Build a plan around goals and diversified exposure instead of promised growth."
+        "Long-term investing mixes saving, time, costs, and ups and downs.",
+        "Compound growth means you can earn on your earlier earnings.",
+        "A retirement account is a box with rules that holds investments.",
+        "Build a plan around your goals and a spread-out mix, not promises."
       ],
       "quiz": [
         {
-          "prompt": "Is a retirement account itself the same as an ETF?",
-          "explanation": "An account is a container with rules, not a particular holding.",
+          "prompt": "Is a retirement account the same as an ETF?",
+          "explanation": "An account is a box with rules, not one investment.",
           "options": [
             "Yes",
             "Only after age 30",
-            "No; the account may hold investments"
+            "No, the account can hold investments"
           ],
           "answer_index": 2,
           "id": "college_long_term_plan.v1.q1"
         },
         {
-          "prompt": "In a purely hypothetical two-year example, $100 grows 10 percent each year; value becomes what?",
-          "explanation": "100 becomes 110, then 110 times 1.10 is 121; real returns are not fixed.",
+          "prompt": "In a made-up example, $100 grows 10 percent each year for 2 years. What is it worth?",
+          "explanation": "$100 becomes $110, then $121. Real growth is never fixed.",
           "options": [
             "$110",
             "$121",
@@ -5759,7 +5759,7 @@
           "id": "college_long_term_plan.v1.q2"
         }
       ],
-      "difficulty": "foundation",
+      "difficulty": "expert",
       "prerequisites": [],
       "source_ids": [
         "fdic_youth",

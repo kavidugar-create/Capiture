@@ -4,7 +4,7 @@ import businessRaw from './content/business-events.json'
 import catalogRaw from './content/learn-catalog.json'
 import collegeRaw from './content/college-v2-events.json'
 import { ROLES, ROLE_ORDER } from './roles'
-import type { AccountId, Callback, Category, ChoiceDef, EventDef, Lesson, MoneyOp, RoleId, Source } from './types'
+import type { AccountId, Callback, Category, ChoiceDef, Difficulty, EventDef, Lesson, MoneyOp, RoleId, Source } from './types'
 import { validateCatalog, validatePack } from './validate'
 
 // The four campaign packs and the shared Learn catalog, checked once at load and
@@ -128,6 +128,14 @@ export const lessons: Lesson[] = cat.lessons.map((l: Raw) => ({
 export const categories: Category[] = cat.categories.map((c: Raw) => ({ id: c.id, title: c.title, lessonIds: c.lesson_ids }))
 export const sources: Record<string, Source> = Object.fromEntries(cat.sources.map((s: Raw) => [s.id, { id: s.id, title: s.title, url: s.url }]))
 export const lessonsById: Record<string, Lesson> = Object.fromEntries(lessons.map((l) => [l.id, l]))
+
+/** The Library's levels, easiest first. Every lesson stays open; levels suggest an order. */
+export const LEVELS: { id: Difficulty; n: number; title: string; about: string }[] = [
+  { id: 'starter', n: 1, title: 'Starter', about: 'Everyday money: plans, saving, spending and staying safe' },
+  { id: 'builder', n: 2, title: 'Builder', about: 'Borrowing, work, insurance and growing savings' },
+  { id: 'expert', n: 3, title: 'Expert', about: 'Investing, retirement and running a business' },
+]
+export const levelOf = (l: Pick<Lesson, 'difficulty'>) => LEVELS.find((v) => v.id === l.difficulty) ?? LEVELS[0]
 
 export const lessonKey = (l: Pick<Lesson, 'id' | 'version'>) => `${l.id}@${l.version}`
 export const lessonForEvent = (e: Pick<EventDef, 'lessonId'>): Lesson => lessonsById[e.lessonId]

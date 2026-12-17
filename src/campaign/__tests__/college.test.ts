@@ -91,6 +91,9 @@ describe('college calendar processing', () => {
     ctx = resolveShortfall(ctx, { kind: 'decline' })
     assert.strictEqual(bal(ctx.run, 'savings'), 10000)
     assert.strictEqual(ctx.run.ledger.find((l) => l.kind === 'settlement')!.arrears.personal, -5000)
+    // The receipts explain it in plain words: still owed, paid first from the next money, no late fee here.
+    assert.match(ctx.run.ledger.find((l) => l.arrears.personal === 5000)!.detail ?? '', /You still owe \$50\.00, and the next money that comes in pays it first\. .*this game does not add any/)
+    assert.match(ctx.run.ledger.find((l) => l.kind === 'settlement')!.detail ?? '', /\$50\.00 paid what you still owed/)
     assert.deepStrictEqual(ctx.run.arrears, [])
     assert.strictEqual(reconciles(ctx.run), true)
   })

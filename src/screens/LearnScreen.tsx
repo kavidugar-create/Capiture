@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
-import { categories, getEvent, lessonByKey, lessonKey, lessons, lessonsById, sources } from '../campaign/content'
+import { categories, getEvent, LEVELS, levelOf, lessonByKey, lessonKey, lessons, lessonsById, sources } from '../campaign/content'
 import { totalCoins, type Mastery } from '../campaign/mastery'
 import { ROLES, ROLE_ORDER, lifeOfRole } from '../campaign/roles'
-import type { Lesson, RoleId } from '../campaign/types'
+import type { Difficulty, Lesson, RoleId } from '../campaign/types'
 import { DailyChallenge } from '../components/compete/DailyChallenge'
 import { LessonText, Question } from '../components/campaign/LessonView'
 import { Portrait } from '../components/lobby/Portrait'
@@ -37,7 +37,7 @@ const CATEGORY_ICONS: Record<string, IconName> = {
   planning: 'road',
 }
 
-type View = { kind: 'home' } | { kind: 'category'; id: string } | { kind: 'lesson'; id: string }
+type View = { kind: 'home' } | { kind: 'level'; id: Difficulty } | { kind: 'category'; id: string } | { kind: 'lesson'; id: string }
 type Completion = 'all' | 'new' | 'started' | 'done'
 
 const stateOf = (m: Mastery, l: Lesson): 'new' | 'started' | 'done' => {
@@ -46,6 +46,7 @@ const stateOf = (m: Mastery, l: Lesson): 'new' | 'started' | 'done' => {
   return rec && (Object.keys(rec.receipts).length > 0 || rec.acknowledged.length > 0) ? 'started' : 'new'
 }
 const STATE_LABEL = { new: 'New', started: 'In progress', done: 'Completed ✓' }
+const byLevel = (a: Lesson, b: Lesson) => levelOf(a).n - levelOf(b).n
 const rolesOf = (l: Lesson) => ROLE_ORDER.filter((r) => l.eventRefs.some((e) => e.character === r))
 
 function linkedView(): View {
@@ -54,6 +55,8 @@ function linkedView(): View {
     const lessonId = window.location.hash.split('/')[3]
     if (id === 'lesson' && Object.hasOwn(lessonsById, lessonId)) return { kind: 'lesson', id: lessonId }
     if (id === 'category' && categories.some(c => c.id === lessonId)) return { kind: 'category', id: lessonId }
+    const level = LEVELS.find(v => v.id === lessonId)
+    if (id === 'level' && level) return { kind: 'level', id: level.id }
   }
   return { kind: 'home' }
 }
@@ -192,10 +195,14 @@ export function LearnScreen() {
             </h2>
             <LessonList items={results} mastery={mastery} onOpen={(id) => setView({ kind: 'lesson', id })} />
           </section>
+        ) : view.kind === 'level' ? (
+          <LevelPage id={view.id} mastery={mastery} onBack={() => setView({ kind: 'home' })} onOpen={(id) => setView({ kind: 'lesson', id })} />
         ) : view.kind === 'category' ? (
           <CategoryPage id={view.id} mastery={mastery} onBack={() => setView({ kind: 'home' })} onOpen={(id) => setView({ kind: 'lesson', id })} />
         ) : (
-          <section aria-labelledby="cats-h">
+          <>
+          <Levels mastery={mastery} onOpen={(id) => setView({ kind: 'level', id })} />
+          <section aria-labelledby="cats-h" className="mt-6">
             <h2 id="cats-h" className="txt-game-sm mb-3 text-xl">
               {categories.length} subjects
             </h2>
@@ -225,15 +232,63 @@ export function LearnScreen() {
             </ul>
             {coinBase > 0 && <p className="mt-4 text-[12px] font-semibold text-sage-300">FiCoins you had before lesson receipts are kept as they were.</p>}
           </section>
+          </>
         )}
       </div>
     </div>
   )
 }
 
+function Levels({ mastery, onOpen }: { mastery: Mastery; onOpen: (id: Difficulty) => void }) {
+  return (
+    <section aria-labelledby="levels-h">
+      <h2 id="levels-h" className="txt-game-sm mb-1 text-xl">Levels</h2>
+      <p className="mb-3 text-[13px] font-semibold text-sage-300">Start with Level 1. Each level is a step harder. Every lesson is open, so you can jump ahead.</p>
+      <ol className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+        {LEVELS.map((v, i) => {
+          const list = lessons.filter((l) => l.difficulty === v.id)
+          const n = list.filter((l) => stateOf(mastery, l) === 'done').length
+          const prev = LEVELS[i - 1]
+          const prevDone = prev ? lessons.filter((l) => l.difficulty === prev.id).every((l) => stateOf(mastery, l) === 'done') : true
+          return (
+            <li key={v.id}>
+              <button type="button" onClick={() => onOpen(v.id)} className="btn-3d btn-parch h-full w-full flex-col items-stretch gap-1.5 px-3.5 py-3 text-left">
+                <span className="font-display text-[18px] leading-tight">Level {v.n} · {v.title}</span>
+                <span className="text-[12px] font-bold text-ink-soft">{v.about}</span>
+                <span className="text-[12px] font-bold text-ink-soft">
+                  {n} of {list.length} completed{!prevDone && ` · best after Level ${prev.n}`}
+                </span>
+                <ProgressBar value={n} max={list.length} fill="bg-xp-500" className="h-2.5" label={`Level ${v.n}: ${n} of ${list.length} completed`} />
+              </button>
+            </li>
+          )
+        })}
+      </ol>
+    </section>
+  )
+}
+
+function LevelPage({ id, mastery, onBack, onOpen }: { id: Difficulty; mastery: Mastery; onBack: () => void; onOpen: (id: string) => void }) {
+  const v = LEVELS.find((x) => x.id === id)!
+  const list = lessons.filter((l) => l.difficulty === id)
+  return (
+    <section aria-labelledby="level-h">
+      <button type="button" onClick={onBack} className="mb-2 flex min-h-9 items-center gap-1.5 text-[14px] font-extrabold text-brass-300 hover:text-brass-400">
+        <Icon name="arrow" className="h-3.5 w-3 rotate-180" />
+        All levels
+      </button>
+      <h2 id="level-h" className="txt-game text-2xl">Level {v.n} · {v.title}</h2>
+      <p className="mb-3 text-[13px] font-semibold text-sage-300">
+        {v.about} · {list.filter((l) => stateOf(mastery, l) === 'done').length} of {list.length} completed
+      </p>
+      <LessonList items={list} mastery={mastery} onOpen={onOpen} />
+    </section>
+  )
+}
+
 function CategoryPage({ id, mastery, onBack, onOpen }: { id: string; mastery: Mastery; onBack: () => void; onOpen: (id: string) => void }) {
   const cat = categories.find((c) => c.id === id)!
-  const list = cat.lessonIds.map((l) => lessonsById[l])
+  const list = cat.lessonIds.map((l) => lessonsById[l]).sort(byLevel)
   return (
     <section aria-labelledby="cat-h">
       <button type="button" onClick={onBack} className="mb-2 flex min-h-9 items-center gap-1.5 text-[14px] font-extrabold text-brass-300 hover:text-brass-400">
@@ -262,7 +317,7 @@ function LessonList({ items, mastery, onOpen }: { items: Lesson[]; mastery: Mast
           <li key={l.id}>
             <button type="button" onClick={() => onOpen(l.id)} className="flex h-full w-full flex-col gap-1 rounded-[11px] border-2 border-ink bg-parch-100 px-3 py-2.5 text-left text-ink transition-transform hover:-translate-y-0.5">
               <span className="font-display text-[16px] leading-tight">{l.title}</span>
-              <span className="text-[12px] font-bold text-ink-soft">Foundation · short lesson + 2 questions</span>
+              <span className="text-[12px] font-bold text-ink-soft">Level {levelOf(l).n} · {levelOf(l).title} · short lesson + 2 questions</span>
               <span className="flex flex-wrap items-center gap-1.5">
                 <span className={`rounded-full px-2 py-0.5 text-[11px] font-extrabold ${st === 'done' ? 'bg-cash-500 text-ink' : st === 'started' ? 'bg-brass-400 text-ink' : 'bg-xp-500 text-white'}`}>
                   {STATE_LABEL[st]}

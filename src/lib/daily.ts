@@ -1,11 +1,11 @@
 import { dayKey, makeStore } from './localStore'
 import { pickQuestions, questionByKey } from './questions'
 
-// Daily challenge: five random questions a day, 20 FiCoins for each one answered correctly.
+// Daily challenge: five random questions a day, 10 FiCoins for each one answered correctly.
 // Keep It Lit: a streak of the days the app was opened.
 
 export const DAILY_COUNT = 5
-export const DAILY_COINS = 20
+export const DAILY_COINS = 10
 
 interface DailyData {
   visits: string[]
@@ -59,7 +59,7 @@ export const dailyQuestions = (today = dayKey()) => {
 const answersFor = (d: DailyData, today: string) => (d.day === today ? d.answers : {})
 
 /**
- * Record the first answer to a daily question. Returns the FiCoins to grant: 20 for a
+ * Record the first answer to a daily question. Returns the FiCoins to grant: DAILY_COINS for a
  * correct first answer, otherwise 0. A question can only ever pay once per day.
  */
 export function answerDaily(key: string, option: number, today = dayKey()): number {

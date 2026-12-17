@@ -1,5 +1,7 @@
 import type { RoleSpec } from './roles'
 
+const LEVEL_ORDER = ['starter', 'builder', 'expert']
+
 // Runtime checks of the authored packs and the Learn catalog. The game refuses
 // to start on content that would break its rules instead of quietly playing a
 // broken run.
@@ -157,7 +159,14 @@ export function validateCatalog(raw: unknown, eventIds: Map<string, string>): st
         if (!Array.isArray(q.options) || q.options.length !== 3 || new Set(q.options).size !== 3) err(`${id}: needs three distinct options`)
         if (!isInt(q.answer_index) || (q.answer_index as number) < 0 || (q.answer_index as number) > 2) err(`${id}: bad answer_index`)
       }
-    for (const p of (l.prerequisites as string[]) ?? []) if (!ids.has(p)) err(`${id}: unknown prerequisite ${p}`)
+    const level = LEVEL_ORDER.indexOf(l.difficulty as string)
+    if (level < 0) err(`${id}: difficulty must be one of ${LEVEL_ORDER.join(', ')}`)
+    for (const p of (l.prerequisites as string[]) ?? []) {
+      if (!ids.has(p)) err(`${id}: unknown prerequisite ${p}`)
+      // A suggested first lesson must not sit in a harder level than the lesson itself.
+      const pre = lessons.find((x) => x.id === p)
+      if (pre && LEVEL_ORDER.indexOf(pre.difficulty as string) > level) err(`${id}: prerequisite ${p} is in a harder level`)
+    }
     for (const sid of (l.source_ids as string[]) ?? []) if (!sources.has(sid)) err(`${id}: unknown source ${sid}`)
     for (const ref of (l.event_refs as Obj[]) ?? []) {
       const lessonOfEvent = eventIds.get(ref.event_id as string)

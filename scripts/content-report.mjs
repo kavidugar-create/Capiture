@@ -24,6 +24,7 @@ export function grade(text) {
 }
 
 const fmt = n => n.toFixed(1)
+const stats1 = v => [...v].sort((x, y) => x - y)[Math.floor(v.length / 2)]
 function stats(values) {
   const a = [...values].sort((x, y) => x - y)
   const at = q => a[Math.min(a.length - 1, Math.floor(a.length * q))]
@@ -47,6 +48,12 @@ function report() {
   const lessons = cat.lessons.map(l => ({ id: l.id, g: grade(l.sentences.join(' ')) }))
   console.log(`Learn lessons (${lessons.length}): ${stats(lessons.map(l => l.g))}`)
   console.log('  hardest:', lessons.sort((a, b) => b.g - a.g).slice(0, 8).map(l => `${l.id} ${fmt(l.g)}`).join(', '))
+  for (const [level, aim] of [['starter', 4], ['builder', 6], ['expert', 7]]) {
+    const inLevel = cat.lessons.filter(l => l.difficulty === level).map(l => ({ id: l.id, g: grade(l.sentences.join(' ')) }))
+    if (!inLevel.length) continue
+    const over = inLevel.filter(l => l.g > aim).map(l => `${l.id} ${fmt(l.g)}`)
+    console.log(`  level ${level} (${inLevel.length} lessons, aim grade ${aim} or lower): median ${fmt(stats1(inLevel.map(l => l.g)))}; above aim: ${over.length ? over.join(', ') : 'none'}`)
+  }
   const quiz = cat.lessons.flatMap(l => l.quiz.map(q => grade(`${q.prompt} ${q.options.join('. ')}. ${q.explanation}`)))
   console.log(`Quiz questions (${quiz.length}): ${stats(quiz)}\n`)
 
