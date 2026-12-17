@@ -19,14 +19,14 @@ Last updated: 2026-12-17.
 
 | Item | Status |
 |---|---|
-| Two tabs at the same save version can lose progress (`src/lib/saveStore.ts`) | Open |
-| Unpaid bills have no fee, interest or borrowing, so going short has no cost to learn from | Open (design decision) |
+| Two open tabs: already prevented. `src/main.tsx` starts the game in one tab at a time (Web Locks); a second tab waits until the first closes. Only very old browsers without Web Locks fall back to the save merge in `src/lib/saveStore.ts`, which can drop a move | Done (audit corrected) |
+| Unpaid bills have no fee or interest. Decision: keep it that way, and the text now says plainly what is still owed and that real late bills can add fees | Done |
+| `#/showcase` art sheet now opens only in local development | Done |
 | Reading level: lessons median about grade 8.7; Adult, Business and Athlete scenarios median grade 11–13 (see `npm run content:report`) | Open |
 | Adult, Business and Athlete packs reuse about 76–80 reasons across 280 choices, and every outcome ends with the same sentence | Open |
 | Daily coins (20 each) outweigh lesson coins (5 each) and follow the device clock | Open (design decision) |
 | Streak, rival with a head start, and 60-second timer: check they suit young players (a 10-minute option exists) | Open (design decision) |
 | Main JavaScript chunk is about 1 MB; slow on school Chromebooks or weak networks | Open |
-| `#/showcase` page is reachable on the public site | Open |
 | Placeholder git identity ("Capiture local") on local commits | Open: set your own name and email |
 
 ## Already public

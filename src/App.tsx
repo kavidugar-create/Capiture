@@ -25,7 +25,8 @@ const LifeRoadScreen = lazy(() => import('./screens/LifeRoadScreen').then(m => (
 
 const ShopScreen = lazy(() => import('./screens/ShopScreen').then(m => ({ default: m.ShopScreen })))
 
-const ShowcaseScreen = lazy(() => import('./screens/ShowcaseScreen').then(m => ({ default: m.ShowcaseScreen })))
+// Development only, so the public build does not ship the art-direction sheet.
+const ShowcaseScreen = import.meta.env.DEV ? lazy(() => import('./screens/ShowcaseScreen').then(m => ({ default: m.ShowcaseScreen }))) : null
 
 const LearnScreen = lazy(() => import('./screens/LearnScreen').then(m => ({ default: m.LearnScreen })))
 
@@ -62,7 +63,7 @@ export default function App() {
         {tab === 'compete' && <CompeteScreen />}
         {tab === 'shop' && <ShopScreen />}
         {tab === 'profile' && <ProfileScreen />}
-        {tab === 'showcase' && <ShowcaseScreen />}
+        {tab === 'showcase' && ShowcaseScreen && <ShowcaseScreen />}
         </Suspense>
       </main>
       <BottomNav />

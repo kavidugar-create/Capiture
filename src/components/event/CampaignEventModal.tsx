@@ -194,7 +194,7 @@ function TransitionLedger({ run, cur, ev, step }: { run: CampaignRun; cur: Curre
           )}
           {arrearsTotal(run) > 0 && (
             <p className="mt-1.5 rounded-[8px] border-2 border-dashed border-ember-700 px-2 py-1 text-[13px] font-extrabold">
-              Unpaid costs: {formatCents(arrearsTotal(run))}. The next income settles them first; no fee or interest is added.
+              You still owe {formatCents(arrearsTotal(run))}. The next money that comes in pays this first. This game adds no late fees, but real bills often do.
             </p>
           )}
           <SupportActions run={run} step={step} />
@@ -295,7 +295,7 @@ function ShortfallCard({ run, step }: { run: CampaignRun; step: Step }) {
             )
           })}
         <button type="button" onClick={() => step({ op: 'shortfall', action: { kind: 'decline' } })} className="btn-3d min-h-11 rounded-[10px] px-3 text-left text-[14px] font-extrabold text-parch-100">
-          Pay {formatCents(bal(run, pause.account))} now and record {formatCents(need)} as unpaid (no fee or interest)
+          Pay {formatCents(bal(run, pause.account))} now and still owe {formatCents(need)} (your next money pays it first)
         </button>
       </div>
     </section>

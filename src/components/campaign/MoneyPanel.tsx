@@ -20,8 +20,8 @@ export function MoneyPanel({ run }: { run: CampaignRun }) {
   if (receivablesTotal(run) > 0)
     rows.push(['Earned, not yet received', receivablesTotal(run), spec.receivablesInNetWorth ? 'Completed work paid on its due date' : 'Completed work paid on its due date (not counted below)'])
   rows.push(['Debt', -run.debt, run.debt === 0 ? 'None: no choice in this story borrows money' : undefined])
-  if (arrearsTotal(run, 'personal') > 0) rows.push(['Unpaid living costs', -arrearsTotal(run, 'personal'), 'Settled first from the next personal income; no fee or interest'])
-  if (arrearsTotal(run, 'business') > 0) rows.push(['Unpaid studio costs', -arrearsTotal(run, 'business'), 'Settled first from the next client receipt; no fee or interest'])
+  if (arrearsTotal(run, 'personal') > 0) rows.push(['Unpaid living costs', -arrearsTotal(run, 'personal'), 'Still owed. Your next personal income pays this first. No late fees in this game.'])
+  if (arrearsTotal(run, 'business') > 0) rows.push(['Unpaid studio costs', -arrearsTotal(run, 'business'), 'Still owed. The next client payment pays this first. No late fees in this game.'])
   return (
     <div>
       <dl className="text-[14px] font-bold">

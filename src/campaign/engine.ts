@@ -77,7 +77,7 @@ function settleArrears(r: CampaignRun, id: string, day: number, account: Account
       accounts: { [account]: -settle },
       arrears: { [bucket]: -settle },
       eventId,
-      detail: `${formatCents(available)} arrived as ${what}: ${formatCents(settle)} settled unpaid costs first, ${formatCents(available - settle)} is available.`,
+      detail: `${formatCents(available)} came in as ${what}. ${formatCents(settle)} paid what you still owed, so ${formatCents(available - settle)} is left to use.`,
     }),
   ]
 }
@@ -119,7 +119,7 @@ function chargeBill(r: CampaignRun, id: string, day: number, cents: number, acco
     label,
     accounts: { [account]: -paid },
     arrears: { [bucket]: rest },
-    detail: `${formatCents(paid)} paid from ${ACCOUNT_NAMES[account].toLowerCase()}; ${formatCents(rest)} recorded as unpaid (no fee, interest or borrowing).`,
+    detail: `${formatCents(paid)} paid from ${ACCOUNT_NAMES[account].toLowerCase()}. You still owe ${formatCents(rest)}, and the next money that comes in pays it first. In real life a late bill can add fees; this game does not add any.`,
   })
   return true
 }
