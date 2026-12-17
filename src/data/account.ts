@@ -3,7 +3,7 @@ import type { PlayerAccount } from '../types/game'
 
 // Starting equipment and progress for a new player.
 export const sampleAccount: PlayerAccount = {
-  username: 'Capiture',
+  username: 'Player',
   title: 'Budget Apprentice',
   knowledgeLevel: 1,
   xp: 0,

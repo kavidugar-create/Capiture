@@ -47,7 +47,8 @@ const LOOKS_VERSION = 1
  */
 const OLD_DEFAULT_SKIN: Partial<Record<LifeId, string>> = { freshman: 'beige', athlete: 'deep' }
 /** The account's default name before the Capiture rebrand. A save still holding it takes the new default; a name the player chose stays. */
-const OLD_DEFAULT_USERNAME = 'CoinQuest'
+// Earlier default nicknames; saves still holding one get the current default.
+const OLD_DEFAULT_USERNAMES = ['CoinQuest', 'Capiture']
 
 type Obj = Record<string, any>
 
@@ -343,7 +344,7 @@ export function loadSaved(lives: Record<LifeId, LifeSim>, account: PlayerAccount
   return {
     lives: merged,
     account: { ...account, lessonsCompleted: Number.isSafeInteger(save.account?.lessonsCompleted) ? Math.max(0, Math.min(lessons.length, save.account.lessonsCompleted!)) : 0, xp: isInt(save.account?.xp) && save.account.xp! >= 0 && save.account.xp! < account.xpToNext ? save.account.xp! : account.xp,
-      knowledgeLevel: isInt(save.account?.knowledgeLevel) && save.account.knowledgeLevel! > 0 ? save.account.knowledgeLevel! : account.knowledgeLevel, username: save.account?.username === OLD_DEFAULT_USERNAME ? account.username : cleanName(save.account?.username, account.username), appearance: guardClothing(normalizeAppearance(save.account?.appearance, account.appearance), bought, account.appearance), fiCoins: coinBase + receiptCoins(mastery) - spentCoins(shop) },
+      knowledgeLevel: isInt(save.account?.knowledgeLevel) && save.account.knowledgeLevel! > 0 ? save.account.knowledgeLevel! : account.knowledgeLevel, username: OLD_DEFAULT_USERNAMES.includes(save.account?.username as string) ? account.username : cleanName(save.account?.username, account.username), appearance: guardClothing(normalizeAppearance(save.account?.appearance, account.appearance), bought, account.appearance), fiCoins: coinBase + receiptCoins(mastery) - spentCoins(shop) },
     coinBase,
     mastery,
     runs,

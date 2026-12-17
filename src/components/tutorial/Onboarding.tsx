@@ -104,7 +104,9 @@ export function Onboarding() {
   const go = (to: number) => {
     // The welcome card asks for the player's name; leaving it empty keeps the current one.
     if (welcome && name.trim()) dispatch({ type: 'setUsername', name })
-    dispatch({ type: 'onboardingGo', to })
+    // First run: the welcome card leads straight into play. The full tour stays in Profile → Replay Tutorial.
+    if (welcome) dispatch({ type: 'onboardingFinish', adventure: true })
+    else dispatch({ type: 'onboardingGo', to })
   }
 
   const ui = (
@@ -155,7 +157,7 @@ export function Onboarding() {
         </div>
 
         <div className="flex items-center justify-between gap-2">
-          <span className="flex gap-1" role="img" aria-label={`Step ${step + 1} of ${onboardingSteps.length}`}>
+          <span className={`flex gap-1 ${welcome ? 'invisible' : ''}`} role="img" aria-label={`Step ${step + 1} of ${onboardingSteps.length}`} aria-hidden={welcome || undefined}>
             {onboardingSteps.map((s, i) => (
               <span key={s.id} className={`h-1.5 rounded-full ${i === step ? 'w-4 bg-brass-400' : i < step ? 'w-1.5 bg-brass-600' : 'w-1.5 bg-black/35'}`} aria-hidden />
             ))}

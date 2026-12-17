@@ -89,9 +89,9 @@ export function AccountControls() {
       </div>
       <p className="mb-3 text-[14px] font-semibold text-parch-200">{account.alias
         ? 'Signed in as ' + account.alias + ' · ' + account.verified + ' correct first answers recorded by the account service.'
-        : 'Progress stays in this browser. Download a backup to keep a copy.'}</p>
+        : 'Progress is saved only in this browser. Clearing browser data, or not visiting for a while on some phones and tablets, can erase it. Download a backup now and then.'}</p>
       <div className="flex flex-wrap gap-2">
-        <button type="button" className={button} onClick={download} disabled={busy}>Download data</button>
+        <button type="button" className={button} onClick={download} disabled={busy}>Download backup</button>
         {!account.alias && <><button type="button" className={button} onClick={() => open('restore')}>Restore backup</button>
         <button type="button" className={button} onClick={() => open('clear')}>Clear guest data</button></>}
         {accountService() && (account.alias ? <>
@@ -116,7 +116,7 @@ export function AccountControls() {
           <button type="button" disabled={busy} className={button} onClick={() => open(null)}>Cancel</button></div>
       </form>}
       {account.message && <button type="button" className={button} onClick={() => {
-        if (window.confirm('Reload the last account save? Download data first to keep any changes that have not synced.')) { allowExit(); location.reload() }
+        if (window.confirm('Reload the last account save? Download backup first to keep any changes that have not synced.')) { allowExit(); location.reload() }
       }}>Reopen saved session</button>}
       {feedback && <p role="status" className="mt-3 text-sm font-bold text-parch-100">{feedback}</p>}
       {privacy && <PrivacyDialog onClose={() => setPrivacy(false)} />}

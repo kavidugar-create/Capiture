@@ -1,4 +1,4 @@
-import { initializeSession } from './lib/accountSession'
+import { accountService, initializeSession } from './lib/accountSession'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import '@fontsource/lilita-one'
@@ -20,6 +20,8 @@ function notice(message: string, retry = false) {
 async function start() {
   try {
     await initializeSession()
+    // Guest saves live in this browser; ask it not to clear them when space runs low. Browsers may say no.
+    if (!accountService()) void navigator.storage?.persist?.().catch(() => {})
     root.render(<StrictMode><GameProvider><App /></GameProvider></StrictMode>)
   } catch {
     notice('Your account could not be opened. Check the local connection and try again.', true)

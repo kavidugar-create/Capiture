@@ -54,6 +54,7 @@ These are questions to bring to a qualified adult or lawyer, not answers. `PRIVA
 | If schools or your nonprofit run it with students, what do student-privacy rules (for example FERPA, state student-privacy laws) or the school's own policies expect? | Needs qualified review |
 | Does the in-game privacy text match what the game actually stores (browser storage, optional local server)? | Needs qualified review |
 | Who can delete a child's data, and how does a parent or teacher ask for it? | Needs qualified review |
+| Review and finish the public privacy notice in `PRIVACY-NOTICE-DRAFT.md` (fill in the organization, contact and host), then link it from the game | Draft written, needs qualified review |
 | Is the financial content accurate and clearly labeled as education, not financial advice? Have a qualified educator check the lessons | Needs qualified review |
 | Do the rival, streak and coin features count as engagement pressure that a school or parent would object to? | Needs qualified review |
 

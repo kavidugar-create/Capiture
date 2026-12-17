@@ -12,7 +12,7 @@ A plain list of what the game stores and sends, taken from the code on 2026-12-1
   - `filife.tutorial`, `filife.onboarding`: whether the tours were seen.
   - Older save keys (`filife.save.v1`, `.v2`) are read once to upgrade old saves.
 - **Who can see it:** anyone using the same browser profile, and browser extensions or apps with access to that storage.
-- **Removing it:** Profile → clear guest data, or clearing the site's data in the browser. Profile can also download a copy.
+- **Removing it:** Profile → clear guest data, or clearing the site's data in the browser. Profile can also download a backup copy.
 - **Names:** the game suggests a default nickname and asks families to leave out real names, birthdays, contact details and real financial information. It does not check what is typed.
 
 ## What leaves the device

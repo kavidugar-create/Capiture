@@ -276,7 +276,8 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     case 'setUsername':
       return { ...state, account: { ...state.account, username: cleanName(action.name, state.account.username) } }
     case 'onboardingStart':
-      return onboardingTo({ ...state, creator: null, tutorial: { step: null, rewarded: false } }, 0)
+      // A replay skips the welcome card, which now leads straight into play.
+      return onboardingTo({ ...state, creator: null, tutorial: { step: null, rewarded: false } }, 1)
     case 'onboardingGo': {
       const { step } = state.onboarding
       if (step === null) return state
@@ -310,7 +311,9 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         lives: { ...state.lives, [life.id]: { ...life, name, appearance: guardClothing(action.appearance, bought, lifePresets[life.id]), customized: true } },
       }
       // Any saved life satisfies the name-and-look step; the tour never asks for all four.
-      return at === 'name-look' ? onboardingTo(saved, state.onboarding.step! + 1) : saved
+      if (at === 'name-look') return onboardingTo(saved, state.onboarding.step! + 1)
+      // The first-time editor's button reads "Start this life", so go straight into its first event.
+      return state.creator?.firstTime && at === null && action.target === state.activeLifeId ? gameReducer(saved, { type: 'openEvent' }) : saved
     }
     case 'campaign': {
       const next = applyCampaign(state, action.step)
