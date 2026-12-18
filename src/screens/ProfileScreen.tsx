@@ -1,3 +1,4 @@
+import { lifeTitle } from '../campaign/lifeTitle'
 import { AccountControls } from '../components/profile/AccountControls'
 import { ProfileStage } from '../components/shop/ProfileStage'
 import { Portrait } from '../components/lobby/Portrait'
@@ -78,6 +79,28 @@ export function ProfileScreen() {
 
       <div className="flex min-w-0 flex-col gap-6">
         <AccountControls />
+        {/* life titles: one per finished life */}
+        <section aria-labelledby="titles-h">
+          <h2 id="titles-h" className="txt-game-sm mb-2.5 flex items-center gap-2 text-xl">
+            <Icon name="trophy" className="h-6 w-6" />
+            Life titles
+          </h2>
+          <ul className="surface-collection grid grid-cols-1 gap-3 p-3 sm:grid-cols-2">
+            {lifeOrder.map((id) => {
+              const done = runs[id]?.finished
+              const t = done ? lifeTitle(runs[id]) : null
+              return (
+                <li key={id} className="slot flex items-center gap-3 p-3">
+                  <Icon name={t ? 'medal' : 'lock'} className={`h-10 w-10 shrink-0 ${t ? '' : 'opacity-50'}`} />
+                  <span className="min-w-0">
+                    <span className="block font-display text-[15px] leading-tight">{t ? t.title : 'Not earned yet'}</span>
+                    <span className="block text-[12px] font-bold text-sage-300">{lives[id].archetype}{t ? '' : ': finish this life to earn a title'}</span>
+                  </span>
+                </li>
+              )
+            })}
+          </ul>
+        </section>
         {/* badges */}
         <section aria-labelledby="badges-h" data-tour="badges">
           <h2 id="badges-h" className="txt-game-sm mb-2.5 flex items-center gap-2 text-xl">

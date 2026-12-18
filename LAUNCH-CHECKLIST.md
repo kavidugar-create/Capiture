@@ -21,6 +21,8 @@ Last updated: 2026-12-17 (rules section added).
 |---|---|
 | First start: the welcome card now leads straight into play (the full profile and shop tour is in Profile → Replay Tutorial) | Done |
 | One Settings page (gear at the top of every screen, or Profile → All settings): rival difficulty, default duel time, lesson levels, fewer animations, tours, backup and privacy | Done |
+| From the BitLife / Duolingo / Retro Bowl research (reports/Game design lessons for Capiture.md): Question level (Starter / Builder / Expert) for daily questions and duels; Game view (Simple view / Full view), asked once; 2 forgiven missed days a week for the streak; Fix-your-mistakes practice round; a life title at the end of each life, shown on Profile | Done |
+| Playtest the words "Simple view" and "Full view" and the life titles with a few students | Open |
 | "Start this life" opens the first scene instead of returning to Home | Done |
 | Default nickname is "Player", not the game's name; old saves with the old default switch over | Done |
 | The game asks the browser to keep guest saves; Profile explains how saves can be lost; button renamed "Download backup" | Done |

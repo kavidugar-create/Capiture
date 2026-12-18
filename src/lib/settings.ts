@@ -1,7 +1,9 @@
 import { makeStore } from './localStore'
+import type { Difficulty } from '../campaign/types'
 import type { Rival } from './league'
 
 export type RivalLevel = 'easier' | 'normal' | 'harder'
+export type GameView = 'simple' | 'full'
 
 export interface Settings {
   /** How often, and how fast, the Compete rival answers. */
@@ -10,11 +12,18 @@ export interface Settings {
   duelMinutes: 1 | 10
   /** Turn animations off even when the device allows them. */
   reduceMotion: boolean
+  /** Which lesson level the daily challenge and duels draw questions from. */
+  questionLevel: Difficulty
+  /** Simple view hides the extras (Compete, Shop, Profile, progress cards) behind a More button. */
+  gameView: GameView
+  /** The one-time Game view question has been answered. */
+  viewChosen: boolean
 }
 
 export const SETTINGS_KEY = 'filife.settings.v1'
-const defaults: Settings = { rival: 'normal', duelMinutes: 1, reduceMotion: false }
+const defaults: Settings = { rival: 'normal', duelMinutes: 1, reduceMotion: false, questionLevel: 'starter', gameView: 'full', viewChosen: false }
 const LEVELS: RivalLevel[] = ['easier', 'normal', 'harder']
+const QUESTION_LEVELS: Difficulty[] = ['starter', 'builder', 'expert']
 
 const clean = (raw: unknown): Settings => {
   const r = (raw ?? {}) as Partial<Settings>
@@ -22,6 +31,9 @@ const clean = (raw: unknown): Settings => {
     rival: LEVELS.includes(r.rival as RivalLevel) ? (r.rival as RivalLevel) : defaults.rival,
     duelMinutes: r.duelMinutes === 10 ? 10 : 1,
     reduceMotion: r.reduceMotion === true,
+    questionLevel: QUESTION_LEVELS.includes(r.questionLevel as Difficulty) ? (r.questionLevel as Difficulty) : defaults.questionLevel,
+    gameView: r.gameView === 'simple' ? 'simple' : 'full',
+    viewChosen: r.viewChosen === true,
   }
 }
 

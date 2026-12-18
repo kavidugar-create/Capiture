@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react'
+import type { Difficulty } from '../campaign/types'
+import { GAME_VIEWS } from '../components/hud/gameViews'
 import { LEVELS } from '../campaign/content'
 import { AccountControls } from '../components/profile/AccountControls'
 import { Icon } from '../components/ui/Icon'
-import { settingsStore, updateSettings, type RivalLevel } from '../lib/settings'
+import { settingsStore, updateSettings, type GameView, type RivalLevel } from '../lib/settings'
 import { useGameDispatch } from '../state/GameProvider'
 
 /** Every option in one place: difficulty, comfort, tours and data. */
@@ -20,7 +22,52 @@ export function SettingsScreen() {
         </div>
       </header>
 
-      <Section id="difficulty" icon="target" title="Difficulty">
+      <Section id="view" icon="star" title="Game view">
+        <Setting label="How much is on screen" about="This changes the layout only. Your questions stay the same.">
+          <Choices<GameView>
+            value={settings.gameView}
+            options={GAME_VIEWS.map((v) => [v.id, v.label])}
+            onChange={(gameView) => updateSettings({ gameView, viewChosen: true })}
+          />
+        </Setting>
+        <ul className="flex flex-col gap-1 text-[13px] font-semibold text-parch-300">
+          {GAME_VIEWS.map((v) => (
+            <li key={v.id}>
+              <strong className="text-parch-100">{v.label}:</strong> {v.about}
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section id="difficulty" icon="target" title="Question level">
+        <Setting label="How hard the questions are" about="Used for the Daily Challenge and Compete duels. Today's daily questions keep their level once you start them.">
+          <Choices<Difficulty>
+            value={settings.questionLevel}
+            options={LEVELS.map((l) => [l.id, `${l.n} · ${l.title}`])}
+            onChange={(questionLevel) => updateSettings({ questionLevel })}
+          />
+          <p className="text-[13px] font-semibold text-parch-300">{LEVELS.find((l) => l.id === settings.questionLevel)?.about}.</p>
+        </Setting>
+        <Setting label="Practise lessons by level" about="The Learn tab groups lessons by the same three levels.">
+          <div className="flex flex-wrap gap-2">
+            {LEVELS.map((l) => (
+              <button
+                key={l.id}
+                type="button"
+                onClick={() => { window.location.hash = `#/learn/level/${l.id}` }}
+                className="btn-3d btn-parch min-h-11 rounded-[10px] px-3 text-[14px] font-extrabold"
+              >
+                Level {l.n} · {l.title}
+              </button>
+            ))}
+          </div>
+        </Setting>
+        <p className="text-[13px] font-semibold text-parch-300">
+          Story choices work the same for every player, so the stories have no difficulty setting. Lives open in order: College Freshman, Working Adult, Business Owner, then Basketball Player.
+        </p>
+      </Section>
+
+      <Section id="compete" icon="bolt" title="Compete">
         <Setting
           label="Compete rival"
           about="How often the computer rival gets questions right, and how fast they answer. Starts with your next duel."
@@ -38,23 +85,6 @@ export function SettingsScreen() {
             onChange={(duelMinutes) => updateSettings({ duelMinutes })}
           />
         </Setting>
-        <Setting label="Lesson level" about="Lessons come in three levels. Each level is a step harder. Pick where to practise.">
-          <div className="flex flex-wrap gap-2">
-            {LEVELS.map((l) => (
-              <button
-                key={l.id}
-                type="button"
-                onClick={() => { window.location.hash = `#/learn/level/${l.id}` }}
-                className="btn-3d btn-parch min-h-11 rounded-[10px] px-3 text-[14px] font-extrabold"
-              >
-                Level {l.n} · {l.title}
-              </button>
-            ))}
-          </div>
-        </Setting>
-        <p className="text-[13px] font-semibold text-parch-300">
-          Story choices work the same for every player, so the stories have no difficulty setting. Lives open in order: College Freshman, Working Adult, Business Owner, then Basketball Player.
-        </p>
       </Section>
 
       <Section id="comfort" icon="star" title="Comfort">
@@ -88,7 +118,7 @@ export function SettingsScreen() {
   )
 }
 
-function Section({ id, icon, title, children }: { id: string; icon: 'target' | 'star' | 'book' | 'shield'; title: string; children: ReactNode }) {
+function Section({ id, icon, title, children }: { id: string; icon: 'target' | 'star' | 'book' | 'shield' | 'bolt'; title: string; children: ReactNode }) {
   return (
     <section aria-labelledby={`${id}-h`} className="surface-utility flex flex-col gap-4 p-4">
       <h2 id={`${id}-h`} className="txt-game-sm flex items-center gap-2 text-xl">

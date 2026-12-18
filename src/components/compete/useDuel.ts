@@ -45,7 +45,7 @@ function newDuel(): DuelData {
     id,
     duration: DUEL_SECONDS,
     rival,
-    questions: pickQuestions(`duel:${id}`, DUEL_QUESTIONS),
+    questions: pickQuestions(`duel:${id}`, DUEL_QUESTIONS, settingsStore.get().questionLevel),
     bot: botTimeline(rivalAt(rival, settingsStore.get().rival), id),
     startedAt: null,
     idx: 0,

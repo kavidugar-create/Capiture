@@ -7,6 +7,7 @@ import { WorldStage } from '../components/world/WorldStage'
 import { currentEventDef } from '../campaign/engine'
 import { getEvent } from '../campaign/content'
 import { eventScene } from '../data/eventScenes'
+import { settingsStore } from '../lib/settings'
 import { lifeUnlocked, unlockedBy } from '../lib/unlock'
 import { useActiveLife, useCampaign, useGame, useGameDispatch } from '../state/GameProvider'
 
@@ -30,6 +31,7 @@ export function HomeScreen({ reactKey }: { reactKey: number }) {
   const where = next ? eventScene(next) : { sceneId: life.worldId, npcs: [] }
   const sceneId = eventOpen ? where.sceneId : life.worldId
   const npcIds = eventOpen ? where.npcs : undefined
+  const simple = settingsStore.use().gameView === 'simple'
   const dispatch = useGameDispatch()
   const play = () => dispatch({ type: 'openEvent' })
   const openRoad = () => dispatch({ type: 'setTab', tab: 'life' })
@@ -58,13 +60,13 @@ export function HomeScreen({ reactKey }: { reactKey: number }) {
           <h2 className="sr-only">Your lives</h2>
           <CharacterSelect layout="strip" />
         </div>
-        <ProgressSlots className="mt-3 hidden lg:block" />
+        {!simple && <ProgressSlots className="mt-3 hidden lg:block" />}
       </div>
 
       {/* Life record: stats first; on small screens account progress follows, then the log */}
       <div className="flex min-w-0 flex-col gap-4 md:grid md:grid-cols-2 md:items-start lg:flex lg:items-stretch">
         <LifeCard life={life} />
-        <ProgressSlots className="mt-2 md:order-last md:col-span-2 lg:hidden" />
+        {!simple && <ProgressSlots className="mt-2 md:order-last md:col-span-2 lg:hidden" />}
         <LifeLog events={history[life.id]} onOpenRoad={openRoad} />
       </div>
     </div>

@@ -6,6 +6,7 @@ import { CharacterCreator } from './components/creator/CharacterCreator'
 import { CampaignSummary } from './components/campaign/CampaignSummary'
 import { CampaignEventModal } from './components/event/CampaignEventModal'
 import { BottomNav } from './components/hud/BottomNav'
+import { GameViewPrompt } from './components/hud/GameViewPrompt'
 import { TopBar } from './components/hud/TopBar'
 import { Onboarding } from './components/tutorial/Onboarding'
 import { UnlockPrompt } from './components/lobby/UnlockPrompt'
@@ -79,6 +80,7 @@ export default function App() {
       <CampaignEventModal onComplete={() => setReactKey((k) => k + 1)} />
       <CampaignSummary />
       <UnlockPrompt />
+      <GameViewPrompt />
       <Tutorial />
       <Onboarding />
       <CharacterCreator />

@@ -3,6 +3,7 @@ import { formatCents } from '../../campaign/money'
 import { fillName } from '../../campaign/names'
 import { ACCOUNT_NAMES, ROLES, STAT_LABELS, statKeys } from '../../campaign/roles'
 import { arrearsTotal, bal, investmentValue, netWorth, receivablesTotal, stat, type CampaignRun, type Stats } from '../../campaign/run'
+import { lifeTitle } from '../../campaign/lifeTitle'
 import { chapterSummary, endingParagraphs, happinessBand, playstyles, stressBand, thirdBand } from '../../campaign/summary'
 import { useGame, useGameDispatch, useRoleNames } from '../../state/GameProvider'
 import { Icon } from '../ui/Icon'
@@ -157,8 +158,17 @@ function Ending({ run, fill }: { run: CampaignRun; fill: (t: string) => string }
     ['Unpaid costs', -arrearsTotal(run)],
     ['Tracked net assets', netWorth(run)],
   ]
+  const earned = lifeTitle(run)
   return (
     <>
+      <div className="flex items-center gap-3 rounded-[12px] border-[3px] border-ink bg-gradient-to-b from-brass-400 to-brass-600 px-4 py-3 text-ink">
+        <Icon name="medal" className="h-12 w-12 shrink-0" />
+        <div>
+          <p className="text-[12px] font-extrabold tracking-wide uppercase">Life title earned</p>
+          <p className="font-display text-[24px] leading-tight">{earned.title}</p>
+          <p className="text-[14px] font-bold">{earned.about} It is on your Profile shelf.</p>
+        </div>
+      </div>
       <div className="surface-reading flex flex-col gap-2.5 px-4 py-3">
         {paras.map((p) => (
           <p key={p} className="text-[15px] leading-relaxed font-semibold">

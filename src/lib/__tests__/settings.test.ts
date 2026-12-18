@@ -18,3 +18,30 @@ describe('settings', () => {
     assert.equal(tabFromHash('#/settings'), 'settings')
   })
 })
+
+describe('question level, kinder streak, life titles', () => {
+  it('draws questions only from the chosen level', async () => {
+    const { pickQuestions } = await import('../questions')
+    for (const level of ['starter', 'builder', 'expert'] as const) {
+      const qs = pickQuestions('t', 10, level)
+      assert.equal(qs.length, 10)
+      assert.ok(qs.every((q) => q.level === level))
+    }
+  })
+
+  it('forgives two missed days a week, not three', async () => {
+    const { streakOf } = await import('../daily')
+    // 2026-10-26 is a Monday. Missed Wednesday: still a 3-day streak.
+    assert.equal(streakOf(['2026-10-26', '2026-10-27', '2026-10-29'], '2026-10-29'), 3)
+    // Missed Tue, Wed and Thu: the streak starts again.
+    assert.equal(streakOf(['2026-10-26', '2026-10-30'], '2026-10-30'), 1)
+  })
+
+  it('gives every finished life an encouraging title', async () => {
+    const { createRun } = await import('../../campaign/run')
+    const { lifeTitle } = await import('../../campaign/lifeTitle')
+    const run = createRun('college', 1)
+    assert.equal(lifeTitle({ ...run, debt: 5000 }).title, 'Every Bill Paid')
+    assert.ok(['Debt-Free Saver', 'Every Bill Paid'].includes(lifeTitle(run).title))
+  })
+})
