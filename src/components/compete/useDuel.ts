@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { rivalAt, settingsStore } from '../../lib/settings'
 import { botTimeline, currentLeague, DUEL_QUESTIONS, DUEL_SECONDS, recordDuel, rivalRightAt, type BotAnswer, type Rival } from '../../lib/league'
 import { pickQuestions, type PoolQuestion } from '../../lib/questions'
 
@@ -45,7 +46,7 @@ function newDuel(): DuelData {
     duration: DUEL_SECONDS,
     rival,
     questions: pickQuestions(`duel:${id}`, DUEL_QUESTIONS),
-    bot: botTimeline(rival, id),
+    bot: botTimeline(rivalAt(rival, settingsStore.get().rival), id),
     startedAt: null,
     idx: 0,
     picks: [],

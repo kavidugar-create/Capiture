@@ -564,6 +564,15 @@ dialog::backdrop {
   }
 }
 
+/* Settings → Fewer animations: the same as the device setting, chosen in the game. */
+html[data-reduce-motion] *,
+html[data-reduce-motion] *::before,
+html[data-reduce-motion] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
 /* Character sprites: nearest-neighbor scaling and a two-frame idle with a blink. */
 .pixel-sprite {
   image-rendering: pixelated;

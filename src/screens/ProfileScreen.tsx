@@ -218,8 +218,16 @@ export function ProfileScreen() {
         <section className="surface-utility flex flex-wrap items-center justify-between gap-3 p-3">
           <span className="flex items-center gap-2 text-[14px] font-bold text-parch-200">
             <Icon name="gear" className="h-6 w-6" />
-            Want the welcome tour again?
+            Settings and tours
           </span>
+          <button
+            type="button"
+            onClick={() => dispatch({ type: 'setTab', tab: 'settings' })}
+            className="btn-3d btn-gold min-h-11 gap-2 rounded-[10px] px-4 text-[14px] font-extrabold"
+          >
+            <Icon name="gear" className="h-5 w-5" />
+            All settings
+          </button>
           <button
             type="button"
             onClick={() => dispatch({ type: 'onboardingStart' })}

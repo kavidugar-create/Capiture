@@ -20,6 +20,7 @@ Last updated: 2026-12-17 (rules section added).
 | Item | Status |
 |---|---|
 | First start: the welcome card now leads straight into play (the full profile and shop tour is in Profile → Replay Tutorial) | Done |
+| One Settings page (gear at the top of every screen, or Profile → All settings): rival difficulty, default duel time, lesson levels, fewer animations, tours, backup and privacy | Done |
 | "Start this life" opens the first scene instead of returning to Home | Done |
 | Default nickname is "Player", not the game's name; old saves with the old default switch over | Done |
 | The game asks the browser to keep guest saves; Profile explains how saves can be lost; button renamed "Download backup" | Done |

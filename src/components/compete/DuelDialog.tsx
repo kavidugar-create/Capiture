@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { settingsStore } from '../../lib/settings'
 import { DUEL_QUESTIONS, DUEL_SECONDS, rivalRightAt, XP_PER_CORRECT } from '../../lib/league'
 import { useGame } from '../../state/GameProvider'
 import { Icon } from '../ui/Icon'
@@ -133,7 +134,7 @@ export function DuelDialog({ ctl }: { ctl: DuelController }) {
 
 function ReadyView({ duel, onReady, onCancel }: { duel: DuelData; onReady: (duration: number) => void; onCancel: () => void }) {
   const { account } = useGame()
-  const [duration, setDuration] = useState(DUEL_SECONDS)
+  const [duration, setDuration] = useState(DUEL_SECONDS * settingsStore.get().duelMinutes)
   const readyRef = useRef<HTMLButtonElement>(null)
   useEffect(() => readyRef.current?.focus(), [])
   const usable = duel.questions.length > 0

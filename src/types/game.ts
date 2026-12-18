@@ -3,7 +3,7 @@
 
 import type { Appearance } from '../sprites/catalog'
 
-export type TabId = 'home' | 'life' | 'learn' | 'compete' | 'shop' | 'profile' | 'showcase'
+export type TabId = 'home' | 'life' | 'learn' | 'compete' | 'shop' | 'profile' | 'settings' | 'showcase'
 
 export type LifeId = 'freshman' | 'professional' | 'entrepreneur' | 'athlete'
 

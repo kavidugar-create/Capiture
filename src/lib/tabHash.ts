@@ -1,6 +1,6 @@
 import type { TabId } from '../types/game'
 
-const tabs: TabId[] = ['home', 'life', 'learn', 'compete', 'shop', 'profile']
+const tabs: TabId[] = ['home', 'life', 'learn', 'compete', 'shop', 'profile', 'settings']
 
 // Tabs live in the URL hash (#/learn) so refresh, back/forward, and shared
 // links work on static hosting like GitHub Pages without server rewrites.

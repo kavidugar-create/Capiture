@@ -110,6 +110,17 @@ export function TopBar() {
             )}
           </div>
 
+          {/* Settings: always in the same corner, on every screen */}
+          <button
+            type="button"
+            onClick={() => dispatch({ type: 'setTab', tab: 'settings' })}
+            className="btn-3d btn-parch grid h-10 w-10 shrink-0 place-items-center rounded-[10px] [--lip:3px] min-[400px]:h-11 min-[400px]:w-11"
+            aria-label="Settings"
+            title="Settings"
+          >
+            <Icon name="gear" className="h-6 w-6" />
+          </button>
+
           {/* Account profile */}
           <button
             type="button"

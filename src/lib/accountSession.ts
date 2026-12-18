@@ -46,7 +46,7 @@ export async function initializeSession() {
   publish()
 }
 export function storageKeyAllowed(key: string) {
-  return ['filife.save.v1', 'filife.save.v2', 'filife.save.v3', 'filife.daily.v1', 'filife.league.v1', 'filife.onboarding', 'filife.tutorial'].includes(key) ||
+  return ['filife.save.v1', 'filife.save.v2', 'filife.save.v3', 'filife.daily.v1', 'filife.league.v1', 'filife.onboarding', 'filife.tutorial', 'filife.settings.v1'].includes(key) ||
     key.startsWith('filife.save.unreadable.')
 }
 export function saveEntries(): Entries {

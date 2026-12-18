@@ -10,7 +10,7 @@ const token = () => randomBytes(32).toString('base64url')
 const days = n => n * 86400000
 const catalog = JSON.parse(readFileSync(new URL('../src/campaign/content/learn-catalog.json', import.meta.url)))
 const questions = new Map(catalog.lessons.flatMap(l => l.quiz.map(q => [q.id, q])))
-const allowedKeys = new Set(['filife.save.v3', 'filife.daily.v1', 'filife.league.v1', 'filife.onboarding', 'filife.tutorial'])
+const allowedKeys = new Set(['filife.save.v3', 'filife.daily.v1', 'filife.league.v1', 'filife.onboarding', 'filife.tutorial', 'filife.settings.v1'])
 const passwordHash = (value, salt) => derive(value, salt, 64, { N: 32768, r: 8, p: 3, maxmem: 64 * 1024 * 1024 })
 
 export class RequestError extends Error {
