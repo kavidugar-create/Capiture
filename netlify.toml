@@ -1,0 +1,16 @@
+# Netlify builds and publishes the game from the main branch on every upload.
+[build]
+  # The game is served from the site root here, not from /Capiture/ as on the old GitHub Pages site.
+  command = "npm run typecheck && npx vite build --base /"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
