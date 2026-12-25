@@ -13,7 +13,7 @@ describe('full-run simulation', () => {
     `${role}: ${RUNS} seeded runs reach the ending with reconciled ledgers`,
     { timeout: 300_000 },
     () => {
-      const required = eventsByRole[role].filter((e) => e.required).map((e) => e.id)
+      const required = eventsByRole[role]!.filter((e) => e.required).map((e) => e.id)
       const played = new Set<string>()
       for (let seed = 1; seed <= RUNS; seed++) {
         const broke = seed % 5 === 0

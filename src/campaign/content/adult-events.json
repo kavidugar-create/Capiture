@@ -111,7 +111,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "More savings you can reach means less worry.",
+          "reason": "Up to $50 moves out of the way before you can spend it. Bills come next, and fun gets what is left.",
           "flags": {
             "budget.reserve_contribution": true
           },
@@ -119,7 +119,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "More savings you can reach means less worry.",
+          "outcome_text": "Up to $50 moves out of the way before you can spend it. Bills come next, and fun gets what is left.",
           "remembered_choice": "W101.A",
           "delayed_effects": []
         },
@@ -136,7 +136,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You save some and still have money to spend.",
+          "reason": "A smaller amount goes to savings, so there is more room for bills and fun. The plan still has a place for all three.",
           "flags": {
             "budget.balanced_contribution": true
           },
@@ -144,7 +144,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You save some and still have money to spend.",
+          "outcome_text": "A smaller amount goes to savings, so there is more room for bills and fun. The plan still has a place for all three.",
           "remembered_choice": "W101.B",
           "delayed_effects": []
         },
@@ -154,7 +154,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Bills you know about are covered.",
+          "reason": "The next bills have their money waiting. Saving can start again after they are paid.",
           "flags": {
             "budget.liquidity_priority": true
           },
@@ -162,7 +162,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Bills you know about are covered.",
+          "outcome_text": "The next bills have their money waiting. Saving can start again after they are paid.",
           "remembered_choice": "W101.C",
           "delayed_effects": []
         },
@@ -170,7 +170,7 @@
           "label": "Check bill dates and set a goal, without moving money.",
           "money": [],
           "stats": {},
-          "reason": "A plan helps, but it does not move any money.",
+          "reason": "You know what is due and when. The next step is to put a dollar amount next to each one.",
           "flags": {
             "budget.goal_review": true
           },
@@ -178,7 +178,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "A plan helps, but it does not move any money.",
+          "outcome_text": "You know what is due and when. The next step is to put a dollar amount next to each one.",
           "remembered_choice": "W101.D",
           "delayed_effects": []
         }
@@ -231,7 +231,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "No monthly fee and clear rules keep it simple.",
+          "reason": "You stop paying for extras. The free account still holds your money and pays your bills.",
           "flags": {
             "banking.fee_account": false
           },
@@ -239,7 +239,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "No monthly fee and clear rules keep it simple.",
+          "outcome_text": "You stop paying for extras. The free account still holds your money and pays your bills.",
           "remembered_choice": "W102.A",
           "delayed_effects": []
         },
@@ -249,7 +249,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Help makes the rules easier to understand.",
+          "reason": "The teacher shows you where the fees hide. You leave with a free account and know how it works.",
           "flags": {
             "banking.fee_account": false
           },
@@ -257,7 +257,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Help makes the rules easier to understand.",
+          "outcome_text": "The teacher shows you where the fees hide. You leave with a free account and know how it works.",
           "remembered_choice": "W102.B",
           "delayed_effects": []
         },
@@ -267,7 +267,7 @@
           "stats": {
             "happiness": 1
           },
-          "reason": "You like the extra features and pay for them every month.",
+          "reason": "The extras are nice. At $5 a month, that is $60 a year, so check that you really use them.",
           "flags": {
             "banking.fee_account": true
           },
@@ -275,7 +275,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You like the extra features and pay for them every month.",
+          "outcome_text": "The extras are nice. At $5 a month, that is $60 a year, so check that you really use them.",
           "remembered_choice": "W102.C",
           "delayed_effects": []
         },
@@ -283,7 +283,7 @@
           "label": "Keep your free account and write down questions about safety.",
           "money": [],
           "stats": {},
-          "reason": "You stay put while you check the details.",
+          "reason": "Your free account stays as it is. Now you have good questions to ask before you switch.",
           "flags": {
             "banking.fee_account": false
           },
@@ -291,7 +291,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You stay put while you check the details.",
+          "outcome_text": "Your free account stays as it is. Now you have good questions to ask before you switch.",
           "remembered_choice": "W102.D",
           "delayed_effects": []
         }
@@ -351,7 +351,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "More savings you can reach means less worry.",
+          "reason": "You save from the money that really came in, not from the bigger number on paper.",
           "flags": {
             "net_pay.reserve_contribution": true
           },
@@ -359,7 +359,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "More savings you can reach means less worry.",
+          "outcome_text": "You save from the money that really came in, not from the bigger number on paper.",
           "remembered_choice": "W103.A",
           "delayed_effects": []
         },
@@ -376,7 +376,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You save some and still have money to spend.",
+          "reason": "You save a little and leave the rest for real costs. The big number never fooled you.",
           "flags": {
             "net_pay.balanced_contribution": true
           },
@@ -384,7 +384,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You save some and still have money to spend.",
+          "outcome_text": "You save a little and leave the rest for real costs. The big number never fooled you.",
           "remembered_choice": "W103.B",
           "delayed_effects": []
         },
@@ -394,7 +394,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Bills you know about are covered.",
+          "reason": "Bills get paid with what reaches your account. You planned with that number.",
           "flags": {
             "net_pay.liquidity_priority": true
           },
@@ -402,7 +402,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Bills you know about are covered.",
+          "outcome_text": "Bills get paid with what reaches your account. You planned with that number.",
           "remembered_choice": "W103.C",
           "delayed_effects": []
         },
@@ -410,7 +410,7 @@
           "label": "Check bill dates and set a goal, without moving money.",
           "money": [],
           "stats": {},
-          "reason": "A plan helps, but it does not move any money.",
+          "reason": "You mark which money has arrived and which is only on paper. Your plan uses the first kind.",
           "flags": {
             "net_pay.goal_review": true
           },
@@ -418,7 +418,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "A plan helps, but it does not move any money.",
+          "outcome_text": "You mark which money has arrived and which is only on paper. Your plan uses the first kind.",
           "remembered_choice": "W103.D",
           "delayed_effects": []
         }
@@ -477,7 +477,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert compares the tax already taken with the tax you may owe. If too little was taken, it is better to know now.",
           "flags": {
             "withholding.terms_reviewed": true
           },
@@ -485,7 +485,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert compares the tax already taken with the tax you may owe. If too little was taken, it is better to know now.",
           "remembered_choice": "W104.A",
           "delayed_effects": []
         },
@@ -495,7 +495,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You match your pay records to the guide. A refund would be your own money coming back, not a bonus.",
           "flags": {
             "withholding.terms_reviewed": true
           },
@@ -503,7 +503,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You match your pay records to the guide. A refund would be your own money coming back, not a bonus.",
           "remembered_choice": "W104.B",
           "delayed_effects": []
         },
@@ -511,7 +511,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask how much tax was taken and why. You keep the answer with your pay records.",
           "flags": {
             "withholding.written_questions": true
           },
@@ -519,7 +519,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask how much tax was taken and why. You keep the answer with your pay records.",
           "remembered_choice": "W104.C",
           "delayed_effects": []
         },
@@ -527,7 +527,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "Nothing changes today. The tax still has to be settled later, so your reminder matters.",
           "flags": {
             "withholding.review_reminder": true
           },
@@ -535,7 +535,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "Nothing changes today. The tax still has to be settled later, so your reminder matters.",
           "remembered_choice": "W104.D",
           "delayed_effects": []
         }
@@ -594,7 +594,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert puts a dollar amount on each benefit. Some are worth a lot to you, and some you would never use.",
           "flags": {
             "benefits.terms_reviewed": true
           },
@@ -602,7 +602,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert puts a dollar amount on each benefit. Some are worth a lot to you, and some you would never use.",
           "remembered_choice": "W105.A",
           "delayed_effects": []
         },
@@ -612,7 +612,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You list each benefit, what it costs you, and who can get it. Now you can compare more than the pay.",
           "flags": {
             "benefits.terms_reviewed": true
           },
@@ -620,7 +620,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You list each benefit, what it costs you, and who can get it. Now you can compare more than the pay.",
           "remembered_choice": "W105.B",
           "delayed_effects": []
         },
@@ -628,7 +628,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask what each benefit costs and when it starts. A written answer is easier to compare than a promise.",
           "flags": {
             "benefits.written_questions": true
           },
@@ -636,7 +636,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask what each benefit costs and when it starts. A written answer is easier to compare than a promise.",
           "remembered_choice": "W105.C",
           "delayed_effects": []
         },
@@ -644,7 +644,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "Nothing changes yet. Your reminder says to check the dates, because some benefits have a deadline to sign up.",
           "flags": {
             "benefits.review_reminder": true
           },
@@ -652,7 +652,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "Nothing changes yet. Your reminder says to check the dates, because some benefits have a deadline to sign up.",
           "remembered_choice": "W105.D",
           "delayed_effects": []
         }
@@ -1000,7 +1000,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert sorts the example debts two ways. Highest rate first costs less. Smallest debt first gives you a quick win.",
           "flags": {
             "debt_strategy.terms_reviewed": true
           },
@@ -1008,7 +1008,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert sorts the example debts two ways. Highest rate first costs less. Smallest debt first gives you a quick win.",
           "remembered_choice": "W108.A",
           "delayed_effects": []
         },
@@ -1018,7 +1018,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You list each debt, its rate and its payment. Seeing them in one place is half the work.",
           "flags": {
             "debt_strategy.terms_reviewed": true
           },
@@ -1026,7 +1026,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You list each debt, its rate and its payment. Seeing them in one place is half the work.",
           "remembered_choice": "W108.B",
           "delayed_effects": []
         },
@@ -1034,7 +1034,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask whether paying extra has a fee, and which debt the extra money goes to. Both can change your plan.",
           "flags": {
             "debt_strategy.written_questions": true
           },
@@ -1042,7 +1042,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask whether paying extra has a fee, and which debt the extra money goes to. Both can change your plan.",
           "remembered_choice": "W108.C",
           "delayed_effects": []
         },
@@ -1050,7 +1050,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "You pick a date to make the plan. Until then every payment is still due, even without one.",
           "flags": {
             "debt_strategy.review_reminder": true
           },
@@ -1058,7 +1058,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "You pick a date to make the plan. Until then every payment is still due, even without one.",
           "remembered_choice": "W108.D",
           "delayed_effects": []
         }
@@ -1117,7 +1117,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert adds up everything: the payment, repairs, power, water and moving. The full cost is higher than the big number in the ad.",
           "flags": {
             "housing.terms_reviewed": true
           },
@@ -1125,7 +1125,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert adds up everything: the payment, repairs, power, water and moving. The full cost is higher than the big number in the ad.",
           "remembered_choice": "W109.A",
           "delayed_effects": []
         },
@@ -1135,7 +1135,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You fill in every cost, not just the monthly payment. A place that looked cheap has a few extras hiding in it.",
           "flags": {
             "housing.terms_reviewed": true
           },
@@ -1143,7 +1143,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You fill in every cost, not just the monthly payment. A place that looked cheap has a few extras hiding in it.",
           "remembered_choice": "W109.B",
           "delayed_effects": []
         },
@@ -1151,7 +1151,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask what is included and what is not. Heat, repairs and parking can change which place costs less.",
           "flags": {
             "housing.written_questions": true
           },
@@ -1159,7 +1159,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask what is included and what is not. Heat, repairs and parking can change which place costs less.",
           "remembered_choice": "W109.C",
           "delayed_effects": []
         },
@@ -1167,7 +1167,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "You stay where you are for now. Your reminder gives you time to save for moving costs.",
           "flags": {
             "housing.review_reminder": true
           },
@@ -1175,7 +1175,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "You stay where you are for now. Your reminder gives you time to save for moving costs.",
           "remembered_choice": "W109.D",
           "delayed_effects": []
         }
@@ -1234,7 +1234,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You get it now and owe nothing later.",
+          "reason": "You paid $200 from your own money. There is no interest and no bill next month.",
           "flags": {
             "credit.borrowing_response": "cash"
           },
@@ -1242,7 +1242,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You get it now and owe nothing later.",
+          "outcome_text": "You paid $200 from your own money. There is no interest and no bill next month.",
           "remembered_choice": "W110.A",
           "delayed_effects": []
         },
@@ -1259,7 +1259,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You wait to buy it and move closer to the goal.",
+          "reason": "Being allowed to borrow does not mean you can pay it back. You save toward it instead.",
           "flags": {
             "credit.borrowing_response": "save"
           },
@@ -1267,7 +1267,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You wait to buy it and move closer to the goal.",
+          "outcome_text": "Being allowed to borrow does not mean you can pay it back. You save toward it instead.",
           "remembered_choice": "W110.B",
           "delayed_effects": []
         },
@@ -1275,7 +1275,7 @@
           "label": "Compare the costs and keep what already works.",
           "money": [],
           "stats": {},
-          "reason": "You did the math and did not take on debt.",
+          "reason": "You ask one thing: could I pay this back on time? What you have works, so you do not need to find out.",
           "flags": {
             "credit.borrowing_response": "compare"
           },
@@ -1283,7 +1283,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You did the math and did not take on debt.",
+          "outcome_text": "You ask one thing: could I pay this back on time? What you have works, so you do not need to find out.",
           "remembered_choice": "W110.C",
           "delayed_effects": []
         },
@@ -1291,7 +1291,7 @@
           "label": "Skip it and keep the money for other bills.",
           "money": [],
           "stats": {},
-          "reason": "You skip the extra cost.",
+          "reason": "You leave the offer alone. A high limit is not extra money.",
           "flags": {
             "credit.borrowing_response": "decline"
           },
@@ -1299,7 +1299,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You skip the extra cost.",
+          "outcome_text": "You leave the offer alone. A high limit is not extra money.",
           "remembered_choice": "W110.D",
           "delayed_effects": []
         }
@@ -1358,7 +1358,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert marks the parts about leaving early and getting your deposit back. Those are the parts that cost people the most.",
           "flags": {
             "lease.terms_reviewed": true
           },
@@ -1366,7 +1366,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert marks the parts about leaving early and getting your deposit back. Those are the parts that cost people the most.",
           "remembered_choice": "W111.A",
           "delayed_effects": []
         },
@@ -1376,7 +1376,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "The checklist sends you to four things: how long, how much, how to leave, and who fixes what.",
           "flags": {
             "lease.terms_reviewed": true
           },
@@ -1384,7 +1384,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "The checklist sends you to four things: how long, how much, how to leave, and who fixes what.",
           "remembered_choice": "W111.B",
           "delayed_effects": []
         },
@@ -1392,7 +1392,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask what happens if you need to leave early. If the answer is not in the lease, ask for it to be added.",
           "flags": {
             "lease.written_questions": true
           },
@@ -1400,7 +1400,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask what happens if you need to leave early. If the answer is not in the lease, ask for it to be added.",
           "remembered_choice": "W111.C",
           "delayed_effects": []
         },
@@ -1408,7 +1408,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "You have not signed, so you have not promised anything. The place could go to someone else while you wait.",
           "flags": {
             "lease.review_reminder": true
           },
@@ -1416,7 +1416,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "You have not signed, so you have not promised anything. The place could go to someone else while you wait.",
           "remembered_choice": "W111.D",
           "delayed_effects": []
         }
@@ -1475,7 +1475,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "You fix the problem right away.",
+          "reason": "You pay $100 and get it today. You checked the extras first, so nothing gets added later.",
           "flags": {
             "total_cost.purchase_timing": "immediate"
           },
@@ -1483,7 +1483,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You fix the problem right away.",
+          "outcome_text": "You pay $100 and get it today. You checked the extras first, so nothing gets added later.",
           "remembered_choice": "W112.A",
           "delayed_effects": []
         },
@@ -1499,7 +1499,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You pay less but wait longer.",
+          "reason": "It costs $50 less, and all you give up is a week.",
           "flags": {
             "total_cost.purchase_timing": "delayed"
           },
@@ -1507,7 +1507,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You pay less but wait longer.",
+          "outcome_text": "It costs $50 less, and all you give up is a week.",
           "remembered_choice": "W112.B",
           "delayed_effects": []
         },
@@ -1515,7 +1515,7 @@
           "label": "Use the free way for now and ask for both prices in writing.",
           "money": [],
           "stats": {},
-          "reason": "You manage for now while you compare.",
+          "reason": "You ask both sellers for the full price with every extra. Now you can compare the same thing.",
           "flags": {
             "total_cost.compared_terms": true
           },
@@ -1523,7 +1523,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You manage for now while you compare.",
+          "outcome_text": "You ask both sellers for the full price with every extra. Now you can compare the same thing.",
           "remembered_choice": "W112.C",
           "delayed_effects": []
         },
@@ -1531,7 +1531,7 @@
           "label": "Keep what works and wait to spend.",
           "money": [],
           "stats": {},
-          "reason": "You keep your money. It was a want, not a need.",
+          "reason": "The cheapest one is the one you do not buy yet. What you have still does the job.",
           "flags": {
             "total_cost.purchase_postponed": true
           },
@@ -1539,7 +1539,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You keep your money. It was a want, not a need.",
+          "outcome_text": "The cheapest one is the one you do not buy yet. What you have still does the job.",
           "remembered_choice": "W112.D",
           "delayed_effects": []
         }
@@ -1730,7 +1730,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You get it now and owe nothing later.",
+          "reason": "You pay the $200 once. No payments follow you into next month.",
           "flags": {
             "loan_terms.borrowing_response": "cash"
           },
@@ -1738,7 +1738,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You get it now and owe nothing later.",
+          "outcome_text": "You pay the $200 once. No payments follow you into next month.",
           "remembered_choice": "W114.A",
           "delayed_effects": []
         },
@@ -1755,7 +1755,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You wait to buy it and move closer to the goal.",
+          "reason": "You make payments to yourself, not to a lender. It takes longer, and it costs nothing extra.",
           "flags": {
             "loan_terms.borrowing_response": "save"
           },
@@ -1763,7 +1763,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You wait to buy it and move closer to the goal.",
+          "outcome_text": "You make payments to yourself, not to a lender. It takes longer, and it costs nothing extra.",
           "remembered_choice": "W114.B",
           "delayed_effects": []
         },
@@ -1771,7 +1771,7 @@
           "label": "Compare the costs and keep what already works.",
           "money": [],
           "stats": {},
-          "reason": "You did the math and did not take on debt.",
+          "reason": "You multiply the payment by the number of months. That total is the real price.",
           "flags": {
             "loan_terms.borrowing_response": "compare"
           },
@@ -1779,7 +1779,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You did the math and did not take on debt.",
+          "outcome_text": "You multiply the payment by the number of months. That total is the real price.",
           "remembered_choice": "W114.C",
           "delayed_effects": []
         },
@@ -1787,7 +1787,7 @@
           "label": "Skip it and keep the money for other bills.",
           "money": [],
           "stats": {},
-          "reason": "You skip the extra cost.",
+          "reason": "Small payments still add up. You keep the money for bills you already have.",
           "flags": {
             "loan_terms.borrowing_response": "decline"
           },
@@ -1795,7 +1795,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You skip the extra cost.",
+          "outcome_text": "Small payments still add up. You keep the money for bills you already have.",
           "remembered_choice": "W114.D",
           "delayed_effects": []
         }
@@ -1972,7 +1972,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "More savings you can reach means less worry.",
+          "reason": "The cost is big when it comes all at once. Setting some aside early makes it feel smaller.",
           "flags": {
             "saving_goal.reserve_contribution": true
           },
@@ -1980,7 +1980,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "More savings you can reach means less worry.",
+          "outcome_text": "The cost is big when it comes all at once. Setting some aside early makes it feel smaller.",
           "remembered_choice": "W116.A",
           "delayed_effects": []
         },
@@ -1997,7 +1997,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You save some and still have money to spend.",
+          "reason": "It is a slower start, but you have begun. Doing it again each month is what gets you there.",
           "flags": {
             "saving_goal.balanced_contribution": true
           },
@@ -2005,7 +2005,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You save some and still have money to spend.",
+          "outcome_text": "It is a slower start, but you have begun. Doing it again each month is what gets you there.",
           "remembered_choice": "W116.B",
           "delayed_effects": []
         },
@@ -2015,7 +2015,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Bills you know about are covered.",
+          "reason": "This month is covered. The later cost is still coming, and it has no money of its own yet.",
           "flags": {
             "saving_goal.liquidity_priority": true
           },
@@ -2023,7 +2023,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Bills you know about are covered.",
+          "outcome_text": "This month is covered. The later cost is still coming, and it has no money of its own yet.",
           "remembered_choice": "W116.C",
           "delayed_effects": []
         },
@@ -2031,7 +2031,7 @@
           "label": "Check bill dates and set a goal, without moving money.",
           "money": [],
           "stats": {},
-          "reason": "A plan helps, but it does not move any money.",
+          "reason": "Take the cost and split it by the months you have left. Now you know how much to save each month.",
           "flags": {
             "saving_goal.goal_review": true
           },
@@ -2039,7 +2039,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "A plan helps, but it does not move any money.",
+          "outcome_text": "Take the cost and split it by the months you have left. Now you know how much to save each month.",
           "remembered_choice": "W116.D",
           "delayed_effects": []
         }
@@ -2105,7 +2105,7 @@
             "stress": 4,
             "job_performance": 2
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "You get $150, but $50 goes to costs, so you keep $100. You also gave up your rest.",
           "flags": {
             "time_cost.paid_task": "full"
           },
@@ -2113,7 +2113,7 @@
             "Hustler"
           ],
           "id": "A",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "You get $150, but $50 goes to costs, so you keep $100. You also gave up your rest.",
           "remembered_choice": "W117.A",
           "delayed_effects": [
             {
@@ -2138,7 +2138,7 @@
             "stress": 2,
             "job_performance": 1
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "You earn $50 and still have some time left. It was a trade, and a smaller one.",
           "flags": {
             "time_cost.paid_task": "small"
           },
@@ -2146,7 +2146,7 @@
             "Hustler"
           ],
           "id": "B",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "You earn $50 and still have some time left. It was a trade, and a smaller one.",
           "remembered_choice": "W117.B",
           "delayed_effects": [
             {
@@ -2163,7 +2163,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "You save your energy. Not all extra work is worth it.",
+          "reason": "The time is yours again. Rest is worth something, even though nobody pays you for it.",
           "flags": {
             "time_cost.paid_task": "declined"
           },
@@ -2171,7 +2171,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You save your energy. Not all extra work is worth it.",
+          "outcome_text": "The time is yours again. Rest is worth something, even though nobody pays you for it.",
           "remembered_choice": "W117.C",
           "delayed_effects": []
         },
@@ -2181,7 +2181,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You do not agree to something unclear.",
+          "reason": "You ask how many hours it will really take. Pay means little until you know that.",
           "flags": {
             "time_cost.paid_task": "terms"
           },
@@ -2189,7 +2189,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You do not agree to something unclear.",
+          "outcome_text": "You ask how many hours it will really take. Pay means little until you know that.",
           "remembered_choice": "W117.D",
           "delayed_effects": []
         }
@@ -2263,7 +2263,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert walks through the report with you: what you borrowed, what you paid, and who asked to see it.",
           "flags": {
             "credit_report.terms_reviewed": true
           },
@@ -2271,7 +2271,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert walks through the report with you: what you borrowed, what you paid, and who asked to see it.",
           "remembered_choice": "W118.A",
           "delayed_effects": []
         },
@@ -2281,7 +2281,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You learn how to check your own report. Looking at your own does not hurt your score.",
           "flags": {
             "credit_report.terms_reviewed": true
           },
@@ -2289,7 +2289,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You learn how to check your own report. Looking at your own does not hurt your score.",
           "remembered_choice": "W118.B",
           "delayed_effects": []
         },
@@ -2297,7 +2297,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You write down anything you do not know and ask about it. Mistakes get fixed faster with a written record.",
           "flags": {
             "credit_report.written_questions": true
           },
@@ -2305,7 +2305,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You write down anything you do not know and ask about it. Mistakes get fixed faster with a written record.",
           "remembered_choice": "W118.C",
           "delayed_effects": []
         },
@@ -2313,7 +2313,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "You leave it for now. A mistake on a report stays there until someone spots it, so your reminder is worth keeping.",
           "flags": {
             "credit_report.review_reminder": true
           },
@@ -2321,7 +2321,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "You leave it for now. A mistake on a report stays there until someone spots it, so your reminder is worth keeping.",
           "remembered_choice": "W118.D",
           "delayed_effects": []
         }
@@ -2380,7 +2380,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You get it now and owe nothing later.",
+          "reason": "You pay $200 in full. When nothing is owed, no interest can grow.",
           "flags": {
             "minimum_payment.borrowing_response": "cash"
           },
@@ -2388,7 +2388,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You get it now and owe nothing later.",
+          "outcome_text": "You pay $200 in full. When nothing is owed, no interest can grow.",
           "remembered_choice": "W119.A",
           "delayed_effects": []
         },
@@ -2405,7 +2405,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You wait to buy it and move closer to the goal.",
+          "reason": "You save first, so you never have to choose the smallest payment.",
           "flags": {
             "minimum_payment.borrowing_response": "save"
           },
@@ -2413,7 +2413,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You wait to buy it and move closer to the goal.",
+          "outcome_text": "You save first, so you never have to choose the smallest payment.",
           "remembered_choice": "W119.B",
           "delayed_effects": []
         },
@@ -2421,7 +2421,7 @@
           "label": "Compare the costs and keep what already works.",
           "money": [],
           "stats": {},
-          "reason": "You did the math and did not take on debt.",
+          "reason": "In the example, the smallest payment goes mostly to interest. The debt hardly gets smaller.",
           "flags": {
             "minimum_payment.borrowing_response": "compare"
           },
@@ -2429,7 +2429,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You did the math and did not take on debt.",
+          "outcome_text": "In the example, the smallest payment goes mostly to interest. The debt hardly gets smaller.",
           "remembered_choice": "W119.C",
           "delayed_effects": []
         },
@@ -2437,7 +2437,7 @@
           "label": "Skip it and keep the money for other bills.",
           "money": [],
           "stats": {},
-          "reason": "You skip the extra cost.",
+          "reason": "You buy nothing and owe nothing. That also leaves more to pay any real bill in full.",
           "flags": {
             "minimum_payment.borrowing_response": "decline"
           },
@@ -2445,7 +2445,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You skip the extra cost.",
+          "outcome_text": "You buy nothing and owe nothing. That also leaves more to pay any real bill in full.",
           "remembered_choice": "W119.D",
           "delayed_effects": []
         }
@@ -2498,7 +2498,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Checking with a trusted source clears it up.",
+          "reason": "You call the number you looked up. They never sent that message. It was a trick.",
           "flags": {
             "fraud.verified_request": true
           },
@@ -2506,7 +2506,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Checking with a trusted source clears it up.",
+          "outcome_text": "You call the number you looked up. They never sent that message. It was a trick.",
           "remembered_choice": "W120.A",
           "delayed_effects": []
         },
@@ -2516,7 +2516,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You check the facts instead of rushing.",
+          "reason": "The guide lists the signs: a big rush, a strange way to pay, or asking for a secret code.",
           "flags": {
             "fraud.verified_request": true
           },
@@ -2524,7 +2524,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You check the facts instead of rushing.",
+          "outcome_text": "The guide lists the signs: a big rush, a strange way to pay, or asking for a secret code.",
           "remembered_choice": "W120.B",
           "delayed_effects": []
         },
@@ -2534,7 +2534,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You act without giving anyone your account.",
+          "reason": "You report it, so others can be warned. You did not share any money or codes.",
           "flags": {
             "fraud.reported_request": true
           },
@@ -2542,7 +2542,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You act without giving anyone your account.",
+          "outcome_text": "You report it, so others can be warned. You did not share any money or codes.",
           "remembered_choice": "W120.C",
           "delayed_effects": []
         },
@@ -2552,7 +2552,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Someone you trust helps you not feel rushed.",
+          "reason": "You read it out loud to someone you trust. Without the rush, it sounds wrong to you both.",
           "flags": {
             "fraud.verification_support": true
           },
@@ -2560,7 +2560,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Someone you trust helps you not feel rushed.",
+          "outcome_text": "You read it out loud to someone you trust. Without the rush, it sounds wrong to you both.",
           "remembered_choice": "W120.D",
           "delayed_effects": []
         }
@@ -2619,7 +2619,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You get it now and owe nothing later.",
+          "reason": "Paying $200 now means you do not need either loan. The best rate is the one you never pay.",
           "flags": {
             "apr.borrowing_response": "cash"
           },
@@ -2627,7 +2627,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You get it now and owe nothing later.",
+          "outcome_text": "Paying $200 now means you do not need either loan. The best rate is the one you never pay.",
           "remembered_choice": "W121.A",
           "delayed_effects": []
         },
@@ -2644,7 +2644,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You wait to buy it and move closer to the goal.",
+          "reason": "While you save, no interest is charged. You can still look at loans later.",
           "flags": {
             "apr.borrowing_response": "save"
           },
@@ -2652,7 +2652,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You wait to buy it and move closer to the goal.",
+          "outcome_text": "While you save, no interest is charged. You can still look at loans later.",
           "remembered_choice": "W121.B",
           "delayed_effects": []
         },
@@ -2660,7 +2660,7 @@
           "label": "Compare the costs and keep what already works.",
           "money": [],
           "stats": {},
-          "reason": "You did the math and did not take on debt.",
+          "reason": "You compare the yearly cost, the fees and how long each one lasts. A low payment can hide a long loan.",
           "flags": {
             "apr.borrowing_response": "compare"
           },
@@ -2668,7 +2668,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You did the math and did not take on debt.",
+          "outcome_text": "You compare the yearly cost, the fees and how long each one lasts. A low payment can hide a long loan.",
           "remembered_choice": "W121.C",
           "delayed_effects": []
         },
@@ -2676,7 +2676,7 @@
           "label": "Skip it and keep the money for other bills.",
           "money": [],
           "stats": {},
-          "reason": "You skip the extra cost.",
+          "reason": "You turn down both. A good rate on something you do not need still costs money.",
           "flags": {
             "apr.borrowing_response": "decline"
           },
@@ -2684,7 +2684,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You skip the extra cost.",
+          "outcome_text": "You turn down both. A good rate on something you do not need still costs money.",
           "remembered_choice": "W121.D",
           "delayed_effects": []
         }
@@ -2737,7 +2737,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Checking with a trusted source clears it up.",
+          "reason": "You reach the company yourself, not through the message. Now you know which alerts are real.",
           "flags": {
             "security.verified_request": true
           },
@@ -2745,7 +2745,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Checking with a trusted source clears it up.",
+          "outcome_text": "You reach the company yourself, not through the message. Now you know which alerts are real.",
           "remembered_choice": "W122.A",
           "delayed_effects": []
         },
@@ -2755,7 +2755,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You check the facts instead of rushing.",
+          "reason": "The guide says to use a strong password and a second check. You look over who can get in.",
           "flags": {
             "security.verified_request": true
           },
@@ -2763,7 +2763,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You check the facts instead of rushing.",
+          "outcome_text": "The guide says to use a strong password and a second check. You look over who can get in.",
           "remembered_choice": "W122.B",
           "delayed_effects": []
         },
@@ -2773,7 +2773,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You act without giving anyone your account.",
+          "reason": "You report it and keep your codes to yourself. A real helper will not ask for them.",
           "flags": {
             "security.reported_request": true
           },
@@ -2781,7 +2781,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You act without giving anyone your account.",
+          "outcome_text": "You report it and keep your codes to yourself. A real helper will not ask for them.",
           "remembered_choice": "W122.C",
           "delayed_effects": []
         },
@@ -2791,7 +2791,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Someone you trust helps you not feel rushed.",
+          "reason": "You do not click anything. Someone you trust looks at it with you, and you go to the real site together.",
           "flags": {
             "security.verification_support": true
           },
@@ -2799,7 +2799,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Someone you trust helps you not feel rushed.",
+          "outcome_text": "You do not click anything. Someone you trust looks at it with you, and you go to the real site together.",
           "remembered_choice": "W122.D",
           "delayed_effects": []
         }
@@ -2850,7 +2850,7 @@
           "label": "Pick the plan where you pay less when something goes wrong.",
           "money": [],
           "stats": {},
-          "reason": "You pay more each month so a problem costs you less.",
+          "reason": "Your share of a loss is smaller. You pay for that with a higher price each month.",
           "flags": {
             "deductible.coverage_preference": "lower_deductible"
           },
@@ -2858,7 +2858,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You pay more each month so a problem costs you less.",
+          "outcome_text": "Your share of a loss is smaller. You pay for that with a higher price each month.",
           "remembered_choice": "W123.A",
           "delayed_effects": []
         },
@@ -2866,7 +2866,7 @@
           "label": "Pick the cheaper monthly plan and check you have savings for a claim.",
           "money": [],
           "stats": {},
-          "reason": "You pay less each month, but a problem would cost you more.",
+          "reason": "You save each month, but your share of a loss is bigger. So you check that your savings could pay it.",
           "flags": {
             "deductible.coverage_preference": "lower_premium"
           },
@@ -2874,7 +2874,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You pay less each month, but a problem would cost you more.",
+          "outcome_text": "You save each month, but your share of a loss is bigger. So you check that your savings could pay it.",
           "remembered_choice": "W123.B",
           "delayed_effects": []
         },
@@ -2884,7 +2884,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You find out more than just the price.",
+          "reason": "Your share only matters if the plan covers the problem. You read that part first.",
           "flags": {
             "deductible.coverage_preference": "more_information"
           },
@@ -2892,7 +2892,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You find out more than just the price.",
+          "outcome_text": "Your share only matters if the plan covers the problem. You read that part first.",
           "remembered_choice": "W123.C",
           "delayed_effects": []
         },
@@ -2900,7 +2900,7 @@
           "label": "Use the free checklist and choose later.",
           "money": [],
           "stats": {},
-          "reason": "You do not buy before you have all the facts.",
+          "reason": "The checklist has you write two numbers side by side: the price each month and your share of a loss.",
           "flags": {
             "deductible.coverage_preference": "checklist"
           },
@@ -2908,7 +2908,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You do not buy before you have all the facts.",
+          "outcome_text": "The checklist has you write two numbers side by side: the price each month and your share of a loss.",
           "remembered_choice": "W123.D",
           "delayed_effects": []
         }
@@ -2961,7 +2961,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "One clear next step makes the plan easier.",
+          "reason": "Prices went up, so the same savings buy less. You write down one new amount to save.",
           "flags": {
             "inflation.review_priority": "reserves"
           },
@@ -2969,7 +2969,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "One clear next step makes the plan easier.",
+          "outcome_text": "Prices went up, so the same savings buy less. You write down one new amount to save.",
           "remembered_choice": "W124.A",
           "delayed_effects": []
         },
@@ -2979,7 +2979,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your plan now matches what matters to you.",
+          "reason": "Food costs more now. You drop something you barely use and keep the thing you look forward to.",
           "flags": {
             "inflation.review_priority": "costs"
           },
@@ -2987,7 +2987,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Your plan now matches what matters to you.",
+          "outcome_text": "Food costs more now. You drop something you barely use and keep the thing you look forward to.",
           "remembered_choice": "W124.B",
           "delayed_effects": []
         },
@@ -2995,7 +2995,7 @@
           "label": "Check what you already own and owe before taking more risk.",
           "money": [],
           "stats": {},
-          "reason": "You check the risk instead of hoping it works out.",
+          "reason": "You check what you have and what you owe. Higher prices leave less room for a risky idea.",
           "flags": {
             "inflation.review_priority": "risk"
           },
@@ -3003,7 +3003,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You check the risk instead of hoping it works out.",
+          "outcome_text": "You check what you have and what you owe. Higher prices leave less room for a risky idea.",
           "remembered_choice": "W124.C",
           "delayed_effects": []
         },
@@ -3013,7 +3013,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Help makes your real numbers easier to understand.",
+          "reason": "A free guide helps you compare last year's prices with this year's. Your plan now uses today's prices.",
           "flags": {
             "inflation.review_priority": "guided"
           },
@@ -3021,7 +3021,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Help makes your real numbers easier to understand.",
+          "outcome_text": "A free guide helps you compare last year's prices with this year's. Your plan now uses today's prices.",
           "remembered_choice": "W124.D",
           "delayed_effects": []
         }
@@ -3074,7 +3074,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "One clear next step makes the plan easier.",
+          "reason": "Looking back, saving first worked best when it happened right after money came in. That is your next step.",
           "flags": {
             "reflection.review_priority": "reserves"
           },
@@ -3082,7 +3082,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "One clear next step makes the plan easier.",
+          "outcome_text": "Looking back, saving first worked best when it happened right after money came in. That is your next step.",
           "remembered_choice": "W125.A",
           "delayed_effects": []
         },
@@ -3092,7 +3092,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your plan now matches what matters to you.",
+          "reason": "You find one cost you forgot you had. The fun you really enjoyed stays in the plan.",
           "flags": {
             "reflection.review_priority": "costs"
           },
@@ -3100,7 +3100,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Your plan now matches what matters to you.",
+          "outcome_text": "You find one cost you forgot you had. The fun you really enjoyed stays in the plan.",
           "remembered_choice": "W125.B",
           "delayed_effects": []
         },
@@ -3108,7 +3108,7 @@
           "label": "Check what you already own and owe before taking more risk.",
           "money": [],
           "stats": {},
-          "reason": "You check the risk instead of hoping it works out.",
+          "reason": "You put what you own on one side and what you owe on the other. Now you know where you are starting from.",
           "flags": {
             "reflection.review_priority": "risk"
           },
@@ -3116,7 +3116,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You check the risk instead of hoping it works out.",
+          "outcome_text": "You put what you own on one side and what you owe on the other. Now you know where you are starting from.",
           "remembered_choice": "W125.C",
           "delayed_effects": []
         },
@@ -3126,7 +3126,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Help makes your real numbers easier to understand.",
+          "reason": "The guide asks what surprised you this chapter. That one question shows you what to plan for next.",
           "flags": {
             "reflection.review_priority": "guided"
           },
@@ -3134,7 +3134,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Help makes your real numbers easier to understand.",
+          "outcome_text": "The guide asks what surprised you this chapter. That one question shows you what to plan for next.",
           "remembered_choice": "W125.D",
           "delayed_effects": []
         }
@@ -3199,7 +3199,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your money is easier to reach now. Your total stays the same.",
+          "reason": "The money moves over in time for the bill. When your pay comes, you can fill your savings back up.",
           "flags": {
             "cash_flow.liquidity_response": "reserve"
           },
@@ -3207,7 +3207,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Your money is easier to reach now. Your total stays the same.",
+          "outcome_text": "The money moves over in time for the bill. When your pay comes, you can fill your savings back up.",
           "remembered_choice": "W201.A",
           "delayed_effects": []
         },
@@ -3223,7 +3223,7 @@
             }
           ],
           "stats": {},
-          "reason": "Selling turns something you own into cash. It is not business income.",
+          "reason": "Selling can get you cash, if you own some. But you have to take today's price, good or bad.",
           "flags": {
             "cash_flow.liquidity_response": "sale"
           },
@@ -3231,7 +3231,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Selling turns something you own into cash. It is not business income.",
+          "outcome_text": "Selling can get you cash, if you own some. But you have to take today's price, good or bad.",
           "remembered_choice": "W201.B",
           "delayed_effects": []
         },
@@ -3241,7 +3241,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Knowing due dates helps you pay the right bill first.",
+          "reason": "You put the bills and the paydays on one calendar. The tight week is easy to see now.",
           "flags": {
             "cash_flow.liquidity_response": "calendar"
           },
@@ -3249,7 +3249,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Knowing due dates helps you pay the right bill first.",
+          "outcome_text": "You put the bills and the paydays on one calendar. The tight week is easy to see now.",
           "remembered_choice": "W201.C",
           "delayed_effects": []
         },
@@ -3257,7 +3257,7 @@
           "label": "Ask about the due date, but do not assume you get more time.",
           "money": [],
           "stats": {},
-          "reason": "Asking does not change the bill until they say yes.",
+          "reason": "You ask if you can pay after payday. Plan to pay on time unless they say yes.",
           "flags": {
             "cash_flow.liquidity_response": "request"
           },
@@ -3265,7 +3265,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Asking does not change the bill until they say yes.",
+          "outcome_text": "You ask if you can pay after payday. Plan to pay on time unless they say yes.",
           "remembered_choice": "W201.D",
           "delayed_effects": []
         }
@@ -3318,7 +3318,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "One clear next step makes the plan easier.",
+          "reason": "With more savings, a bad month would hurt less. Being able to take a risk starts there.",
           "flags": {
             "risk_capacity.review_priority": "reserves"
           },
@@ -3326,7 +3326,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "One clear next step makes the plan easier.",
+          "outcome_text": "With more savings, a bad month would hurt less. Being able to take a risk starts there.",
           "remembered_choice": "W202.A",
           "delayed_effects": []
         },
@@ -3336,7 +3336,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your plan now matches what matters to you.",
+          "reason": "Lower costs give you more room if something goes wrong. You did not have to give up what you love.",
           "flags": {
             "risk_capacity.review_priority": "costs"
           },
@@ -3344,7 +3344,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Your plan now matches what matters to you.",
+          "outcome_text": "Lower costs give you more room if something goes wrong. You did not have to give up what you love.",
           "remembered_choice": "W202.B",
           "delayed_effects": []
         },
@@ -3352,7 +3352,7 @@
           "label": "Check what you already own and owe before taking more risk.",
           "money": [],
           "stats": {},
-          "reason": "You check the risk instead of hoping it works out.",
+          "reason": "Feeling brave is one thing. Your numbers show how much you could lose and still pay your bills.",
           "flags": {
             "risk_capacity.review_priority": "risk"
           },
@@ -3360,7 +3360,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You check the risk instead of hoping it works out.",
+          "outcome_text": "Feeling brave is one thing. Your numbers show how much you could lose and still pay your bills.",
           "remembered_choice": "W202.C",
           "delayed_effects": []
         },
@@ -3370,7 +3370,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Help makes your real numbers easier to understand.",
+          "reason": "The guide asks two questions: how would a loss feel, and could you still pay your bills? They can have different answers.",
           "flags": {
             "risk_capacity.review_priority": "guided"
           },
@@ -3378,7 +3378,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Help makes your real numbers easier to understand.",
+          "outcome_text": "The guide asks two questions: how would a loss feel, and could you still pay your bills? They can have different answers.",
           "remembered_choice": "W202.D",
           "delayed_effects": []
         }
@@ -3430,7 +3430,7 @@
           "label": "Use the $121 example, knowing real growth is not that steady.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "$100 grew to $110, then to $121. The second year grew by $11, not $10, because the first $10 was growing too.",
           "flags": {
             "compound.practice_focus": "1"
           },
@@ -3438,7 +3438,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "$100 grew to $110, then to $121. The second year grew by $11, not $10, because the first $10 was growing too.",
           "remembered_choice": "W203.A",
           "delayed_effects": []
         },
@@ -3446,7 +3446,7 @@
           "label": "Use the $108 example to show how growth goes up and down.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "$100 rose to $120, then fell to $108. The 10% drop took $12, because it came out of a bigger pile.",
           "flags": {
             "compound.practice_focus": "2"
           },
@@ -3454,7 +3454,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "$100 rose to $120, then fell to $108. The 10% drop took $12, because it came out of a bigger pile.",
           "remembered_choice": "W203.B",
           "delayed_effects": []
         },
@@ -3462,7 +3462,7 @@
           "label": "Keep it as cash for something soon, knowing prices may rise.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "The $100 is still $100 and ready to use. If prices rise, though, it will buy a little less.",
           "flags": {
             "compound.practice_focus": "3"
           },
@@ -3470,7 +3470,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "The $100 is still $100 and ready to use. If prices rise, though, it will buy a little less.",
           "remembered_choice": "W203.C",
           "delayed_effects": []
         },
@@ -3480,7 +3480,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Side by side you see $121, $108 and $100. The teacher points out that nobody knows ahead of time which one you will get.",
           "flags": {
             "compound.practice_focus": "4"
           },
@@ -3488,7 +3488,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Side by side you see $121, $108 and $100. The teacher points out that nobody knows ahead of time which one you will get.",
           "remembered_choice": "W203.D",
           "delayed_effects": []
         }
@@ -3540,7 +3540,7 @@
           "label": "Compare the totals: $97 versus $102.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "$97 against $102. The one that paid you nothing came out $5 ahead.",
           "flags": {
             "dividends.practice_focus": "1"
           },
@@ -3548,7 +3548,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "$97 against $102. The one that paid you nothing came out $5 ahead.",
           "remembered_choice": "W204.A",
           "delayed_effects": []
         },
@@ -3556,7 +3556,7 @@
           "label": "Look at the $4 payment, but notice the $7 drop too.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You got $4 but lost $7 on the price. You ended up $3 behind, even though money landed in your hand.",
           "flags": {
             "dividends.practice_focus": "2"
           },
@@ -3564,7 +3564,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You got $4 but lost $7 on the price. You ended up $3 behind, even though money landed in your hand.",
           "remembered_choice": "W204.B",
           "delayed_effects": []
         },
@@ -3572,7 +3572,7 @@
           "label": "Keep it as cash because the goal is soon.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Your cash stays at the same number. That suits a goal that is close, because there is no time to wait out a drop.",
           "flags": {
             "dividends.practice_focus": "3"
           },
@@ -3580,7 +3580,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Your cash stays at the same number. That suits a goal that is close, because there is no time to wait out a drop.",
           "remembered_choice": "W204.C",
           "delayed_effects": []
         },
@@ -3590,7 +3590,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Fees would make both totals smaller. You now have a list of what to ask before you trust an ad.",
           "flags": {
             "dividends.practice_focus": "4"
           },
@@ -3598,7 +3598,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Fees would make both totals smaller. You now have a list of what to ask before you trust an ad.",
           "remembered_choice": "W204.D",
           "delayed_effects": []
         }
@@ -3658,7 +3658,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "More savings you can reach means less worry.",
+          "reason": "Money you need soon goes where its price cannot drop. Investing can wait for money you will not need for years.",
           "flags": {
             "saving_investing.reserve_contribution": true
           },
@@ -3666,7 +3666,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "More savings you can reach means less worry.",
+          "outcome_text": "Money you need soon goes where its price cannot drop. Investing can wait for money you will not need for years.",
           "remembered_choice": "W205.A",
           "delayed_effects": []
         },
@@ -3683,7 +3683,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You save some and still have money to spend.",
+          "reason": "Some is safe for soon, and the rest is still yours to plan. You do not have to pick only one.",
           "flags": {
             "saving_investing.balanced_contribution": true
           },
@@ -3691,7 +3691,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You save some and still have money to spend.",
+          "outcome_text": "Some is safe for soon, and the rest is still yours to plan. You do not have to pick only one.",
           "remembered_choice": "W205.B",
           "delayed_effects": []
         },
@@ -3701,7 +3701,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Bills you know about are covered.",
+          "reason": "Bills come first. If you invest bill money, you may have to sell on a bad day.",
           "flags": {
             "saving_investing.liquidity_priority": true
           },
@@ -3709,7 +3709,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Bills you know about are covered.",
+          "outcome_text": "Bills come first. If you invest bill money, you may have to sell on a bad day.",
           "remembered_choice": "W205.C",
           "delayed_effects": []
         },
@@ -3717,7 +3717,7 @@
           "label": "Check bill dates and set a goal, without moving money.",
           "money": [],
           "stats": {},
-          "reason": "A plan helps, but it does not move any money.",
+          "reason": "You write a date next to each goal. Close dates point to savings, and far ones may suit investing.",
           "flags": {
             "saving_investing.goal_review": true
           },
@@ -3725,7 +3725,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "A plan helps, but it does not move any money.",
+          "outcome_text": "You write a date next to each goal. Close dates point to savings, and far ones may suit investing.",
           "remembered_choice": "W205.D",
           "delayed_effects": []
         }
@@ -3777,7 +3777,7 @@
           "label": "Keep the bond, knowing the borrower might not pay.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "If the borrower pays, you get $4 each year and your $100 back at the end. If they cannot pay, you could lose money.",
           "flags": {
             "bonds.practice_focus": "1"
           },
@@ -3785,7 +3785,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "If the borrower pays, you get $4 each year and your $100 back at the end. If they cannot pay, you could lose money.",
           "remembered_choice": "W206.A",
           "delayed_effects": []
         },
@@ -3793,7 +3793,7 @@
           "label": "Sell for $96, which is $4 less than it started.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You would get $96 today. The bond promised $100 at the end, but not if you sell early.",
           "flags": {
             "bonds.practice_focus": "2"
           },
@@ -3801,7 +3801,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You would get $96 today. The bond promised $100 at the end, but not if you sell early.",
           "remembered_choice": "W206.B",
           "delayed_effects": []
         },
@@ -3809,7 +3809,7 @@
           "label": "Look at a bond fund, knowing its price can change.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "The fund holds many bonds, so one that fails hurts less. The fund's price still moves up and down.",
           "flags": {
             "bonds.practice_focus": "3"
           },
@@ -3817,7 +3817,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "The fund holds many bonds, so one that fails hurts less. The fund's price still moves up and down.",
           "remembered_choice": "W206.C",
           "delayed_effects": []
         },
@@ -3827,7 +3827,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Your $100 stays put and earns no $4. That is the price of having time to think.",
           "flags": {
             "bonds.practice_focus": "4"
           },
@@ -3835,7 +3835,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Your $100 stays put and earns no $4. That is the price of having time to think.",
           "remembered_choice": "W206.D",
           "delayed_effects": []
         }
@@ -3994,7 +3994,7 @@
           "label": "Pick one company, knowing it could do badly on its own.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Your whole $100 rides on one company. A bad year for that company is a bad year for all of it.",
           "flags": {
             "stocks.practice_focus": "1"
           },
@@ -4002,7 +4002,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Your whole $100 rides on one company. A bad year for that company is a bad year for all of it.",
           "remembered_choice": "W208.A",
           "delayed_effects": []
         },
@@ -4010,7 +4010,7 @@
           "label": "Split it across companies, knowing they can all drop together.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "One company failing would not sink you. When the whole market falls, though, they can all fall together.",
           "flags": {
             "stocks.practice_focus": "2"
           },
@@ -4018,7 +4018,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "One company failing would not sink you. When the whole market falls, though, they can all fall together.",
           "remembered_choice": "W208.B",
           "delayed_effects": []
         },
@@ -4026,7 +4026,7 @@
           "label": "Keep it as cash for a bill coming up.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "The bill is covered. Money you need soon is not a good fit for prices that jump around.",
           "flags": {
             "stocks.practice_focus": "3"
           },
@@ -4034,7 +4034,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "The bill is covered. Money you need soon is not a good fit for prices that jump around.",
           "remembered_choice": "W208.C",
           "delayed_effects": []
         },
@@ -4044,7 +4044,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You find out how each company makes money and what it owes. Knowing the brand told you none of that.",
           "flags": {
             "stocks.practice_focus": "4"
           },
@@ -4052,7 +4052,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You find out how each company makes money and what it owes. Knowing the brand told you none of that.",
           "remembered_choice": "W208.D",
           "delayed_effects": []
         }
@@ -4111,7 +4111,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert shows you the fee in dollars, not just as a percent. It comes out every year, even in a bad one.",
           "flags": {
             "fees.terms_reviewed": true
           },
@@ -4119,7 +4119,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert shows you the fee in dollars, not just as a percent. It comes out every year, even in a bad one.",
           "remembered_choice": "W209.A",
           "delayed_effects": []
         },
@@ -4129,7 +4129,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You work it out yourself: 1% of $1,000 is $10 a year. A small percent grows when the pile of money grows.",
           "flags": {
             "fees.terms_reviewed": true
           },
@@ -4137,7 +4137,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You work it out yourself: 1% of $1,000 is $10 a year. A small percent grows when the pile of money grows.",
           "remembered_choice": "W209.B",
           "delayed_effects": []
         },
@@ -4145,7 +4145,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask for every fee in dollars. Two services that sound the same can charge very different amounts.",
           "flags": {
             "fees.written_questions": true
           },
@@ -4153,7 +4153,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask for every fee in dollars. Two services that sound the same can charge very different amounts.",
           "remembered_choice": "W209.C",
           "delayed_effects": []
         },
@@ -4161,7 +4161,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "You keep things as they are, and any fees you already pay keep going. Your reminder will bring you back to check.",
           "flags": {
             "fees.review_reminder": true
           },
@@ -4169,7 +4169,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "You keep things as they are, and any fees you already pay keep going. Your reminder will bring you back to check.",
           "remembered_choice": "W209.D",
           "delayed_effects": []
         }
@@ -4222,7 +4222,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Checking with a trusted source clears it up.",
+          "reason": "You call a source you found yourself. What they tell you does not match the tip.",
           "flags": {
             "research.verified_request": true
           },
@@ -4230,7 +4230,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Checking with a trusted source clears it up.",
+          "outcome_text": "You call a source you found yourself. What they tell you does not match the tip.",
           "remembered_choice": "W210.A",
           "delayed_effects": []
         },
@@ -4240,7 +4240,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You check the facts instead of rushing.",
+          "reason": "You look for facts and for who gets paid. Someone paid to say it has a reason to sound sure.",
           "flags": {
             "research.verified_request": true
           },
@@ -4248,7 +4248,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You check the facts instead of rushing.",
+          "outcome_text": "You look for facts and for who gets paid. Someone paid to say it has a reason to sound sure.",
           "remembered_choice": "W210.B",
           "delayed_effects": []
         },
@@ -4258,7 +4258,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You act without giving anyone your account.",
+          "reason": "You report the post. Hiding that you are paid to push something is a problem, not a small detail.",
           "flags": {
             "research.reported_request": true
           },
@@ -4266,7 +4266,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You act without giving anyone your account.",
+          "outcome_text": "You report the post. Hiding that you are paid to push something is a problem, not a small detail.",
           "remembered_choice": "W210.C",
           "delayed_effects": []
         },
@@ -4276,7 +4276,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Someone you trust helps you not feel rushed.",
+          "reason": "You ask someone who gains nothing from it. They ask you a simple question: how do they know?",
           "flags": {
             "research.verification_support": true
           },
@@ -4284,7 +4284,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Someone you trust helps you not feel rushed.",
+          "outcome_text": "You ask someone who gains nothing from it. They ask you a simple question: how do they know?",
           "remembered_choice": "W210.D",
           "delayed_effects": []
         }
@@ -4335,7 +4335,7 @@
           "label": "Spread the paper money out, knowing it can still drop.",
           "money": [],
           "stats": {},
-          "reason": "Spreading money out lowers risk, but you can still lose.",
+          "reason": "Your paper mix goes up and down, but no single headline or tip can sink it.",
           "flags": {
             "market_behavior.paper_allocation": "diversified"
           },
@@ -4343,7 +4343,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Spreading money out lowers risk, but you can still lose.",
+          "outcome_text": "Your paper mix goes up and down, but no single headline or tip can sink it.",
           "remembered_choice": "W211.A",
           "delayed_effects": []
         },
@@ -4351,7 +4351,7 @@
           "label": "Put the paper money in one place, knowing that is riskier.",
           "money": [],
           "stats": {},
-          "reason": "You know putting it all in one place is riskier.",
+          "reason": "On paper you follow the crowd into one thing. If the crowd is wrong, all of it drops.",
           "flags": {
             "market_behavior.paper_allocation": "concentrated"
           },
@@ -4359,7 +4359,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You know putting it all in one place is riskier.",
+          "outcome_text": "On paper you follow the crowd into one thing. If the crowd is wrong, all of it drops.",
           "remembered_choice": "W211.B",
           "delayed_effects": []
         },
@@ -4367,7 +4367,7 @@
           "label": "Keep the paper money as cash for a goal coming soon.",
           "money": [],
           "stats": {},
-          "reason": "Cash makes sense for a bill coming soon.",
+          "reason": "The cash does not move with the news. It also will not grow if prices climb.",
           "flags": {
             "market_behavior.paper_allocation": "cash"
           },
@@ -4375,7 +4375,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Cash makes sense for a bill coming soon.",
+          "outcome_text": "The cash does not move with the news. It also will not grow if prices climb.",
           "remembered_choice": "W211.C",
           "delayed_effects": []
         },
@@ -4385,7 +4385,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You get the facts before saying yes.",
+          "reason": "The teacher asks, \"What changed: your goal or your mood?\" Only one of those is a reason to trade.",
           "flags": {
             "market_behavior.paper_allocation": "guided"
           },
@@ -4393,7 +4393,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You get the facts before saying yes.",
+          "outcome_text": "The teacher asks, \"What changed: your goal or your mood?\" Only one of those is a reason to trade.",
           "remembered_choice": "W211.D",
           "delayed_effects": []
         }
@@ -4450,7 +4450,7 @@
           "label": "Pick Fund A (many kinds of companies). It can still drop.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Fund A spreads your money over many kinds of companies. If one kind has a bad year, the others may help.",
           "flags": {
             "funds.practice_focus": "1"
           },
@@ -4458,7 +4458,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Fund A spreads your money over many kinds of companies. If one kind has a bad year, the others may help.",
           "remembered_choice": "W212.A",
           "delayed_effects": []
         },
@@ -4466,7 +4466,7 @@
           "label": "Pick Fund B (one industry). That is riskier.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Fund B holds many companies, but they are all alike. One problem in that industry can hit every one of them.",
           "flags": {
             "funds.practice_focus": "2"
           },
@@ -4474,7 +4474,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Fund B holds many companies, but they are all alike. One problem in that industry can hit every one of them.",
           "remembered_choice": "W212.B",
           "delayed_effects": []
         },
@@ -4482,7 +4482,7 @@
           "label": "Compare what each fund owns and costs first.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You learn that the name on a fund does not tell you much. What it owns and what it charges do.",
           "flags": {
             "funds.practice_focus": "3"
           },
@@ -4490,7 +4490,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You learn that the name on a fund does not tell you much. What it owns and what it charges do.",
           "remembered_choice": "W212.C",
           "delayed_effects": []
         },
@@ -4500,7 +4500,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Your bill money is safe from price drops. The two funds will still be there to compare later.",
           "flags": {
             "funds.practice_focus": "4"
           },
@@ -4508,7 +4508,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Your bill money is safe from price drops. The two funds will still be there to compare later.",
           "remembered_choice": "W212.D",
           "delayed_effects": []
         }
@@ -4560,7 +4560,7 @@
           "label": "Save $100 to get $50 added, after checking the rules.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Your $100 becomes $150 in the plan. You checked the rules first, because some plans make you stay a while to keep the extra.",
           "flags": {
             "employer_match.practice_focus": "1"
           },
@@ -4568,7 +4568,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Your $100 becomes $150 in the plan. You checked the rules first, because some plans make you stay a while to keep the extra.",
           "remembered_choice": "W213.A",
           "delayed_effects": []
         },
@@ -4576,7 +4576,7 @@
           "label": "Save $50 and get $25 added, if you meet the rules.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Your $50 becomes $75. A full $100 would have brought in $25 more from the boss.",
           "flags": {
             "employer_match.practice_focus": "2"
           },
@@ -4584,7 +4584,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Your $50 becomes $75. A full $100 would have brought in $25 more from the boss.",
           "remembered_choice": "W213.B",
           "delayed_effects": []
         },
@@ -4592,7 +4592,7 @@
           "label": "Pay for a need first, knowing you miss the free match.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "The need gets paid today. You gave up as much as $50 from the boss, and you made that trade on purpose.",
           "flags": {
             "employer_match.practice_focus": "3"
           },
@@ -4600,7 +4600,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "The need gets paid today. You gave up as much as $50 from the boss, and you made that trade on purpose.",
           "remembered_choice": "W213.C",
           "delayed_effects": []
         },
@@ -4610,7 +4610,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You find out the limit, and how long you must stay to keep the boss's part. Now the numbers mean something.",
           "flags": {
             "employer_match.practice_focus": "4"
           },
@@ -4618,7 +4618,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You find out the limit, and how long you must stay to keep the boss's part. Now the numbers mean something.",
           "remembered_choice": "W213.D",
           "delayed_effects": []
         }
@@ -4670,7 +4670,7 @@
           "label": "Look into the traditional account.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You would skip some tax today and pay it later, when you take the money out.",
           "flags": {
             "roth_traditional.practice_focus": "1"
           },
@@ -4678,7 +4678,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You would skip some tax today and pay it later, when you take the money out.",
           "remembered_choice": "W214.A",
           "delayed_effects": []
         },
@@ -4686,7 +4686,7 @@
           "label": "Look into the Roth account.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You would pay the tax now. Later, if you follow the rules, you can take the money out without more tax.",
           "flags": {
             "roth_traditional.practice_focus": "2"
           },
@@ -4694,7 +4694,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You would pay the tax now. Later, if you follow the rules, you can take the money out without more tax.",
           "remembered_choice": "W214.B",
           "delayed_effects": []
         },
@@ -4702,7 +4702,7 @@
           "label": "Keep the savings for a bill due now instead.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "The bill gets paid. Retirement money can be hard to take back out, so it should not be your bill money.",
           "flags": {
             "roth_traditional.practice_focus": "3"
           },
@@ -4710,7 +4710,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "The bill gets paid. Retirement money can be hard to take back out, so it should not be your bill money.",
           "remembered_choice": "W214.C",
           "delayed_effects": []
         },
@@ -4720,7 +4720,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "The expert asks what you earn now and what you may earn later. That decides more than the name of the account.",
           "flags": {
             "roth_traditional.practice_focus": "4"
           },
@@ -4728,7 +4728,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "The expert asks what you earn now and what you may earn later. That decides more than the name of the account.",
           "remembered_choice": "W214.D",
           "delayed_effects": []
         }
@@ -4779,7 +4779,7 @@
           "label": "Spread the paper money out, knowing it can still drop.",
           "money": [],
           "stats": {},
-          "reason": "Spreading money out lowers risk, but you can still lose.",
+          "reason": "If one part has a bad year, the others may not. All of them can still fall together.",
           "flags": {
             "diversification.paper_allocation": "diversified"
           },
@@ -4787,7 +4787,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Spreading money out lowers risk, but you can still lose.",
+          "outcome_text": "If one part has a bad year, the others may not. All of them can still fall together.",
           "remembered_choice": "W215.A",
           "delayed_effects": []
         },
@@ -4795,7 +4795,7 @@
           "label": "Put the paper money in one place, knowing that is riskier.",
           "money": [],
           "stats": {},
-          "reason": "You know putting it all in one place is riskier.",
+          "reason": "One company now decides how all of your paper money does. That is a lot to ask of one company.",
           "flags": {
             "diversification.paper_allocation": "concentrated"
           },
@@ -4803,7 +4803,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You know putting it all in one place is riskier.",
+          "outcome_text": "One company now decides how all of your paper money does. That is a lot to ask of one company.",
           "remembered_choice": "W215.B",
           "delayed_effects": []
         },
@@ -4811,7 +4811,7 @@
           "label": "Keep the paper money as cash for a goal coming soon.",
           "money": [],
           "stats": {},
-          "reason": "Cash makes sense for a bill coming soon.",
+          "reason": "Cash does not ride on any company. It fits a goal that is close.",
           "flags": {
             "diversification.paper_allocation": "cash"
           },
@@ -4819,7 +4819,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Cash makes sense for a bill coming soon.",
+          "outcome_text": "Cash does not ride on any company. It fits a goal that is close.",
           "remembered_choice": "W215.C",
           "delayed_effects": []
         },
@@ -4829,7 +4829,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You get the facts before saying yes.",
+          "reason": "You ask how much would be too much in one place. You work out a limit before you choose.",
           "flags": {
             "diversification.paper_allocation": "guided"
           },
@@ -4837,7 +4837,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You get the facts before saying yes.",
+          "outcome_text": "You ask how much would be too much in one place. You work out a limit before you choose.",
           "remembered_choice": "W215.D",
           "delayed_effects": []
         }
@@ -4893,7 +4893,7 @@
           "label": "Spread the paper money out, knowing it can still drop.",
           "money": [],
           "stats": {},
-          "reason": "Spreading money out lowers risk, but you can still lose.",
+          "reason": "You bring the paper mix back to your plan. That means trimming what grew and adding to what did not.",
           "flags": {
             "rebalancing.paper_allocation": "diversified"
           },
@@ -4901,7 +4901,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Spreading money out lowers risk, but you can still lose.",
+          "outcome_text": "You bring the paper mix back to your plan. That means trimming what grew and adding to what did not.",
           "remembered_choice": "W216.A",
           "delayed_effects": []
         },
@@ -4909,7 +4909,7 @@
           "label": "Put the paper money in one place, knowing that is riskier.",
           "money": [],
           "stats": {},
-          "reason": "You know putting it all in one place is riskier.",
+          "reason": "You let the winner take over. It did well before, but now more of your money depends on it.",
           "flags": {
             "rebalancing.paper_allocation": "concentrated"
           },
@@ -4917,7 +4917,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You know putting it all in one place is riskier.",
+          "outcome_text": "You let the winner take over. It did well before, but now more of your money depends on it.",
           "remembered_choice": "W216.B",
           "delayed_effects": []
         },
@@ -4925,7 +4925,7 @@
           "label": "Keep the paper money as cash for a goal coming soon.",
           "money": [],
           "stats": {},
-          "reason": "Cash makes sense for a bill coming soon.",
+          "reason": "Moving to cash lowers the risk. It also changes the plan, so you write down why.",
           "flags": {
             "rebalancing.paper_allocation": "cash"
           },
@@ -4933,7 +4933,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Cash makes sense for a bill coming soon.",
+          "outcome_text": "Moving to cash lowers the risk. It also changes the plan, so you write down why.",
           "remembered_choice": "W216.C",
           "delayed_effects": []
         },
@@ -4943,7 +4943,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You get the facts before saying yes.",
+          "reason": "You compare the mix you wanted with the mix you have. The gap shows you what to fix.",
           "flags": {
             "rebalancing.paper_allocation": "guided"
           },
@@ -4951,7 +4951,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You get the facts before saying yes.",
+          "outcome_text": "You compare the mix you wanted with the mix you have. The gap shows you what to fix.",
           "remembered_choice": "W216.D",
           "delayed_effects": []
         }
@@ -5015,7 +5015,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert circles what you must do before you get paid. The big number only comes if you finish those steps.",
           "flags": {
             "contracts.terms_reviewed": true
           },
@@ -5023,7 +5023,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert circles what you must do before you get paid. The big number only comes if you finish those steps.",
           "remembered_choice": "W217.A",
           "delayed_effects": []
         },
@@ -5033,7 +5033,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You go line by line: who does what, by when, and what happens if it goes wrong.",
           "flags": {
             "contracts.terms_reviewed": true
           },
@@ -5041,7 +5041,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You go line by line: who does what, by when, and what happens if it goes wrong.",
           "remembered_choice": "W217.B",
           "delayed_effects": []
         },
@@ -5049,7 +5049,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask about the parts you do not understand. A fair partner will not mind putting the answer in writing.",
           "flags": {
             "contracts.written_questions": true
           },
@@ -5057,7 +5057,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask about the parts you do not understand. A fair partner will not mind putting the answer in writing.",
           "remembered_choice": "W217.C",
           "delayed_effects": []
         },
@@ -5065,7 +5065,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "You do not sign today. Nobody can hold you to a promise you did not make.",
           "flags": {
             "contracts.review_reminder": true
           },
@@ -5073,7 +5073,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "You do not sign today. Nobody can hold you to a promise you did not make.",
           "remembered_choice": "W217.D",
           "delayed_effects": []
         }
@@ -5261,7 +5261,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "You pay for an hour of help, and you know the cost up front. Nobody honest can promise how markets will do.",
           "flags": {
             "adviser.terms_reviewed": true
           },
@@ -5269,7 +5269,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "You pay for an hour of help, and you know the cost up front. Nobody honest can promise how markets will do.",
           "remembered_choice": "W219.A",
           "delayed_effects": []
         },
@@ -5279,7 +5279,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "The free guides show you how to look up an adviser's record. It takes a few minutes and costs nothing.",
           "flags": {
             "adviser.terms_reviewed": true
           },
@@ -5287,7 +5287,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "The free guides show you how to look up an adviser's record. It takes a few minutes and costs nothing.",
           "remembered_choice": "W219.B",
           "delayed_effects": []
         },
@@ -5295,7 +5295,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask, \"How do you get paid?\" Someone paid to sell you a thing may like that thing more than you should.",
           "flags": {
             "adviser.written_questions": true
           },
@@ -5303,7 +5303,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask, \"How do you get paid?\" Someone paid to sell you a thing may like that thing more than you should.",
           "remembered_choice": "W219.C",
           "delayed_effects": []
         },
@@ -5311,7 +5311,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "You do not hire anyone yet. Your money stays where it is while you decide what help you need.",
           "flags": {
             "adviser.review_reminder": true
           },
@@ -5319,7 +5319,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "You do not hire anyone yet. Your money stays where it is while you decide what help you need.",
           "remembered_choice": "W219.D",
           "delayed_effects": []
         }
@@ -5385,7 +5385,7 @@
             "stress": 4,
             "job_performance": 2
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "You are paid $150. After $50 in costs, your profit is $100. That is the number to remember.",
           "flags": {
             "revenue_profit.paid_task": "full"
           },
@@ -5393,7 +5393,7 @@
             "Hustler"
           ],
           "id": "A",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "You are paid $150. After $50 in costs, your profit is $100. That is the number to remember.",
           "remembered_choice": "W220.A",
           "delayed_effects": [
             {
@@ -5418,7 +5418,7 @@
             "stress": 2,
             "job_performance": 1
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "It brings in $50 with nothing to buy first, so you keep all of it.",
           "flags": {
             "revenue_profit.paid_task": "small"
           },
@@ -5426,7 +5426,7 @@
             "Hustler"
           ],
           "id": "B",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "It brings in $50 with nothing to buy first, so you keep all of it.",
           "remembered_choice": "W220.B",
           "delayed_effects": [
             {
@@ -5443,7 +5443,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "You save your energy. Not all extra work is worth it.",
+          "reason": "You turn down the money and the work that comes with it. Your other jobs get your full attention.",
           "flags": {
             "revenue_profit.paid_task": "declined"
           },
@@ -5451,7 +5451,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You save your energy. Not all extra work is worth it.",
+          "outcome_text": "You turn down the money and the work that comes with it. Your other jobs get your full attention.",
           "remembered_choice": "W220.C",
           "delayed_effects": []
         },
@@ -5461,7 +5461,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You do not agree to something unclear.",
+          "reason": "You ask who pays for supplies. The answer changes your profit.",
           "flags": {
             "revenue_profit.paid_task": "terms"
           },
@@ -5469,7 +5469,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You do not agree to something unclear.",
+          "outcome_text": "You ask who pays for supplies. The answer changes your profit.",
           "remembered_choice": "W220.D",
           "delayed_effects": []
         }
@@ -5543,7 +5543,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "You fix the problem right away.",
+          "reason": "You pay $100 and start now. From here, watch the part of the price that goes up when you use more.",
           "flags": {
             "fixed_variable.purchase_timing": "immediate"
           },
@@ -5551,7 +5551,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You fix the problem right away.",
+          "outcome_text": "You pay $100 and start now. From here, watch the part of the price that goes up when you use more.",
           "remembered_choice": "W221.A",
           "delayed_effects": []
         },
@@ -5567,7 +5567,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You pay less but wait longer.",
+          "reason": "You pay $50. A lower price is good, but extra use can still cost more.",
           "flags": {
             "fixed_variable.purchase_timing": "delayed"
           },
@@ -5575,7 +5575,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You pay less but wait longer.",
+          "outcome_text": "You pay $50. A lower price is good, but extra use can still cost more.",
           "remembered_choice": "W221.B",
           "delayed_effects": []
         },
@@ -5583,7 +5583,7 @@
           "label": "Use the free way for now and ask for both prices in writing.",
           "money": [],
           "stats": {},
-          "reason": "You manage for now while you compare.",
+          "reason": "You ask what stays the same each month and what changes. Then you guess how much you will use.",
           "flags": {
             "fixed_variable.compared_terms": true
           },
@@ -5591,7 +5591,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You manage for now while you compare.",
+          "outcome_text": "You ask what stays the same each month and what changes. Then you guess how much you will use.",
           "remembered_choice": "W221.C",
           "delayed_effects": []
         },
@@ -5599,7 +5599,7 @@
           "label": "Keep what works and wait to spend.",
           "money": [],
           "stats": {},
-          "reason": "You keep your money. It was a want, not a need.",
+          "reason": "With no plan, there is no basic price and no extra charge. You can sign up when you need it.",
           "flags": {
             "fixed_variable.purchase_postponed": true
           },
@@ -5607,7 +5607,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You keep your money. It was a want, not a need.",
+          "outcome_text": "With no plan, there is no basic price and no extra charge. You can sign up when you need it.",
           "remembered_choice": "W221.D",
           "delayed_effects": []
         }
@@ -5673,7 +5673,7 @@
             "stress": 4,
             "job_performance": 2
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "The first $50 you get only pays back your costs. The other $100 is what you earn.",
           "flags": {
             "break_even.paid_task": "full"
           },
@@ -5681,7 +5681,7 @@
             "Hustler"
           ],
           "id": "A",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "The first $50 you get only pays back your costs. The other $100 is what you earn.",
           "remembered_choice": "W222.A",
           "delayed_effects": [
             {
@@ -5706,7 +5706,7 @@
             "stress": 2,
             "job_performance": 1
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "There are no costs to cover, so you are ahead from the first dollar.",
           "flags": {
             "break_even.paid_task": "small"
           },
@@ -5714,7 +5714,7 @@
             "Hustler"
           ],
           "id": "B",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "There are no costs to cover, so you are ahead from the first dollar.",
           "remembered_choice": "W222.B",
           "delayed_effects": [
             {
@@ -5731,7 +5731,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "You save your energy. Not all extra work is worth it.",
+          "reason": "You skip it. A job that barely covers its costs can still wear you out.",
           "flags": {
             "break_even.paid_task": "declined"
           },
@@ -5739,7 +5739,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You save your energy. Not all extra work is worth it.",
+          "outcome_text": "You skip it. A job that barely covers its costs can still wear you out.",
           "remembered_choice": "W222.C",
           "delayed_effects": []
         },
@@ -5749,7 +5749,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You do not agree to something unclear.",
+          "reason": "You cannot tell if a job covers its costs until you know them all. You ask for the list.",
           "flags": {
             "break_even.paid_task": "terms"
           },
@@ -5757,7 +5757,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You do not agree to something unclear.",
+          "outcome_text": "You cannot tell if a job covers its costs until you know them all. You ask for the list.",
           "remembered_choice": "W222.D",
           "delayed_effects": []
         }
@@ -5838,7 +5838,7 @@
             "stress": 4,
             "job_performance": 2
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "You keep your price at $150. After $50 in costs, a discount would have come right out of your $100.",
           "flags": {
             "pricing.paid_task": "full"
           },
@@ -5846,7 +5846,7 @@
             "Hustler"
           ],
           "id": "A",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "You keep your price at $150. After $50 in costs, a discount would have come right out of your $100.",
           "remembered_choice": "W223.A",
           "delayed_effects": [
             {
@@ -5871,7 +5871,7 @@
             "stress": 2,
             "job_performance": 1
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "You offer less work for less money. That is fairer than the same work for less.",
           "flags": {
             "pricing.paid_task": "small"
           },
@@ -5879,7 +5879,7 @@
             "Hustler"
           ],
           "id": "B",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "You offer less work for less money. That is fairer than the same work for less.",
           "remembered_choice": "W223.B",
           "delayed_effects": [
             {
@@ -5896,7 +5896,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "You save your energy. Not all extra work is worth it.",
+          "reason": "You say no to the low price. Saying yes once makes it hard to ask for more later.",
           "flags": {
             "pricing.paid_task": "declined"
           },
@@ -5904,7 +5904,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You save your energy. Not all extra work is worth it.",
+          "outcome_text": "You say no to the low price. Saying yes once makes it hard to ask for more later.",
           "remembered_choice": "W223.C",
           "delayed_effects": []
         },
@@ -5914,7 +5914,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You do not agree to something unclear.",
+          "reason": "You ask what they want to leave out for a lower price. You will not agree until it is clear.",
           "flags": {
             "pricing.paid_task": "terms"
           },
@@ -5922,7 +5922,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You do not agree to something unclear.",
+          "outcome_text": "You ask what they want to leave out for a lower price. You will not agree until it is clear.",
           "remembered_choice": "W223.D",
           "delayed_effects": []
         }
@@ -5998,7 +5998,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your money is easier to reach now. Your total stays the same.",
+          "reason": "Your savings fill the gap until you are paid. The money you are owed cannot pay a bill yet.",
           "flags": {
             "receivables.liquidity_response": "reserve"
           },
@@ -6006,7 +6006,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Your money is easier to reach now. Your total stays the same.",
+          "outcome_text": "Your savings fill the gap until you are paid. The money you are owed cannot pay a bill yet.",
           "remembered_choice": "W224.A",
           "delayed_effects": []
         },
@@ -6022,7 +6022,7 @@
             }
           ],
           "stats": {},
-          "reason": "Selling turns something you own into cash. It is not business income.",
+          "reason": "If you own some of the fund, you can sell it and not wait. Their late payment then costs you an investment.",
           "flags": {
             "receivables.liquidity_response": "sale"
           },
@@ -6030,7 +6030,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Selling turns something you own into cash. It is not business income.",
+          "outcome_text": "If you own some of the fund, you can sell it and not wait. Their late payment then costs you an investment.",
           "remembered_choice": "W224.B",
           "delayed_effects": []
         },
@@ -6040,7 +6040,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Knowing due dates helps you pay the right bill first.",
+          "reason": "You count only the money that is here. What you are owed goes on a separate list.",
           "flags": {
             "receivables.liquidity_response": "calendar"
           },
@@ -6048,7 +6048,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Knowing due dates helps you pay the right bill first.",
+          "outcome_text": "You count only the money that is here. What you are owed goes on a separate list.",
           "remembered_choice": "W224.C",
           "delayed_effects": []
         },
@@ -6056,7 +6056,7 @@
           "label": "Ask about the due date, but do not assume you get more time.",
           "money": [],
           "stats": {},
-          "reason": "Asking does not change the bill until they say yes.",
+          "reason": "You ask when they will pay. A date helps you plan, but it is not the same as money.",
           "flags": {
             "receivables.liquidity_response": "request"
           },
@@ -6064,7 +6064,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Asking does not change the bill until they say yes.",
+          "outcome_text": "You ask when they will pay. A date helps you plan, but it is not the same as money.",
           "remembered_choice": "W224.D",
           "delayed_effects": []
         }
@@ -6116,7 +6116,7 @@
           "label": "Pick the retirement account for a far-off goal, and check its rules.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "The account can help with taxes, but taking money out early can cost you. It fits a goal that is many years away.",
           "flags": {
             "retirement.practice_focus": "1"
           },
@@ -6124,7 +6124,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "The account can help with taxes, but taking money out early can cost you. It fits a goal that is many years away.",
           "remembered_choice": "W225.A",
           "delayed_effects": []
         },
@@ -6132,7 +6132,7 @@
           "label": "Pick the regular investing account to stay flexible, and check costs and taxes.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You can take money out when you like. You may owe tax on what it earned, and the price can still drop.",
           "flags": {
             "retirement.practice_focus": "2"
           },
@@ -6140,7 +6140,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You can take money out when you like. You may owe tax on what it earned, and the price can still drop.",
           "remembered_choice": "W225.B",
           "delayed_effects": []
         },
@@ -6148,7 +6148,7 @@
           "label": "Pick savings you can reach, for a bill coming soon.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "The money will be there when the bill comes. It will not grow much, and that is fine for something soon.",
           "flags": {
             "retirement.practice_focus": "3"
           },
@@ -6156,7 +6156,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "The money will be there when the bill comes. It will not grow much, and that is fine for something soon.",
           "remembered_choice": "W225.C",
           "delayed_effects": []
         },
@@ -6166,7 +6166,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You make a small chart: when you can take money out, what it costs, and how it is taxed. Now you can compare.",
           "flags": {
             "retirement.practice_focus": "4"
           },
@@ -6174,7 +6174,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You make a small chart: when you can take money out, what it costs, and how it is taxed. Now you can compare.",
           "remembered_choice": "W225.D",
           "delayed_effects": []
         }
@@ -6234,7 +6234,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "More savings you can reach means less worry.",
+          "reason": "Every dollar here helps you last longer if the pay stops. That is what this money is for.",
           "flags": {
             "income_uncertainty.reserve_contribution": true
           },
@@ -6242,7 +6242,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "More savings you can reach means less worry.",
+          "outcome_text": "Every dollar here helps you last longer if the pay stops. That is what this money is for.",
           "remembered_choice": "W301.A",
           "delayed_effects": []
         },
@@ -6259,7 +6259,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You save some and still have money to spend.",
+          "reason": "Your cushion grows a little, and you keep more on hand for this week.",
           "flags": {
             "income_uncertainty.balanced_contribution": true
           },
@@ -6267,7 +6267,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You save some and still have money to spend.",
+          "outcome_text": "Your cushion grows a little, and you keep more on hand for this week.",
           "remembered_choice": "W301.B",
           "delayed_effects": []
         },
@@ -6277,7 +6277,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Bills you know about are covered.",
+          "reason": "The bills in front of you are safe. A long gap in pay would still be hard.",
           "flags": {
             "income_uncertainty.liquidity_priority": true
           },
@@ -6285,7 +6285,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Bills you know about are covered.",
+          "outcome_text": "The bills in front of you are safe. A long gap in pay would still be hard.",
           "remembered_choice": "W301.C",
           "delayed_effects": []
         },
@@ -6293,7 +6293,7 @@
           "label": "Check bill dates and set a goal, without moving money.",
           "money": [],
           "stats": {},
-          "reason": "A plan helps, but it does not move any money.",
+          "reason": "Divide your savings by one month of bills. That tells you how many months you could last.",
           "flags": {
             "income_uncertainty.goal_review": true
           },
@@ -6301,7 +6301,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "A plan helps, but it does not move any money.",
+          "outcome_text": "Divide your savings by one month of bills. That tells you how many months you could last.",
           "remembered_choice": "W301.D",
           "delayed_effects": []
         }
@@ -6376,7 +6376,7 @@
             "stress": 4,
             "job_performance": 2
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "You pay $50 now and wait a week for $150. For those seven days, that money is not there for bills.",
           "flags": {
             "working_capital.paid_task": "full"
           },
@@ -6384,7 +6384,7 @@
             "Hustler"
           ],
           "id": "A",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "You pay $50 now and wait a week for $150. For those seven days, that money is not there for bills.",
           "remembered_choice": "W302.A",
           "delayed_effects": [
             {
@@ -6409,7 +6409,7 @@
             "stress": 2,
             "job_performance": 1
           },
-          "reason": "Good work helps your name, but more work adds stress.",
+          "reason": "There is nothing to buy first, so you do not have to wait to get your own money back.",
           "flags": {
             "working_capital.paid_task": "small"
           },
@@ -6417,7 +6417,7 @@
             "Hustler"
           ],
           "id": "B",
-          "outcome_text": "Good work helps your name, but more work adds stress.",
+          "outcome_text": "There is nothing to buy first, so you do not have to wait to get your own money back.",
           "remembered_choice": "W302.B",
           "delayed_effects": [
             {
@@ -6434,7 +6434,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "You save your energy. Not all extra work is worth it.",
+          "reason": "You keep your cash. A good job can still leave you short if the pay comes late.",
           "flags": {
             "working_capital.paid_task": "declined"
           },
@@ -6442,7 +6442,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You save your energy. Not all extra work is worth it.",
+          "outcome_text": "You keep your cash. A good job can still leave you short if the pay comes late.",
           "remembered_choice": "W302.C",
           "delayed_effects": []
         },
@@ -6452,7 +6452,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You do not agree to something unclear.",
+          "reason": "You ask for part of the pay up front. That way their money buys the supplies, not yours.",
           "flags": {
             "working_capital.paid_task": "terms"
           },
@@ -6460,7 +6460,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You do not agree to something unclear.",
+          "outcome_text": "You ask for part of the pay up front. That way their money buys the supplies, not yours.",
           "remembered_choice": "W302.D",
           "delayed_effects": []
         }
@@ -6534,7 +6534,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert draws two paths. With a loan you owe payments. With an investor you owe a share of the profit and maybe a say.",
           "flags": {
             "debt_equity.terms_reviewed": true
           },
@@ -6542,7 +6542,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert draws two paths. With a loan you owe payments. With an investor you owe a share of the profit and maybe a say.",
           "remembered_choice": "W303.A",
           "delayed_effects": []
         },
@@ -6552,7 +6552,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You make two lists. A loan ends when you pay it off. An investor may own a part for as long as the business lasts.",
           "flags": {
             "debt_equity.terms_reviewed": true
           },
@@ -6560,7 +6560,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You make two lists. A loan ends when you pay it off. An investor may own a part for as long as the business lasts.",
           "remembered_choice": "W303.B",
           "delayed_effects": []
         },
@@ -6568,7 +6568,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask what each side gets, and what happens if business is slow. Those answers matter more than the amount.",
           "flags": {
             "debt_equity.written_questions": true
           },
@@ -6576,7 +6576,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask what each side gets, and what happens if business is slow. Those answers matter more than the amount.",
           "remembered_choice": "W303.C",
           "delayed_effects": []
         },
@@ -6584,7 +6584,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "Nothing is borrowed and nothing is sold. Growing can wait until you know which trade you want.",
           "flags": {
             "debt_equity.review_reminder": true
           },
@@ -6592,7 +6592,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "Nothing is borrowed and nothing is sold. Growing can wait until you know which trade you want.",
           "remembered_choice": "W303.D",
           "delayed_effects": []
         }
@@ -6644,7 +6644,7 @@
           "label": "Sell new shares, knowing you will own a smaller part.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You had 100 of 100 shares. Now you have 100 of 200, which is half. The company has new money, so your half may be half of something bigger.",
           "flags": {
             "dilution.practice_focus": "1"
           },
@@ -6652,7 +6652,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You had 100 of 100 shares. Now you have 100 of 200, which is half. The company has new money, so your half may be half of something bigger.",
           "remembered_choice": "W304.A",
           "delayed_effects": []
         },
@@ -6660,7 +6660,7 @@
           "label": "Keep all your ownership and grow more slowly.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You still own all of it and make every decision. With no new money coming in, growing will take longer.",
           "flags": {
             "dilution.practice_focus": "2"
           },
@@ -6668,7 +6668,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You still own all of it and make every decision. With no new money coming in, growing will take longer.",
           "remembered_choice": "W304.B",
           "delayed_effects": []
         },
@@ -6676,7 +6676,7 @@
           "label": "Look at borrowing instead, knowing loans cost money.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You would keep all your shares. The loan must be paid back with interest, even in a slow month.",
           "flags": {
             "dilution.practice_focus": "3"
           },
@@ -6684,7 +6684,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You would keep all your shares. The loan must be paid back with interest, even in a slow month.",
           "remembered_choice": "W304.C",
           "delayed_effects": []
         },
@@ -6694,7 +6694,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Two things matter most: how much each new share sold for, and who gets to vote. You know to ask about both.",
           "flags": {
             "dilution.practice_focus": "4"
           },
@@ -6702,7 +6702,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Two things matter most: how much each new share sold for, and who gets to vote. You know to ask about both.",
           "remembered_choice": "W304.D",
           "delayed_effects": []
         }
@@ -6889,7 +6889,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "More savings you can reach means less worry.",
+          "reason": "This money now has its own place. It is much harder to spend by mistake.",
           "flags": {
             "separate_funds.reserve_contribution": true
           },
@@ -6897,7 +6897,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "More savings you can reach means less worry.",
+          "outcome_text": "This money now has its own place. It is much harder to spend by mistake.",
           "remembered_choice": "W306.A",
           "delayed_effects": []
         },
@@ -6914,7 +6914,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You save some and still have money to spend.",
+          "reason": "You split it: some is set apart, and some stays for everyday use. Each part has a job.",
           "flags": {
             "separate_funds.balanced_contribution": true
           },
@@ -6922,7 +6922,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You save some and still have money to spend.",
+          "outcome_text": "You split it: some is set apart, and some stays for everyday use. Each part has a job.",
           "remembered_choice": "W306.B",
           "delayed_effects": []
         },
@@ -6932,7 +6932,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Bills you know about are covered.",
+          "reason": "The bills are ready, but all the money still sits in one pile. It is easy to lose track of what is for what.",
           "flags": {
             "separate_funds.liquidity_priority": true
           },
@@ -6940,7 +6940,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Bills you know about are covered.",
+          "outcome_text": "The bills are ready, but all the money still sits in one pile. It is easy to lose track of what is for what.",
           "remembered_choice": "W306.C",
           "delayed_effects": []
         },
@@ -6948,7 +6948,7 @@
           "label": "Check bill dates and set a goal, without moving money.",
           "money": [],
           "stats": {},
-          "reason": "A plan helps, but it does not move any money.",
+          "reason": "You give each pile a name and a goal on paper. Moving the money is the next step.",
           "flags": {
             "separate_funds.goal_review": true
           },
@@ -6956,7 +6956,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "A plan helps, but it does not move any money.",
+          "outcome_text": "You give each pile a name and a goal on paper. Moving the money is the next step.",
           "remembered_choice": "W306.D",
           "delayed_effects": []
         }
@@ -7009,7 +7009,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "One clear next step makes the plan easier.",
+          "reason": "Savings go on the \"own\" side. Adding to them makes that side a little stronger.",
           "flags": {
             "balance_sheet.review_priority": "reserves"
           },
@@ -7017,7 +7017,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "One clear next step makes the plan easier.",
+          "outcome_text": "Savings go on the \"own\" side. Adding to them makes that side a little stronger.",
           "remembered_choice": "W307.A",
           "delayed_effects": []
         },
@@ -7027,7 +7027,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your plan now matches what matters to you.",
+          "reason": "Spending less leaves more on the \"own\" side at the end of the month.",
           "flags": {
             "balance_sheet.review_priority": "costs"
           },
@@ -7035,7 +7035,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Your plan now matches what matters to you.",
+          "outcome_text": "Spending less leaves more on the \"own\" side at the end of the month.",
           "remembered_choice": "W307.B",
           "delayed_effects": []
         },
@@ -7043,7 +7043,7 @@
           "label": "Check what you already own and owe before taking more risk.",
           "money": [],
           "stats": {},
-          "reason": "You check the risk instead of hoping it works out.",
+          "reason": "You take what you owe away from what you own. The number left over tells you more than your bank balance does.",
           "flags": {
             "balance_sheet.review_priority": "risk"
           },
@@ -7051,7 +7051,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You check the risk instead of hoping it works out.",
+          "outcome_text": "You take what you owe away from what you own. The number left over tells you more than your bank balance does.",
           "remembered_choice": "W307.C",
           "delayed_effects": []
         },
@@ -7061,7 +7061,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Help makes your real numbers easier to understand.",
+          "reason": "The guide shows you where each thing goes: what you own, what you owe, and what is left.",
           "flags": {
             "balance_sheet.review_priority": "guided"
           },
@@ -7069,7 +7069,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Help makes your real numbers easier to understand.",
+          "outcome_text": "The guide shows you where each thing goes: what you own, what you owe, and what is left.",
           "remembered_choice": "W307.D",
           "delayed_effects": []
         }
@@ -7122,7 +7122,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "One clear next step makes the plan easier.",
+          "reason": "Money already spent is gone either way. You put your next dollars where they help from here.",
           "flags": {
             "sunk_cost.review_priority": "reserves"
           },
@@ -7130,7 +7130,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "One clear next step makes the plan easier.",
+          "outcome_text": "Money already spent is gone either way. You put your next dollars where they help from here.",
           "remembered_choice": "W308.A",
           "delayed_effects": []
         },
@@ -7140,7 +7140,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your plan now matches what matters to you.",
+          "reason": "You stop paying for something just because you already paid for it once. The parts you still enjoy stay.",
           "flags": {
             "sunk_cost.review_priority": "costs"
           },
@@ -7148,7 +7148,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Your plan now matches what matters to you.",
+          "outcome_text": "You stop paying for something just because you already paid for it once. The parts you still enjoy stay.",
           "remembered_choice": "W308.B",
           "delayed_effects": []
         },
@@ -7156,7 +7156,7 @@
           "label": "Check what you already own and owe before taking more risk.",
           "money": [],
           "stats": {},
-          "reason": "You check the risk instead of hoping it works out.",
+          "reason": "You look at what you have today, not at what you spent before. That makes the next choice clearer.",
           "flags": {
             "sunk_cost.review_priority": "risk"
           },
@@ -7164,7 +7164,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You check the risk instead of hoping it works out.",
+          "outcome_text": "You look at what you have today, not at what you spent before. That makes the next choice clearer.",
           "remembered_choice": "W308.C",
           "delayed_effects": []
         },
@@ -7174,7 +7174,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Help makes your real numbers easier to understand.",
+          "reason": "The guide asks, \"Would you choose this again today?\" If not, the old cost is no reason to keep going.",
           "flags": {
             "sunk_cost.review_priority": "guided"
           },
@@ -7182,7 +7182,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Help makes your real numbers easier to understand.",
+          "outcome_text": "The guide asks, \"Would you choose this again today?\" If not, the old cost is no reason to keep going.",
           "remembered_choice": "W308.D",
           "delayed_effects": []
         }
@@ -7233,7 +7233,7 @@
           "label": "Pick the plan where you pay less when something goes wrong.",
           "money": [],
           "stats": {},
-          "reason": "You pay more each month so a problem costs you less.",
+          "reason": "If something covered goes wrong, more of the bill is paid for you. The plan costs more every month.",
           "flags": {
             "insurance.coverage_preference": "lower_deductible"
           },
@@ -7241,7 +7241,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You pay more each month so a problem costs you less.",
+          "outcome_text": "If something covered goes wrong, more of the bill is paid for you. The plan costs more every month.",
           "remembered_choice": "W309.A",
           "delayed_effects": []
         },
@@ -7249,7 +7249,7 @@
           "label": "Pick the cheaper monthly plan and check you have savings for a claim.",
           "money": [],
           "stats": {},
-          "reason": "You pay less each month, but a problem would cost you more.",
+          "reason": "You take the lower price and keep savings ready. Insurance helps most with losses too big to pay yourself.",
           "flags": {
             "insurance.coverage_preference": "lower_premium"
           },
@@ -7257,7 +7257,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You pay less each month, but a problem would cost you more.",
+          "outcome_text": "You take the lower price and keep savings ready. Insurance helps most with losses too big to pay yourself.",
           "remembered_choice": "W309.B",
           "delayed_effects": []
         },
@@ -7267,7 +7267,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You find out more than just the price.",
+          "reason": "You find things you thought were covered but are not. It is better to learn that today.",
           "flags": {
             "insurance.coverage_preference": "more_information"
           },
@@ -7275,7 +7275,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You find out more than just the price.",
+          "outcome_text": "You find things you thought were covered but are not. It is better to learn that today.",
           "remembered_choice": "W309.C",
           "delayed_effects": []
         },
@@ -7283,7 +7283,7 @@
           "label": "Use the free checklist and choose later.",
           "money": [],
           "stats": {},
-          "reason": "You do not buy before you have all the facts.",
+          "reason": "You list what you would find hard to replace. That tells you what to insure first.",
           "flags": {
             "insurance.coverage_preference": "checklist"
           },
@@ -7291,7 +7291,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You do not buy before you have all the facts.",
+          "outcome_text": "You list what you would find hard to replace. That tells you what to insure first.",
           "remembered_choice": "W309.D",
           "delayed_effects": []
         }
@@ -7350,7 +7350,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert takes the rent and subtracts repairs, taxes, insurance and empty months. What is left is much smaller than the rent.",
           "flags": {
             "real_estate.terms_reviewed": true
           },
@@ -7358,7 +7358,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert takes the rent and subtracts repairs, taxes, insurance and empty months. What is left is much smaller than the rent.",
           "remembered_choice": "W310.A",
           "delayed_effects": []
         },
@@ -7368,7 +7368,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You run the numbers with two empty months in the year. It is a quick way to test a deal that sounds too good.",
           "flags": {
             "real_estate.terms_reviewed": true
           },
@@ -7376,7 +7376,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You run the numbers with two empty months in the year. It is a quick way to test a deal that sounds too good.",
           "remembered_choice": "W310.B",
           "delayed_effects": []
         },
@@ -7384,7 +7384,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask for real records of rent and repairs. If someone says the rent is guaranteed, ask who pays when it does not come.",
           "flags": {
             "real_estate.written_questions": true
           },
@@ -7392,7 +7392,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask for real records of rent and repairs. If someone says the rent is guaranteed, ask who pays when it does not come.",
           "remembered_choice": "W310.C",
           "delayed_effects": []
         },
@@ -7400,7 +7400,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "Your cash stays easy to reach. A building can take months to sell, so waiting is not a bad thing.",
           "flags": {
             "real_estate.review_reminder": true
           },
@@ -7408,7 +7408,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "Your cash stays easy to reach. A building can take months to sell, so waiting is not a bad thing.",
           "remembered_choice": "W310.D",
           "delayed_effects": []
         }
@@ -7467,7 +7467,7 @@
           "stats": {
             "happiness": 2
           },
-          "reason": "You give what you can afford to someone you checked.",
+          "reason": "You looked them up first, so your $50 goes where you meant it to go.",
           "flags": {
             "giving.support_choice": "larger_gift"
           },
@@ -7475,7 +7475,7 @@
             "Social Butterfly"
           ],
           "id": "A",
-          "outcome_text": "You give what you can afford to someone you checked.",
+          "outcome_text": "You looked them up first, so your $50 goes where you meant it to go.",
           "remembered_choice": "W311.A",
           "delayed_effects": []
         },
@@ -7491,7 +7491,7 @@
           "stats": {
             "happiness": 1
           },
-          "reason": "You help, and you keep a clear limit.",
+          "reason": "You give $12.50 and say that is all for now. A gift you can repeat may help more than a big one you cannot.",
           "flags": {
             "giving.support_choice": "smaller_gift"
           },
@@ -7499,7 +7499,7 @@
             "Social Butterfly"
           ],
           "id": "B",
-          "outcome_text": "You help, and you keep a clear limit.",
+          "outcome_text": "You give $12.50 and say that is all for now. A gift you can repeat may help more than a big one you cannot.",
           "remembered_choice": "W311.B",
           "delayed_effects": []
         },
@@ -7510,7 +7510,7 @@
             "happiness": 2,
             "stress": 1
           },
-          "reason": "Helping brings you closer, but it takes time.",
+          "reason": "They needed hands as much as money. It took some of your day, and you met good people.",
           "flags": {
             "giving.support_choice": "practical"
           },
@@ -7518,7 +7518,7 @@
             "Social Butterfly"
           ],
           "id": "C",
-          "outcome_text": "Helping brings you closer, but it takes time.",
+          "outcome_text": "They needed hands as much as money. It took some of your day, and you met good people.",
           "remembered_choice": "W311.C",
           "delayed_effects": []
         },
@@ -7526,7 +7526,7 @@
           "label": "Kindly say no to money and check in later.",
           "money": [],
           "stats": {},
-          "reason": "Saying no to money does not have to hurt a friendship.",
+          "reason": "You say no this time. You can care about something and still pay your bills first.",
           "flags": {
             "giving.support_choice": "boundary"
           },
@@ -7534,7 +7534,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Saying no to money does not have to hurt a friendship.",
+          "outcome_text": "You say no this time. You can care about something and still pay your bills first.",
           "remembered_choice": "W311.D",
           "delayed_effects": []
         }
@@ -7593,7 +7593,7 @@
           "stats": {
             "happiness": 2
           },
-          "reason": "You give what you can afford to someone you checked.",
+          "reason": "You give $50 as a gift and do not count on getting it back. That way it cannot turn into a fight.",
           "flags": {
             "boundaries.support_choice": "larger_gift"
           },
@@ -7601,7 +7601,7 @@
             "Social Butterfly"
           ],
           "id": "A",
-          "outcome_text": "You give what you can afford to someone you checked.",
+          "outcome_text": "You give $50 as a gift and do not count on getting it back. That way it cannot turn into a fight.",
           "remembered_choice": "W312.A",
           "delayed_effects": []
         },
@@ -7617,7 +7617,7 @@
           "stats": {
             "happiness": 1
           },
-          "reason": "You help, and you keep a clear limit.",
+          "reason": "You say, \"I can do $12.50, and that is my limit.\" Being clear now is kinder than being upset later.",
           "flags": {
             "boundaries.support_choice": "smaller_gift"
           },
@@ -7625,7 +7625,7 @@
             "Social Butterfly"
           ],
           "id": "B",
-          "outcome_text": "You help, and you keep a clear limit.",
+          "outcome_text": "You say, \"I can do $12.50, and that is my limit.\" Being clear now is kinder than being upset later.",
           "remembered_choice": "W312.B",
           "delayed_effects": []
         },
@@ -7636,7 +7636,7 @@
             "happiness": 2,
             "stress": 1
           },
-          "reason": "Helping brings you closer, but it takes time.",
+          "reason": "You sit down and help them make a plan. It takes time, and it may last longer than cash would.",
           "flags": {
             "boundaries.support_choice": "practical"
           },
@@ -7644,7 +7644,7 @@
             "Social Butterfly"
           ],
           "id": "C",
-          "outcome_text": "Helping brings you closer, but it takes time.",
+          "outcome_text": "You sit down and help them make a plan. It takes time, and it may last longer than cash would.",
           "remembered_choice": "W312.C",
           "delayed_effects": []
         },
@@ -7652,7 +7652,7 @@
           "label": "Kindly say no to money and check in later.",
           "money": [],
           "stats": {},
-          "reason": "Saying no to money does not have to hurt a friendship.",
+          "reason": "You say no kindly and call them later that week. You are still close.",
           "flags": {
             "boundaries.support_choice": "boundary"
           },
@@ -7660,7 +7660,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Saying no to money does not have to hurt a friendship.",
+          "outcome_text": "You say no kindly and call them later that week. You are still close.",
           "remembered_choice": "W312.D",
           "delayed_effects": []
         }
@@ -7720,7 +7720,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your money is easier to reach now. Your total stays the same.",
+          "reason": "Savings are quick to reach, so they do this job well. What you own is the same. It just moved.",
           "flags": {
             "liquidity.liquidity_response": "reserve"
           },
@@ -7728,7 +7728,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Your money is easier to reach now. Your total stays the same.",
+          "outcome_text": "Savings are quick to reach, so they do this job well. What you own is the same. It just moved.",
           "remembered_choice": "W313.A",
           "delayed_effects": []
         },
@@ -7744,7 +7744,7 @@
             }
           ],
           "stats": {},
-          "reason": "Selling turns something you own into cash. It is not business income.",
+          "reason": "A fund can be sold faster than a home or equipment. You still get only what it is worth that day.",
           "flags": {
             "liquidity.liquidity_response": "sale"
           },
@@ -7752,7 +7752,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Selling turns something you own into cash. It is not business income.",
+          "outcome_text": "A fund can be sold faster than a home or equipment. You still get only what it is worth that day.",
           "remembered_choice": "W313.B",
           "delayed_effects": []
         },
@@ -7762,7 +7762,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Knowing due dates helps you pay the right bill first.",
+          "reason": "You sort what you own by how fast it turns into cash. Bills get matched with the fast ones.",
           "flags": {
             "liquidity.liquidity_response": "calendar"
           },
@@ -7770,7 +7770,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Knowing due dates helps you pay the right bill first.",
+          "outcome_text": "You sort what you own by how fast it turns into cash. Bills get matched with the fast ones.",
           "remembered_choice": "W313.C",
           "delayed_effects": []
         },
@@ -7778,7 +7778,7 @@
           "label": "Ask about the due date, but do not assume you get more time.",
           "money": [],
           "stats": {},
-          "reason": "Asking does not change the bill until they say yes.",
+          "reason": "Owning a lot does not pay a bill today. You ask about the date and keep looking for cash.",
           "flags": {
             "liquidity.liquidity_response": "request"
           },
@@ -7786,7 +7786,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Asking does not change the bill until they say yes.",
+          "outcome_text": "Owning a lot does not pay a bill today. You ask about the date and keep looking for cash.",
           "remembered_choice": "W313.D",
           "delayed_effects": []
         }
@@ -7848,7 +7848,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Checking with a trusted source clears it up.",
+          "reason": "You look up the seller with an official source. Big gains with no risk is not something anyone can promise.",
           "flags": {
             "guaranteed_return.verified_request": true
           },
@@ -7856,7 +7856,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "Checking with a trusted source clears it up.",
+          "outcome_text": "You look up the seller with an official source. Big gains with no risk is not something anyone can promise.",
           "remembered_choice": "W314.A",
           "delayed_effects": []
         },
@@ -7866,7 +7866,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You check the facts instead of rushing.",
+          "reason": "The guide says it plainly: more gain comes with more risk. A deal with no risk is a warning sign.",
           "flags": {
             "guaranteed_return.verified_request": true
           },
@@ -7874,7 +7874,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You check the facts instead of rushing.",
+          "outcome_text": "The guide says it plainly: more gain comes with more risk. A deal with no risk is a warning sign.",
           "remembered_choice": "W314.B",
           "delayed_effects": []
         },
@@ -7884,7 +7884,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You act without giving anyone your account.",
+          "reason": "You report it. Offers like this spread from friend to friend, so your report can help.",
           "flags": {
             "guaranteed_return.reported_request": true
           },
@@ -7892,7 +7892,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You act without giving anyone your account.",
+          "outcome_text": "You report it. Offers like this spread from friend to friend, so your report can help.",
           "remembered_choice": "W314.C",
           "delayed_effects": []
         },
@@ -7902,7 +7902,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Someone you trust helps you not feel rushed.",
+          "reason": "You keep your money and talk it over. If it has to be a secret, that is a good reason to walk away.",
           "flags": {
             "guaranteed_return.verification_support": true
           },
@@ -7910,7 +7910,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Someone you trust helps you not feel rushed.",
+          "outcome_text": "You keep your money and talk it over. If it has to be a secret, that is a good reason to walk away.",
           "remembered_choice": "W314.D",
           "delayed_effects": []
         }
@@ -7970,7 +7970,7 @@
             }
           ],
           "stats": {},
-          "reason": "You now own more, but it might not grow.",
+          "reason": "If you bought some, your account is bigger. That part is money you put in, not growth.",
           "flags": {
             "performance.portfolio_response": "buy"
           },
@@ -7978,7 +7978,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You now own more, but it might not grow.",
+          "outcome_text": "If you bought some, your account is bigger. That part is money you put in, not growth.",
           "remembered_choice": "W315.A",
           "delayed_effects": []
         },
@@ -7994,7 +7994,7 @@
             }
           ],
           "stats": {},
-          "reason": "You turned something you own into cash.",
+          "reason": "If you sold some, your account is smaller. Taking money out is not the same as losing it.",
           "flags": {
             "performance.portfolio_response": "sell_broad"
           },
@@ -8002,7 +8002,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You turned something you own into cash.",
+          "outcome_text": "If you sold some, your account is smaller. Taking money out is not the same as losing it.",
           "remembered_choice": "W315.B",
           "delayed_effects": []
         },
@@ -8018,7 +8018,7 @@
             }
           ],
           "stats": {},
-          "reason": "If you owned it, you now have less risk in it.",
+          "reason": "Less in one stock means one company matters less. Count what you took out when you check how you did.",
           "flags": {
             "performance.portfolio_response": "sell_single"
           },
@@ -8026,7 +8026,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "If you owned it, you now have less risk in it.",
+          "outcome_text": "Less in one stock means one company matters less. Count what you took out when you check how you did.",
           "remembered_choice": "W315.C",
           "delayed_effects": []
         },
@@ -8034,7 +8034,7 @@
           "label": "Keep what you have and look over the plan.",
           "money": [],
           "stats": {},
-          "reason": "You can look over the plan even if you own no investments.",
+          "reason": "Take the total and subtract what you put in. What is left is the real gain or loss.",
           "flags": {
             "performance.portfolio_response": "review"
           },
@@ -8042,7 +8042,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You can look over the plan even if you own no investments.",
+          "outcome_text": "Take the total and subtract what you put in. What is left is the real gain or loss.",
           "remembered_choice": "W315.D",
           "delayed_effects": []
         }
@@ -8107,7 +8107,7 @@
             }
           ],
           "stats": {},
-          "reason": "You now own more, but it might not grow.",
+          "reason": "Any new money goes into many companies at once. Your mix still has to match how much loss you can take.",
           "flags": {
             "allocation.portfolio_response": "buy"
           },
@@ -8115,7 +8115,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You now own more, but it might not grow.",
+          "outcome_text": "Any new money goes into many companies at once. Your mix still has to match how much loss you can take.",
           "remembered_choice": "W316.A",
           "delayed_effects": []
         },
@@ -8131,7 +8131,7 @@
             }
           ],
           "stats": {},
-          "reason": "You turned something you own into cash.",
+          "reason": "With less in the fund, a market drop hurts less. You also gain less if it climbs.",
           "flags": {
             "allocation.portfolio_response": "sell_broad"
           },
@@ -8139,7 +8139,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You turned something you own into cash.",
+          "outcome_text": "With less in the fund, a market drop hurts less. You also gain less if it climbs.",
           "remembered_choice": "W316.B",
           "delayed_effects": []
         },
@@ -8155,7 +8155,7 @@
             }
           ],
           "stats": {},
-          "reason": "If you owned it, you now have less risk in it.",
+          "reason": "Your work already depends on one thing. If you own a single stock, trimming it means one less thing to lean on.",
           "flags": {
             "allocation.portfolio_response": "sell_single"
           },
@@ -8163,7 +8163,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "If you owned it, you now have less risk in it.",
+          "outcome_text": "Your work already depends on one thing. If you own a single stock, trimming it means one less thing to lean on.",
           "remembered_choice": "W316.C",
           "delayed_effects": []
         },
@@ -8171,7 +8171,7 @@
           "label": "Keep what you have and look over the plan.",
           "money": [],
           "stats": {},
-          "reason": "You can look over the plan even if you own no investments.",
+          "reason": "You check three things: what the money is for, when you need it, and how big a drop you could handle.",
           "flags": {
             "allocation.portfolio_response": "review"
           },
@@ -8179,7 +8179,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You can look over the plan even if you own no investments.",
+          "outcome_text": "You check three things: what the money is for, when you need it, and how big a drop you could handle.",
           "remembered_choice": "W316.D",
           "delayed_effects": []
         }
@@ -8243,7 +8243,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "An expert helps you understand it, but cannot promise a result.",
+          "reason": "The expert checks that each account names the right person. An old name on a form can count even if you changed your mind.",
           "flags": {
             "beneficiaries.terms_reviewed": true
           },
@@ -8251,7 +8251,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "An expert helps you understand it, but cannot promise a result.",
+          "outcome_text": "The expert checks that each account names the right person. An old name on a form can count even if you changed your mind.",
           "remembered_choice": "W317.A",
           "delayed_effects": []
         },
@@ -8261,7 +8261,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You work through it yourself for free.",
+          "reason": "You make a list of accounts and who is named on each one. Any blank or old name is easy to spot.",
           "flags": {
             "beneficiaries.terms_reviewed": true
           },
@@ -8269,7 +8269,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You work through it yourself for free.",
+          "outcome_text": "You make a list of accounts and who is named on each one. Any blank or old name is easy to spot.",
           "remembered_choice": "W317.B",
           "delayed_effects": []
         },
@@ -8277,7 +8277,7 @@
           "label": "Ask your questions in writing first.",
           "money": [],
           "stats": {},
-          "reason": "Asking first keeps your choices open.",
+          "reason": "You ask how to change a name and what proof is needed. The rules are different for each account.",
           "flags": {
             "beneficiaries.written_questions": true
           },
@@ -8285,7 +8285,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "Asking first keeps your choices open.",
+          "outcome_text": "You ask how to change a name and what proof is needed. The rules are different for each account.",
           "remembered_choice": "W317.C",
           "delayed_effects": []
         },
@@ -8293,7 +8293,7 @@
           "label": "Keep things as they are and set a reminder to check later.",
           "money": [],
           "stats": {},
-          "reason": "You wait, and you have a reminder so you do not forget.",
+          "reason": "The old names stay for now. Your reminder says to look again, and to look any time your family changes.",
           "flags": {
             "beneficiaries.review_reminder": true
           },
@@ -8301,7 +8301,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You wait, and you have a reminder so you do not forget.",
+          "outcome_text": "The old names stay for now. Your reminder says to look again, and to look any time your family changes.",
           "remembered_choice": "W317.D",
           "delayed_effects": []
         }
@@ -8353,7 +8353,7 @@
           "label": "Work out the $110 total and ask if real loans work the same.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "$100 at 5% is $5 a year. Two years makes $10, so you pay back $110. Many real loans count interest another way, so you ask.",
           "flags": {
             "simple_interest.practice_focus": "1"
           },
@@ -8361,7 +8361,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "$100 at 5% is $5 a year. Two years makes $10, so you pay back $110. Many real loans count interest another way, so you ask.",
           "remembered_choice": "W318.A",
           "delayed_effects": []
         },
@@ -8369,7 +8369,7 @@
           "label": "Compare one year: $5 interest, $105 total.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "One year costs $5 and two years cost $10. Paying back sooner costs less.",
           "flags": {
             "simple_interest.practice_focus": "2"
           },
@@ -8377,7 +8377,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "One year costs $5 and two years cost $10. Paying back sooner costs less.",
           "remembered_choice": "W318.B",
           "delayed_effects": []
         },
@@ -8385,7 +8385,7 @@
           "label": "Do not borrow. Save up for it instead.",
           "money": [],
           "stats": {},
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "You wait longer to get it, and you pay $0 in interest.",
           "flags": {
             "simple_interest.practice_focus": "3"
           },
@@ -8393,7 +8393,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "You wait longer to get it, and you pay $0 in interest.",
           "remembered_choice": "W318.C",
           "delayed_effects": []
         },
@@ -8403,7 +8403,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "You tried the idea on paper. Your real money did not change.",
+          "reason": "Fees can cost more than the interest. With every fee and date on one page, there are no surprises.",
           "flags": {
             "simple_interest.practice_focus": "4"
           },
@@ -8411,7 +8411,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You tried the idea on paper. Your real money did not change.",
+          "outcome_text": "Fees can cost more than the interest. With every fee and date on one page, there are no surprises.",
           "remembered_choice": "W318.D",
           "delayed_effects": []
         }
@@ -8464,7 +8464,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "No monthly fee and clear rules keep it simple.",
+          "reason": "You check that the bank is insured. That covers savings up to a limit, but it does not cover investments.",
           "flags": {
             "deposit_protection.fee_account": false
           },
@@ -8472,7 +8472,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "No monthly fee and clear rules keep it simple.",
+          "outcome_text": "You check that the bank is insured. That covers savings up to a limit, but it does not cover investments.",
           "remembered_choice": "W319.A",
           "delayed_effects": []
         },
@@ -8482,7 +8482,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Help makes the rules easier to understand.",
+          "reason": "The teacher shows you how to look up a bank. The same app can hold insured savings and uninsured investments.",
           "flags": {
             "deposit_protection.fee_account": false
           },
@@ -8490,7 +8490,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Help makes the rules easier to understand.",
+          "outcome_text": "The teacher shows you how to look up a bank. The same app can hold insured savings and uninsured investments.",
           "remembered_choice": "W319.B",
           "delayed_effects": []
         },
@@ -8500,7 +8500,7 @@
           "stats": {
             "happiness": 1
           },
-          "reason": "You like the extra features and pay for them every month.",
+          "reason": "You pay $5 a month for extras. Paying a fee does not make your money any better protected.",
           "flags": {
             "deposit_protection.fee_account": true
           },
@@ -8508,7 +8508,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You like the extra features and pay for them every month.",
+          "outcome_text": "You pay $5 a month for extras. Paying a fee does not make your money any better protected.",
           "remembered_choice": "W319.C",
           "delayed_effects": []
         },
@@ -8516,7 +8516,7 @@
           "label": "Keep your free account and write down questions about safety.",
           "money": [],
           "stats": {},
-          "reason": "You stay put while you check the details.",
+          "reason": "You ask, \"Is this account insured, and up to how much?\" That is the question that matters.",
           "flags": {
             "deposit_protection.fee_account": false
           },
@@ -8524,7 +8524,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "You stay put while you check the details.",
+          "outcome_text": "You ask, \"Is this account insured, and up to how much?\" That is the question that matters.",
           "remembered_choice": "W319.D",
           "delayed_effects": []
         }
@@ -8577,7 +8577,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "One clear next step makes the plan easier.",
+          "reason": "You name one thing that could go wrong next year. Savings are your first answer to it.",
           "flags": {
             "risk_review.review_priority": "reserves"
           },
@@ -8585,7 +8585,7 @@
             "Planner"
           ],
           "id": "A",
-          "outcome_text": "One clear next step makes the plan easier.",
+          "outcome_text": "You name one thing that could go wrong next year. Savings are your first answer to it.",
           "remembered_choice": "W320.A",
           "delayed_effects": []
         },
@@ -8595,7 +8595,7 @@
           "stats": {
             "stress": -1
           },
-          "reason": "Your plan now matches what matters to you.",
+          "reason": "Your plan now has fewer costs to carry into the next chapter, and it still has room for fun.",
           "flags": {
             "risk_review.review_priority": "costs"
           },
@@ -8603,7 +8603,7 @@
             "Planner"
           ],
           "id": "B",
-          "outcome_text": "Your plan now matches what matters to you.",
+          "outcome_text": "Your plan now has fewer costs to carry into the next chapter, and it still has room for fun.",
           "remembered_choice": "W320.B",
           "delayed_effects": []
         },
@@ -8611,7 +8611,7 @@
           "label": "Check what you already own and owe before taking more risk.",
           "money": [],
           "stats": {},
-          "reason": "You check the risk instead of hoping it works out.",
+          "reason": "You test the plan: what if pay stopped for a month? What you own and owe gives you the answer.",
           "flags": {
             "risk_review.review_priority": "risk"
           },
@@ -8619,7 +8619,7 @@
             "Planner"
           ],
           "id": "C",
-          "outcome_text": "You check the risk instead of hoping it works out.",
+          "outcome_text": "You test the plan: what if pay stopped for a month? What you own and owe gives you the answer.",
           "remembered_choice": "W320.C",
           "delayed_effects": []
         },
@@ -8629,7 +8629,7 @@
           "stats": {
             "stress": -2
           },
-          "reason": "Help makes your real numbers easier to understand.",
+          "reason": "The guide helps you check savings, insurance and debts in one go. You know which one to work on first.",
           "flags": {
             "risk_review.review_priority": "guided"
           },
@@ -8637,7 +8637,7 @@
             "Planner"
           ],
           "id": "D",
-          "outcome_text": "Help makes your real numbers easier to understand.",
+          "outcome_text": "The guide helps you check savings, insurance and debts in one go. You know which one to work on first.",
           "remembered_choice": "W320.D",
           "delayed_effects": []
         }

@@ -4,6 +4,7 @@ import { ProfileStage } from '../components/shop/ProfileStage'
 import { Portrait } from '../components/lobby/Portrait'
 import { Icon } from '../components/ui/Icon'
 import { ProgressBar } from '../components/ui/ProgressBar'
+import { badgeGoals } from '../data/badges'
 import { shopItems, slotLabel, type Slot } from '../data/shop'
 import { STAT_LABELS, statKeys, roleOfLife } from '../campaign/roles'
 import { formatMoneyExact, formatNumber } from '../lib/format'
@@ -13,7 +14,6 @@ import { lifeUnlocked, unlockedBy } from '../lib/unlock'
 import { useGame, useGameDispatch } from '../state/GameProvider'
 import { lifeThemes } from '../theme/lifeThemes'
 
-const BADGE_SLOTS = 6
 /** Collection shows only the scene items; clothing and accessories live in the look editor. */
 const SCENE_SLOTS: Slot[] = ['background', 'pet', 'title', 'frame', 'effect']
 
@@ -120,10 +120,13 @@ export function ProfileScreen() {
                 </span>
               </li>
             ))}
-            {Array.from({ length: Math.max(0, BADGE_SLOTS - account.badges.length) }, (_, i) => (
-              <li key={i} className="slot-empty flex items-center gap-3 p-3 text-sage-300">
+            {badgeGoals.slice(account.badges.length).map((b) => (
+              <li key={b.count} className="slot-empty flex items-center gap-3 p-3 text-sage-300">
                 <Icon name="lock" className="h-8 w-8 shrink-0 opacity-60" />
-                <span className="text-[12px] font-bold">Earn more by finishing lessons</span>
+                <span className="min-w-0">
+                  <span className="block font-display text-[15px] leading-tight">{b.name}</span>
+                  <span className="block text-[12px] font-bold">{account.lessonsCompleted} of {b.count} lessons</span>
+                </span>
               </li>
             ))}
           </ul>

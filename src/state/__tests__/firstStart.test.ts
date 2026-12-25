@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { describe, it } from 'node:test'
+import '../../campaign/__tests__/helpers'
 import { gameReducer, initialState } from '../gameReducer'
 
 describe('first start', () => {

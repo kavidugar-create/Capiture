@@ -8,6 +8,7 @@ import '@fontsource/nunito/800.css'
 import '@fontsource/pixelify-sans/500.css'
 import './index.css'
 import App from './App'
+import { loadStory } from './campaign/content'
 import { GameProvider } from './state/GameProvider'
 
 const root = createRoot(document.getElementById('root')!)
@@ -19,12 +20,13 @@ function notice(message: string, retry = false) {
 }
 async function start() {
   try {
-    await initializeSession()
+    // The game opens on the College life; the other stories load when they are chosen.
+    await Promise.all([initializeSession(), loadStory('college')])
     // Guest saves live in this browser; ask it not to clear them when space runs low. Browsers may say no.
     if (!accountService()) void navigator.storage?.persist?.().catch(() => {})
     root.render(<StrictMode><GameProvider><App /></GameProvider></StrictMode>)
   } catch {
-    notice('Your account could not be opened. Check the local connection and try again.', true)
+    notice('Your game could not be opened. Check your connection and try again.', true)
   }
 }
 if (location.hash === '#/cleared') {

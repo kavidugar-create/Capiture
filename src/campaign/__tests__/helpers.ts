@@ -1,4 +1,4 @@
-import { getEvent, lessonForEvent } from '../content'
+import { getEvent, lessonForEvent, loadStory } from '../content'
 import {
   acknowledgeQuestion,
   answerQuestion,
@@ -23,6 +23,8 @@ import type { ChoiceDef, EventDef, RoleId } from '../types'
 
 export const freshPlayer = (): PlayerProgress => ({ coinBase: 0, mastery: {} })
 export const ALL_ROLES: RoleId[] = ['college', 'adult', 'business', 'athlete']
+// Tests that play any life need its story first.
+await Promise.all(ALL_ROLES.map(loadStory))
 
 export function newCtx(role: RoleId = 'college', seed = 1, patch: Partial<CampaignRun> = {}): Ctx {
   const run = { ...createRun(role, seed), ...patch }

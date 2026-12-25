@@ -12,15 +12,20 @@ export function SceneWindow({ life, sceneId, npcs }: { life: LifeSim; sceneId: S
   // 5:1 strip of world, matched to the box so nothing crops unexpectedly. A scene can
   // ask for a taller strip to keep something like a hoop in view; past 104 tall the
   // world runs out of width, so the strip gets a little deeper than 5:1 instead.
-  const h = scene.windowTop === undefined ? 64 : y + 8 - scene.windowTop
+  const top = scene.windowTop ?? y - 56
+  // Someone standing nearer the front needs room for the role written under their feet.
+  const bottom = Math.max(y + 8, ...(npcs?.length ? scene.npcSpots.map((s) => s.y + 13) : []))
+  const h = bottom - top
   const w = Math.min(520, h * 5)
+  // Phones zoom in on the middle of the strip, unless that would crop someone standing far to the side.
+  const zoom = scene.windowTop === undefined && !(npcs?.length && scene.npcSpots.some((s) => Math.abs(s.x - x) > 70))
   return (
     <figure className="relative -mx-1 shrink-0 overflow-hidden rounded-[12px] border-[3px] border-ink">
       <svg
-        viewBox={`${Math.max(-100, Math.min(420 - w, x - w / 2))} ${y - h + 8} ${w} ${h}`}
+        viewBox={`${Math.max(-100, Math.min(420 - w, x - w / 2))} ${top} ${w} ${h}`}
         preserveAspectRatio="xMidYMax slice"
         shapeRendering="crispEdges"
-        className="block w-full"
+        className={`block w-full ${zoom ? 'min-h-24 sm:min-h-0' : ''}`}
         style={{ aspectRatio: `${w} / ${h}` }}
         role="img"
         aria-label={`${scene.label}, where this happens`}
@@ -31,7 +36,8 @@ export function SceneWindow({ life, sceneId, npcs }: { life: LifeSim; sceneId: S
         <SvgCharacter appearance={life.appearance} x={x} y={y} />
         {scene.foreground}
       </svg>
-      <figcaption className="font-pixel absolute bottom-1.5 left-1.5 rounded-[5px] border-2 border-ink bg-ink/80 px-1.5 py-0.5 text-[11px] leading-none text-parch-200">
+      {/* On phones the place name sits under the picture, where it cannot cover anyone. */}
+      <figcaption className="font-pixel bg-ink px-1.5 py-1 text-center text-[11px] leading-none text-parch-200 sm:absolute sm:bottom-1.5 sm:left-1.5 sm:rounded-[5px] sm:border-2 sm:border-ink sm:bg-ink/80 sm:py-0.5">
         {scene.label}
       </figcaption>
     </figure>

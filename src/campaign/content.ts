@@ -1,28 +1,20 @@
-import adultRaw from './content/adult-events.json'
-import athleteRaw from './content/athlete-events.json'
-import businessRaw from './content/business-events.json'
 import catalogRaw from './content/learn-catalog.json'
-import collegeRaw from './content/college-v2-events.json'
-import { ROLES, ROLE_ORDER } from './roles'
-import type { AccountId, Callback, Category, ChoiceDef, Difficulty, EventDef, Lesson, MoneyOp, RoleId, Source } from './types'
-import { validateCatalog, validatePack } from './validate'
+import { ROLES } from './roles'
+import type { AccountId, Callback, Category, ChoiceDef, Difficulty, EventDef, EventRef, Lesson, MoneyOp, RoleId, Source } from './types'
+import { validatePack } from './validate'
 
-// The four campaign packs and the shared Learn catalog, checked once at load and
-// normalized into the engine's types. Events reference catalog lessons by
-// id/version; no event owns its own copy of a lesson.
+// The shared Learn catalog, and the four campaign packs, which load one at a time
+// when a life is opened. Events reference catalog lessons by id/version; no event
+// owns its own copy of a lesson. The catalog lists every event, so saves, new runs
+// and Learn work without any pack.
 
 type Raw = Record<string, any>
 
-export const RAW_PACKS: Record<RoleId, unknown> = { college: collegeRaw, adult: adultRaw, business: businessRaw, athlete: athleteRaw }
-
-if (import.meta.env.DEV) {
-  const lessonVersions = new Map((catalogRaw as Raw).lessons.map((l: Raw) => [l.id as string, l.version as number]))
-  const problems: string[] = []
-  for (const role of ROLE_ORDER) problems.push(...validatePack(RAW_PACKS[role], ROLES[role], lessonVersions as Map<string, number>))
-  const eventLessons = new Map<string, string>()
-  for (const role of ROLE_ORDER) for (const e of (RAW_PACKS[role] as Raw).events) eventLessons.set(e.id, e.lesson_id)
-  problems.push(...validateCatalog(catalogRaw, eventLessons))
-  if (problems.length > 0) throw new Error(`Capiture content failed validation:\n${problems.join('\n')}`)
+const PACKS: Record<RoleId, () => Promise<{ default: unknown }>> = {
+  college: () => import('./content/college-v2-events.json'),
+  adult: () => import('./content/adult-events.json'),
+  business: () => import('./content/business-events.json'),
+  athlete: () => import('./content/athlete-events.json'),
 }
 
 function normalizeOp(m: Raw): MoneyOp {
@@ -91,20 +83,30 @@ function normalizeEvent(e: Raw, role: RoleId): EventDef {
   }
 }
 
-export const eventsByRole: Record<RoleId, EventDef[]> = Object.fromEntries(
-  ROLE_ORDER.map((role) => [role, (RAW_PACKS[role] as Raw).events.map((e: Raw) => normalizeEvent(e, role))]),
-) as Record<RoleId, EventDef[]>
+/** Events of the packs loaded so far. */
+export const eventsByRole: Partial<Record<RoleId, EventDef[]>> = {}
+const eventsById: Record<string, EventDef> = {}
 
-export const eventsById: Record<string, EventDef> = Object.fromEntries(ROLE_ORDER.flatMap((r) => eventsByRole[r].map((e) => [e.id, e])))
+export const storyLoaded = (role: RoleId) => role in eventsByRole
+
+/** Load a life's events. Its run can be created and saved before this, but not played. */
+export async function loadStory(role: RoleId): Promise<void> {
+  if (storyLoaded(role)) return
+  const raw = (await PACKS[role]()).default as Raw
+  if (import.meta.env.DEV) {
+    const problems = validatePack(raw, ROLES[role], new Map(lessons.map((l) => [l.id, l.version])))
+    if (problems.length > 0) throw new Error(`Capiture content failed validation:\n${problems.join('\n')}`)
+  }
+  const events = (raw.events as Raw[]).map((e) => normalizeEvent(e, role))
+  for (const e of events) eventsById[e.id] = e
+  eventsByRole[role] = events
+}
 
 export const getEvent = (id: string): EventDef => {
   const e = eventsById[id]
-  if (!e) throw new Error(`Unknown event ${id}`)
+  if (!e) throw new Error(`Unknown event ${id}, or its story is not loaded`)
   return e
 }
-
-/** Events that can fill a chapter position, in authored order. */
-export const eventsAt = (role: RoleId, chapter: number, slot: number) => eventsByRole[role].filter((e) => e.chapter === chapter && e.slot === slot)
 
 export const CHAPTER_POSITIONS = [15, 15, 10] as const
 
@@ -123,11 +125,19 @@ export const lessons: Lesson[] = cat.lessons.map((l: Raw) => ({
   difficulty: l.difficulty,
   prerequisites: l.prerequisites ?? [],
   sourceIds: l.source_ids ?? [],
-  eventRefs: (l.event_refs ?? []).map((r: Raw) => ({ character: r.character, eventId: r.event_id, chapter: r.chapter, slot: r.slot, required: r.required })),
+  eventRefs: (l.event_refs ?? []).map((r: Raw) => ({ character: r.character, eventId: r.event_id, chapter: r.chapter, slot: r.slot, required: r.required, title: r.title, lessonId: l.id })),
 }))
 export const categories: Category[] = cat.categories.map((c: Raw) => ({ id: c.id, title: c.title, lessonIds: c.lesson_ids }))
 export const sources: Record<string, Source> = Object.fromEntries(cat.sources.map((s: Raw) => [s.id, { id: s.id, title: s.title, url: s.url }]))
 export const lessonsById: Record<string, Lesson> = Object.fromEntries(lessons.map((l) => [l.id, l]))
+
+/** Every event's place in its story, available before the story itself loads. */
+export const eventIndex: Record<string, EventRef> = Object.fromEntries(lessons.flatMap((l) => l.eventRefs.map((r) => [r.eventId, r])))
+// Ids follow authored order; run selection depends on that order staying the same.
+const indexInOrder = Object.values(eventIndex).sort((a, b) => (a.eventId < b.eventId ? -1 : 1))
+
+/** Events that can fill a chapter position, in authored order. */
+export const eventsAt = (role: RoleId, chapter: number, slot: number) => indexInOrder.filter((e) => e.character === role && e.chapter === chapter && e.slot === slot)
 
 /** The Library's levels, easiest first. Every lesson stays open; levels suggest an order. */
 export const LEVELS: { id: Difficulty; n: number; title: string; about: string }[] = [

@@ -1,5 +1,6 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useReducer, useState, type Dispatch, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useEffect, useMemo, useReducer, useRef, useState, type Dispatch, type ReactNode } from 'react'
 import { recordAccountAnswer } from '../lib/accountSession'
+import { loadStory, storyLoaded } from '../campaign/content'
 import type { RoleNames } from '../campaign/names'
 import { roleOfLife } from '../campaign/roles'
 import { createRun, type CampaignRun } from '../campaign/run'
@@ -7,6 +8,7 @@ import { newSeed } from '../campaign/selection'
 import { lifeOrder } from '../data/lives'
 import { loadSaved, readStoredProgress, writeSaved } from '../lib/saveStore'
 import { tabFromHash } from '../lib/tabHash'
+import { lifeUnlocked } from '../lib/unlock'
 import { markOnboardingSeen, markTutorialSeen, onboardingSeen, tutorialSeen } from '../lib/tutorialStore'
 import type { LifeId } from '../types/game'
 import { gameReducer, initialState, syncLives, type GameAction, type GameState } from './gameReducer'
@@ -58,14 +60,34 @@ export function GameProvider({ children }: { children: ReactNode }) {
     window.addEventListener('storage', onStorage)
     return () => window.removeEventListener('storage', onStorage)
   }, [])
+  const runs = useRef(state.runs)
+  useEffect(() => { runs.current = state.runs }, [state.runs])
+  const [story, setStory] = useState<'ready' | 'loading' | 'failed'>('ready')
+  const latest = useRef(0)
   const playerAction = useCallback((action: GameAction) => {
+    // Anything the player does while a story loads replaces that choice, so a late load never moves them.
+    const turn = ++latest.current
+    setStory('ready')
+    if (action.type === 'selectLife' && !storyLoaded(roleOfLife[action.lifeId]) && lifeUnlocked(runs.current, lifeOrder, action.lifeId)) {
+      const slow = setTimeout(() => { if (turn === latest.current) setStory('loading') }, 300)
+      loadStory(roleOfLife[action.lifeId]).then(
+        () => { if (turn === latest.current) { setStory('ready'); dispatch(action) } },
+        () => { if (turn === latest.current) setStory('failed') },
+      ).finally(() => clearTimeout(slow))
+      return
+    }
     if (action.type === 'learnAnswer') recordAccountAnswer(action.questionId, action.option)
     if (action.type === 'campaign' && action.step.op === 'answer') recordAccountAnswer(action.step.questionId, action.step.option)
     dispatch(action)
   }, [])
   return (
     <GameStateContext.Provider value={state}>
-      <GameDispatchContext.Provider value={playerAction}><>{!saved && <p role="alert" className="surface-reading m-2 p-3 font-bold">Your browser couldn’t save your latest changes. Keep this tab open and check your browser storage.</p>}{children}</></GameDispatchContext.Provider>
+      <GameDispatchContext.Provider value={playerAction}><>{!saved && <p role="alert" className="surface-reading m-2 p-3 font-bold">Your browser couldn’t save your latest changes. Keep this tab open and check your browser storage.</p>}{children}
+        <div role="status" className="fixed inset-x-4 top-20 z-50 mx-auto w-fit">
+          {story === 'loading' && <p className="surface-reading p-3 font-bold">Opening this story…</p>}
+          {story === 'failed' && <p className="surface-reading flex items-center gap-3 p-3 font-bold">This story couldn’t load. Check your connection.
+            <button type="button" className="btn-3d btn-parch min-h-11 px-4" onClick={() => location.reload()}>Reload</button></p>}
+        </div></></GameDispatchContext.Provider>
     </GameStateContext.Provider>
   )
 }

@@ -1,6 +1,6 @@
 import { calendars, dayLabel } from '../campaign/calendar'
 import { summerPlace } from '../campaign/callbacks'
-import { getEvent, lessonForEvent } from '../campaign/content'
+import { eventIndex, getEvent, lessonForEvent, storyLoaded } from '../campaign/content'
 import { eventDay } from '../campaign/engine'
 import { ACCOUNT_NAMES, ROLES, STAT_LABELS } from '../campaign/roles'
 import { arrearsTotal, bal, chapterOf, chapterStart, investmentValue, receivablesTotal, stat, type CampaignRun } from '../campaign/run'
@@ -23,6 +23,8 @@ export function runChapter(run: CampaignRun) {
 function situation(run: CampaignRun): string {
   if (run.finished)
     return run.role === 'college' ? 'Back at Riverbend State for sophomore year, with a year of real decisions behind you.' : 'The year is complete. Your road and notebook keep every decision.'
+  // Only the life on stage shows this, and its story is loaded by then.
+  if (!storyLoaded(run.role)) return ''
   const ev = getEvent(run.positions[run.index].eventId)
   const when = dayLabel(run.role, eventDay(ev), true)
   switch (run.role) {
@@ -59,4 +61,4 @@ export function lifeView(life: LifeSim, run: CampaignRun): LifeSim {
 export const cashLabel = (run: CampaignRun) => ACCOUNT_NAMES[ROLES[run.role].primaryAccount]
 
 export const runHistory = (run: CampaignRun): RoadEvent[] =>
-  run.history.map((h) => ({ title: h.title, choice: h.choiceLabel, lesson: lessonForEvent(getEvent(h.eventId)).title }))
+  run.history.map((h) => ({ title: h.title, choice: h.choiceLabel, lesson: lessonForEvent(eventIndex[h.eventId]).title }))

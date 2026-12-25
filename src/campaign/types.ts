@@ -86,7 +86,18 @@ export interface Lesson {
   difficulty: Difficulty
   prerequisites: string[]
   sourceIds: string[]
-  eventRefs: { character: RoleId; eventId: string; chapter: number; slot: number; required: boolean }[]
+  eventRefs: EventRef[]
+}
+
+/** Where an event sits in its story, and the lesson it teaches. */
+export interface EventRef {
+  character: RoleId
+  eventId: string
+  title: string
+  lessonId: string
+  chapter: number
+  slot: number
+  required: boolean
 }
 
 export interface Category {

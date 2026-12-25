@@ -1,13 +1,19 @@
 import assert from 'node:assert/strict'
 import { describe, it } from 'node:test'
+import adultRaw from '../content/adult-events.json'
+import athleteRaw from '../content/athlete-events.json'
+import businessRaw from '../content/business-events.json'
+import collegeRaw from '../content/college-v2-events.json'
 import catalogRaw from '../content/learn-catalog.json'
-import { RAW_PACKS, categories, eventsById, eventsByRole, getEvent, lessonForEvent, lessons, lessonsById } from '../content'
+import { categories, eventIndex, eventsAt, eventsByRole, getEvent, lessonForEvent, lessons, lessonsById } from '../content'
 import { ROLES } from '../roles'
 import { selectPositions } from '../selection'
 import { validateCatalog, validatePack } from '../validate'
 import { ALL_ROLES } from './helpers'
 
 const versions = new Map(lessons.map((l) => [l.id, l.version]))
+const RAW_PACKS = { college: collegeRaw, adult: adultRaw, business: businessRaw, athlete: athleteRaw }
+const allEvents = ALL_ROLES.flatMap((r) => eventsByRole[r]!)
 
 describe('campaign packs', () => {
   for (const role of ALL_ROLES) it(`${role} passes the runtime validator`, () => {
@@ -15,7 +21,7 @@ describe('campaign packs', () => {
   })
 
   for (const role of ALL_ROLES) it(`${role} has 70 events in 25/25/20 banks with 20 required (8/7/5)`, () => {
-    const evs = eventsByRole[role]
+    const evs = eventsByRole[role]!
     assert.strictEqual(new Set(evs.map((e) => e.id)).size, 70)
     assert.deepStrictEqual([1, 2, 3].map((c) => evs.filter((e) => e.chapter === c).length), [25, 25, 20])
     assert.deepStrictEqual([1, 2, 3].map((c) => evs.filter((e) => e.chapter === c && e.required).length), [8, 7, 5])
@@ -23,11 +29,11 @@ describe('campaign packs', () => {
   })
 
   it('has 280 events and 1,120 decisions in total', () => {
-    assert.equal((Object.keys(eventsById)).length, 280)
+    assert.equal((allEvents).length, 280)
   })
 
   for (const role of ALL_ROLES) it(`${role}: every event has a choice that spends nothing and links a catalog lesson`, () => {
-    for (const e of eventsByRole[role]) {
+    for (const e of eventsByRole[role]!) {
       assert.strictEqual(e.choices.some((c) => !c.money.some((m) => m.op === 'spend')), true)
       assert.notStrictEqual(lessonForEvent(e), undefined)
       assert.strictEqual(lessonForEvent(e).version, e.lessonVersion)
@@ -37,10 +43,15 @@ describe('campaign packs', () => {
   it('uses name tokens and no earlier planning names in protagonist text', () => {
     const tokens = { college: '{collegeName}', adult: '{adultName}', business: '{businessName}', athlete: '{athleteName}' }
     for (const role of ALL_ROLES) {
-      const text = eventsByRole[role].map((e) => e.scenario).join(' ')
+      const text = eventsByRole[role]!.map((e) => e.scenario).join(' ')
       assert.ok((text).includes(tokens[role]))
       assert.doesNotMatch(text, /\b(Jordan|Maya|Dev Patel|Marcus)\b/)
     }
+  })
+
+  for (const role of ALL_ROLES) it(`${role}: no two choices share the same outcome text`, () => {
+    const texts = eventsByRole[role]!.flatMap((e) => e.choices.map((c) => c.outcomeText))
+    assert.deepStrictEqual(texts.filter((t, i) => texts.indexOf(t) !== i), [])
   })
 
   it('starts college with zero debt and treats the $5,000 loan as hypothetical', () => {
@@ -65,7 +76,7 @@ describe('campaign packs', () => {
     badCat.lessons[2].quiz.pop()
     badCat.lessons[3].difficulty = 'hard'
     badCat.lessons[4].prerequisites = ['stocks']
-    const lessonOf = new Map(Object.values(eventsById).map((e) => [e.id, e.lessonId]))
+    const lessonOf = new Map(allEvents.map((e) => [e.id, e.lessonId]))
     const catErrors = validateCatalog(badCat, lessonOf)
     assert.strictEqual(catErrors.some((e) => e.includes('cycle')), true)
     assert.strictEqual(catErrors.some((e) => e.includes('two questions')), true)
@@ -75,6 +86,19 @@ describe('campaign packs', () => {
 })
 
 describe('Learn catalog', () => {
+  it('passes the runtime validator', () => {
+    assert.deepStrictEqual(validateCatalog(catalogRaw, new Map(allEvents.map((e) => [e.id, e.lessonId]))), [])
+  })
+
+  it('indexes every event exactly as its story has it, in the same order', () => {
+    assert.equal(Object.keys(eventIndex).length, allEvents.length)
+    for (const e of allEvents) {
+      assert.deepStrictEqual(eventIndex[e.id], { character: e.role, eventId: e.id, title: e.title, lessonId: e.lessonId, chapter: e.chapter, slot: e.slot, required: e.required })
+      const authored = eventsByRole[e.role]!.filter((x) => x.chapter === e.chapter && x.slot === e.slot).map((x) => x.id)
+      assert.deepStrictEqual(eventsAt(e.role, e.chapter, e.slot).map((x) => x.eventId), authored)
+    }
+  })
+
   it('puts every lesson in one of three levels, each with lessons', () => {
     for (const level of ['starter', 'builder', 'expert']) assert.ok(lessons.some((l) => l.difficulty === level), level)
     assert.strictEqual(lessons.every((l) => ['starter', 'builder', 'expert'].includes(l.difficulty)), true)
@@ -97,11 +121,11 @@ describe('Learn catalog', () => {
 
   it('links every related event back to an event that teaches the lesson', () => {
     for (const l of lessons) for (const ref of l.eventRefs) assert.strictEqual(getEvent(ref.eventId).lessonId, l.id)
-    for (const e of Object.values(eventsById)) assert.strictEqual(lessonsById[e.lessonId].eventRefs.some((r) => r.eventId === e.id), true)
+    for (const e of allEvents) assert.strictEqual(lessonsById[e.lessonId].eventRefs.some((r) => r.eventId === e.id), true)
   })
 
   it('shares one canonical lesson across lives instead of copies', () => {
-    const stocksUsers = new Set(Object.values(eventsById).filter((e) => e.lessonId === 'stocks').map((e) => e.role))
+    const stocksUsers = new Set(allEvents.filter((e) => e.lessonId === 'stocks').map((e) => e.role))
     assert.ok((stocksUsers.size) > 1)
     assert.equal((lessons.filter((l) => l.title === lessonsById.stocks.title)).length, 1)
   })
@@ -109,7 +133,7 @@ describe('Learn catalog', () => {
 
 describe('selection', () => {
   for (const role of ALL_ROLES) it(`${role}: 40 positions, 15/15/10, every required event, stable per seed`, () => {
-    const required = eventsByRole[role].filter((e) => e.required).map((e) => e.id)
+    const required = eventsByRole[role]!.filter((e) => e.required).map((e) => e.id)
     assert.deepStrictEqual(selectPositions(role, 7), selectPositions(role, 7))
     for (let seed = 1; seed < 40; seed++) {
       const pos = selectPositions(role, seed)

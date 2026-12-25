@@ -4,6 +4,7 @@ import { RivalPortrait, RivalTag, YouPortrait, YouTag } from '../components/comp
 import { useDuel } from '../components/compete/useDuel'
 import { Icon } from '../components/ui/Icon'
 import { currentLeague, daysUntilReset, DUEL_QUESTIONS, DUEL_SECONDS, leagueStore, XP_PER_CORRECT } from '../lib/league'
+import { settingsStore } from '../lib/settings'
 import { useGame } from '../state/GameProvider'
 
 /** The knowledge arena lobby: start a duel, see the weekly league. Duels run in an overlay. */
@@ -13,6 +14,7 @@ export function CompeteScreen() {
     currentLeague()
   }, [])
   const league = leagueStore.use()
+  const { duelMinutes } = settingsStore.use()
   const ctl = useDuel()
   const rows = [
     { key: 'me', name: account.username, xp: league.myXp, you: true },
@@ -73,7 +75,7 @@ export function CompeteScreen() {
               </li>
               <li className="flex items-center gap-3">
                 <Icon name="hourglass" className="h-6 w-6 shrink-0" />
-                {DUEL_SECONDS} seconds, starting when you&rsquo;re ready
+                {duelMinutes === 1 ? `${DUEL_SECONDS} seconds` : `${duelMinutes} minutes`}, starting when you&rsquo;re ready
               </li>
               <li className="flex items-center gap-3">
                 <Icon name="xp" className="h-6 w-6 shrink-0" />+{XP_PER_CORRECT} league XP per right answer

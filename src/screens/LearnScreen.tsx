@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { categories, getEvent, LEVELS, levelOf, lessonByKey, lessonKey, lessons, lessonsById, sources } from '../campaign/content'
+import { categories, LEVELS, levelOf, lessonByKey, lessonKey, lessons, lessonsById, sources } from '../campaign/content'
 import { totalCoins, type Mastery } from '../campaign/mastery'
 import { ROLES, ROLE_ORDER, lifeOfRole } from '../campaign/roles'
 import type { Difficulty, Lesson, RoleId } from '../campaign/types'
@@ -9,6 +9,8 @@ import { Portrait } from '../components/lobby/Portrait'
 import { Icon } from '../components/ui/Icon'
 import { ProgressBar } from '../components/ui/ProgressBar'
 import type { IconName } from '../components/world/sprites'
+import { lifeOrder } from '../data/lives'
+import { lifeUnlocked } from '../lib/unlock'
 import { useGame, useGameDispatch } from '../state/GameProvider'
 
 // The Learn library: every published lesson, browsable from the start, shelved
@@ -420,23 +422,26 @@ function LessonPage({ lesson, mastery, onBack, onOpen }: { lesson: Lesson; maste
                     <Portrait lifeId={lifeId} worldId={lives[lifeId].worldId} className="h-9 w-9 shrink-0 rounded-[8px] border-2 border-ink" />
                     <span className="min-w-0 flex-1 text-[13px] leading-tight font-bold text-ink">
                       <span className="block truncate">
-                        {lives[lifeId].name} · {getEvent(ref.eventId).title}
+                        {lives[lifeId].name} · {ref.title}
                       </span>
                       <span className="block font-semibold text-ink-soft">
                         Ch. {ref.chapter}, event {ref.slot} · {played ? 'played' : inRun ? 'in this run' : ref.required ? 'every run' : 'not in this run'}
                       </span>
                     </span>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        dispatch({ type: 'selectLife', lifeId })
-                        dispatch({ type: 'setTab', tab: 'life' })
-                      }}
-                      className="btn-3d btn-parch h-9 shrink-0 rounded-[8px] px-2 text-[12px] font-extrabold [--lip:3px]"
-                      aria-label={`Open ${lives[lifeId].name}'s road`}
-                    >
-                      Road
-                    </button>
+                    {lifeUnlocked(runs, lifeOrder, lifeId) ? (
+                      <button
+                        type="button"
+                        onClick={() => dispatch({ type: 'selectLife', lifeId, tab: 'life' })}
+                        className="btn-3d btn-parch h-9 shrink-0 rounded-[8px] px-2 text-[12px] font-extrabold [--lip:3px]"
+                        aria-label={`Open ${lives[lifeId].name}'s road`}
+                      >
+                        Road
+                      </button>
+                    ) : (
+                      <span className="flex shrink-0 items-center gap-1 text-[12px] font-extrabold text-ink-soft">
+                        <Icon name="lock" className="h-4 w-4" /> Locked
+                      </span>
+                    )}
                   </li>
                 )
               })}

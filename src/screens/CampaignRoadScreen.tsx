@@ -11,6 +11,7 @@ import { CharacterSelect } from '../components/lobby/CharacterSelect'
 import { CharacterSprite } from '../components/sprite/CharacterSprite'
 import { Icon } from '../components/ui/Icon'
 import { ProgressBar } from '../components/ui/ProgressBar'
+import { scrollBehavior } from '../lib/motion'
 import { ROAD_ASPECT, roadMaps, stopsAlong } from '../data/roadMaps'
 import { useActiveLife, useCampaign, useGameDispatch, useRoleNames } from '../state/GameProvider'
 
@@ -55,7 +56,7 @@ export function CampaignRoadScreen() {
       setViewChapter(liveChapter)
       return
     }
-    currentRef.current?.scrollIntoView({ block: 'center', behavior: 'smooth' })
+    currentRef.current?.scrollIntoView({ block: 'center', behavior: scrollBehavior() })
     currentRef.current?.focus({ preventScroll: true })
     setSelected(currentN)
   }

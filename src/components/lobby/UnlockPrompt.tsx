@@ -26,7 +26,7 @@ export function UnlockPrompt() {
           {life.archetype}
         </h2>
         <p className="text-[14px] font-semibold text-ink-soft">You finished Chapter 1, so the next life is open. Their story starts fresh.</p>
-        <button type="button" autoFocus onClick={() => dispatch({ type: 'goToUnlocked' })} className="btn-3d btn-gold btn-shine min-h-12 w-full gap-2 rounded-[12px] px-5">
+        <button type="button" autoFocus onClick={() => { dispatch({ type: 'dismissUnlock' }); dispatch({ type: 'selectLife', lifeId: life.id, tab: 'home' }) }} className="btn-3d btn-gold btn-shine min-h-12 w-full gap-2 rounded-[12px] px-5">
           <span className="txt-game text-lg leading-none">GO TO {life.archetype.toUpperCase()}</span>
           <Icon name="arrow" className="h-5 w-4" />
         </button>

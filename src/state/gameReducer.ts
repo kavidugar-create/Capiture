@@ -7,6 +7,7 @@ import type { AssetId } from '../campaign/types'
 import { sampleAccount } from '../data/account'
 import { shopItems, type Slot } from '../data/shop'
 import type { RoadEvent } from '../data/chapters'
+import { badgeGoals } from '../data/badges'
 import { lifeOrder, sampleLives } from '../data/lives'
 import { ONBOARDING_FINAL, onboardingSteps } from '../data/onboarding'
 import { TUTORIAL_FINAL, TUTORIAL_XP, tourSteps } from '../data/tutorial'
@@ -85,7 +86,7 @@ export type CampaignOp =
   | { op: 'summarySeen'; chapter: number }
 
 export type GameAction =
-  | { type: 'selectLife'; lifeId: LifeId }
+  | { type: 'selectLife'; lifeId: LifeId; tab?: TabId }
   | { type: 'setTab'; tab: TabId }
   | { type: 'openEvent' }
   | { type: 'closeEvent' }
@@ -111,7 +112,6 @@ export type GameAction =
   | { type: 'openShopItem'; itemId: string | null }
   | { type: 'shopFocusDone' }
   | { type: 'dismissUnlock' }
-  | { type: 'goToUnlocked' }
   | { type: 'grantCoins'; amount: number }
 
 const placeholderRuns = Object.fromEntries(lifeOrder.map((id) => [id, createRun(roleOfLife[id], 1)])) as Record<LifeId, CampaignRun>
@@ -151,9 +151,7 @@ export function syncLives(state: GameState): GameState {
   const earned = Math.max(0, lessonsCompleted - state.account.lessonsCompleted) * 25
   const account = earned ? grantXp(state.account, earned) : state.account
   const percent = Math.round(100 * lessonsCompleted / lessons.length)
-  const badges = [
-    { count: 1, name: 'First Lesson' }, { count: 10, name: 'Study Regular' }, { count: lessons.length, name: 'Library Scholar' },
-  ].filter(b => lessonsCompleted >= b.count).map(b => ({ id: 'lessons-' + b.count, name: b.name, description: b.count === 1 ? 'Completed a first lesson.' : 'Completed ' + b.count + ' lessons.' }))
+  const badges = badgeGoals.filter(b => lessonsCompleted >= b.count).map(b => ({ id: 'lessons-' + b.count, name: b.name, description: b.count === 1 ? 'Completed a first lesson.' : 'Completed ' + b.count + ' lessons.' }))
   return { ...state, lives, history, account: { ...account, fiCoins, lessonsCompleted, badges, mastery: { topic: 'Lessons completed', percent } } }
 }
 
@@ -228,8 +226,12 @@ const finishTutorial = (state: GameState, rewarded: boolean): GameState => ({
 
 export function gameReducer(state: GameState, action: GameAction): GameState {
   switch (action.type) {
-    case 'selectLife':
-      return lifeUnlocked(state.runs, lifeOrder, action.lifeId) ? { ...state, activeLifeId: action.lifeId } : state
+    case 'selectLife': {
+      if (!lifeUnlocked(state.runs, lifeOrder, action.lifeId)) return state
+      // Its story may have only just loaded, so its situation text is written now.
+      const selected = syncLives({ ...state, activeLifeId: action.lifeId })
+      return action.tab ? gameReducer(selected, { type: 'setTab', tab: action.tab }) : selected
+    }
     case 'setTab': {
       const moved = { ...state, tab: action.tab, eventOpen: false, learnFocus: action.tab === 'learn' ? state.learnFocus : null }
       // Opening the shop is what the "Visit the Shop" step asks for.
@@ -363,8 +365,6 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     }
     case 'dismissUnlock':
       return state.unlockPrompt ? { ...state, unlockPrompt: null } : state
-    case 'goToUnlocked':
-      return state.unlockPrompt ? { ...state, activeLifeId: state.unlockPrompt, unlockPrompt: null, tab: 'home', eventOpen: false } : state
     case 'grantCoins':
       return Number.isInteger(action.amount) && action.amount > 0 ? syncLives({ ...state, coinBase: state.coinBase + action.amount }) : state
     case 'shopGoal': {

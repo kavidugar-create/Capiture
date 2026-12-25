@@ -22,12 +22,12 @@ import { fillName, type RoleNames } from '../../campaign/names'
 import { ASSET_NAMES, formatUnits, portfolioValue, unitsHeld } from '../../campaign/portfolio'
 import { ACCOUNT_NAMES, ROLES, pricesOn } from '../../campaign/roles'
 import { arrearsTotal, bal, chapterOf, chapterStart, netWorth, stat, type CampaignRun, type CurrentEvent } from '../../campaign/run'
-import type { AssetId, ChoiceDef, EventDef, StatKey } from '../../campaign/types'
+import type { AssetId, ChoiceDef, EventDef } from '../../campaign/types'
 import { eventScene } from '../../data/eventScenes'
 import { useActiveLife, useCampaign, useGameDispatch, useRoleNames } from '../../state/GameProvider'
 import type { CampaignOp } from '../../state/gameReducer'
 import { useGame } from '../../state/GameProvider'
-import { LedgerLine, StatChips, statNames } from '../campaign/parts'
+import { LedgerLine, StatChips } from '../campaign/parts'
 import { LessonText, Question } from '../campaign/LessonView'
 import { Portrait } from '../lobby/Portrait'
 import { Icon } from '../ui/Icon'
@@ -102,6 +102,13 @@ export function CampaignEventModal({ onComplete }: { onComplete: () => void }) {
               <p className="surface-reading px-4 py-3 text-[15px] font-semibold">There is no event waiting right now.</p>
             ) : (
               <>
+                {/* Story first, so the lesson has a reason; the decision step repeats it with the exact terms. */}
+                {cur.stage === 'learn' && (
+                  <div className="surface-reading px-4 py-3.5">
+                    <p className="text-[16px] leading-relaxed font-semibold">{fillName(ev.scenario, names, run.role)}</p>
+                    <p className="mt-1.5 text-[13px] font-bold text-ink-soft">A short lesson first, then you decide what to do.</p>
+                  </div>
+                )}
                 <TransitionLedger run={run} cur={cur} ev={ev} step={step} />
                 {cur.stage === 'learn' && <LearnPhase ev={ev} cur={cur} mastery={mastery} step={step} />}
                 {cur.stage === 'decide' && <DecidePhase run={run} ev={ev} cur={cur} names={names} step={step} />}
@@ -458,7 +465,7 @@ function DecidePhase({ run, ev, cur, names, step }: { run: CampaignRun; ev: Even
       )}
 
       <h3 className="txt-game-sm text-center text-lg">What will you do?</h3>
-      <ul className="grid gap-3 sm:grid-cols-2" data-tour="choices">
+      <ul className={`grid gap-3 sm:grid-cols-2 ${picked ? 'items-start' : ''}`} data-tour="choices">
         {ev.choices.map((c, i) => (
           <ChoiceCard
             key={c.id}
@@ -510,7 +517,7 @@ function ChoiceCard({
         : { text: '$0', tone: 'bg-cash-500 text-ink' }
   const [why, setWhy] = useState(false)
   return (
-    <li className={open ? 'sm:col-span-2' : ''}>
+    <li>
       <div className={`flex h-full flex-col rounded-[14px] ${open ? 'ring-[3px] ring-brass-400' : ''}`}>
         <button
           type="button"
@@ -540,12 +547,11 @@ function ChoiceCard({
         </button>
         {open && (
           <div className="mt-2 rounded-[12px] border-2 border-ink bg-parch-100 px-3.5 py-3 text-ink">
-            {/* Stat effects stay hidden until the choice is made; the outcome shows them. */}
-            <p className="text-[14px] font-semibold">{choice.reason}</p>
-            <button type="button" onClick={() => setWhy((w) => !w)} aria-expanded={why} className="mt-2 text-[12px] font-extrabold text-xp-700 underline underline-offset-2">
+            {/* What the choice leads to stays hidden until it is made; the outcome explains it. */}
+            <button type="button" onClick={() => setWhy((w) => !w)} aria-expanded={why} className="text-[12px] font-extrabold text-xp-700 underline underline-offset-2">
               How certain is this?
             </button>
-            {why && <p className="text-[12px] font-semibold text-ink-soft">In this story every money amount shown here is exact. How the choice affects your stats is revealed after you decide. Real life is less predictable.</p>}
+            {why && <p className="text-[12px] font-semibold text-ink-soft">In this story every money amount shown here is exact. You find out how it turned out after you decide. Real life is less predictable.</p>}
             <button
               type="button"
               onClick={onConfirm}
@@ -606,15 +612,7 @@ function OutcomePhase({ run, ev, cur, step }: { run: CampaignRun; ev: EventDef; 
           <Icon name="xp" className="h-5 w-5" />
           Why it turned out this way
         </h3>
-        <p className="mt-1.5 text-[15px] leading-relaxed font-semibold text-parch-100">{choice.reason}</p>
-        {Object.keys(outcome.statChanges).length > 0 && (
-          <p className="mt-1 text-[13px] font-bold text-sage-300">
-            {(Object.keys(outcome.statChanges) as StatKey[])
-              .map((k) => `${statNames[k]} ${outcome.statChanges[k]! > 0 ? '+' : '−'}${Math.abs(outcome.statChanges[k]!)}`)
-              .join(' · ')}
-            : the full effect of this choice, with nothing hidden.
-          </p>
-        )}
+        <p className="mt-1.5 text-[15px] leading-relaxed font-semibold text-parch-100">{choice.outcomeText}</p>
       </div>
       {due.length > 0 && (
         <section className="rounded-[12px] border-[3px] border-ink bg-parch-100 px-4 py-3 text-ink" aria-labelledby="returns-h">

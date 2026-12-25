@@ -245,63 +245,72 @@
           "event_id": "W101",
           "chapter": 1,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "A Plan for Your Money"
         },
         {
           "character": "business",
           "event_id": "B101",
           "chapter": 1,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "A Plan for Your Money"
         },
         {
           "character": "athlete",
           "event_id": "P101",
           "chapter": 1,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "A Plan for Your Money"
         },
         {
           "character": "college",
           "event_id": "C101",
           "chapter": 1,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "A Room of Your Own"
         },
         {
           "character": "college",
           "event_id": "C108",
           "chapter": 1,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "The Club Fair"
         },
         {
           "character": "college",
           "event_id": "C109",
           "chapter": 1,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Friday Night Plans"
         },
         {
           "character": "college",
           "event_id": "C111",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "The Weekend Trip"
         },
         {
           "character": "college",
           "event_id": "C113",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "A Gift Within Reach"
         },
         {
           "character": "college",
           "event_id": "C302",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "A Big First Summer Purchase"
         }
       ]
     },
@@ -353,28 +362,32 @@
           "event_id": "W102",
           "chapter": 1,
           "slot": 2,
-          "required": true
+          "required": true,
+          "title": "Choosing an Account"
         },
         {
           "character": "business",
           "event_id": "B102",
           "chapter": 1,
           "slot": 2,
-          "required": true
+          "required": true,
+          "title": "Choosing an Account"
         },
         {
           "character": "athlete",
           "event_id": "P102",
           "chapter": 1,
           "slot": 2,
-          "required": true
+          "required": true,
+          "title": "Choosing an Account"
         },
         {
           "character": "college",
           "event_id": "C102",
           "chapter": 1,
           "slot": 2,
-          "required": true
+          "required": true,
+          "title": "Which Account Fits?"
         }
       ]
     },
@@ -426,35 +439,40 @@
           "event_id": "W103",
           "chapter": 1,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Gross Is Not Take-Home"
         },
         {
           "character": "business",
           "event_id": "B103",
           "chapter": 1,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Gross Is Not Take-Home"
         },
         {
           "character": "athlete",
           "event_id": "P103",
           "chapter": 1,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Gross Is Not Take-Home"
         },
         {
           "character": "college",
           "event_id": "C103",
           "chapter": 1,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Your First Paycheck"
         },
         {
           "character": "college",
           "event_id": "C303",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "The First Summer Pay Statement"
         }
       ]
     },
@@ -506,63 +524,72 @@
           "event_id": "W112",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Beyond the Sticker Price"
         },
         {
           "character": "business",
           "event_id": "B113",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Beyond the Sticker Price"
         },
         {
           "character": "athlete",
           "event_id": "P113",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Beyond the Sticker Price"
         },
         {
           "character": "college",
           "event_id": "C104",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "The Textbook Price Tag"
         },
         {
           "character": "college",
           "event_id": "C105",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Getting Around Campus"
         },
         {
           "character": "college",
           "event_id": "C106",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Do You Need the Bigger Plan?"
         },
         {
           "character": "college",
           "event_id": "C115",
           "chapter": 1,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Getting Home for Break"
         },
         {
           "character": "college",
           "event_id": "C121",
           "chapter": 1,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "The Winter Coat"
         },
         {
           "character": "college",
           "event_id": "C122",
           "chapter": 1,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "The New Phone Temptation"
         }
       ]
     },
@@ -614,21 +641,24 @@
           "event_id": "W113",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Priorities Can Differ"
         },
         {
           "character": "business",
           "event_id": "B115",
           "chapter": 1,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Priorities Can Differ"
         },
         {
           "character": "athlete",
           "event_id": "P115",
           "chapter": 1,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Priorities Can Differ"
         }
       ]
     },
@@ -680,35 +710,40 @@
           "event_id": "W115",
           "chapter": 1,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "The Repeating Charge"
         },
         {
           "character": "business",
           "event_id": "B116",
           "chapter": 1,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "The Repeating Charge"
         },
         {
           "character": "athlete",
           "event_id": "P116",
           "chapter": 1,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "The Repeating Charge"
         },
         {
           "character": "college",
           "event_id": "C112",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "The Subscription Trial"
         },
         {
           "character": "college",
           "event_id": "C311",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "The Summer Subscription Check"
         }
       ]
     },
@@ -760,35 +795,40 @@
           "event_id": "W107",
           "chapter": 1,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "A Cushion for Surprises"
         },
         {
           "character": "business",
           "event_id": "B107",
           "chapter": 1,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "A Cushion for Surprises"
         },
         {
           "character": "athlete",
           "event_id": "P107",
           "chapter": 1,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "A Cushion for Surprises"
         },
         {
           "character": "college",
           "event_id": "C107",
           "chapter": 1,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "The Laptop Goes Dark"
         },
         {
           "character": "college",
           "event_id": "C209",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "An Emergency Cushion Check"
         }
       ]
     },
@@ -840,35 +880,40 @@
           "event_id": "W116",
           "chapter": 1,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Saving for a Known Cost"
         },
         {
           "character": "business",
           "event_id": "B117",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Saving for a Known Cost"
         },
         {
           "character": "athlete",
           "event_id": "P117",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Saving for a Known Cost"
         },
         {
           "character": "college",
           "event_id": "C207",
           "chapter": 2,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "A Deposit Savings Goal"
         },
         {
           "character": "college",
           "event_id": "C319",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "The Return-to-Campus List"
         }
       ]
     },
@@ -920,49 +965,56 @@
           "event_id": "W117",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Time Has a Cost Too"
         },
         {
           "character": "business",
           "event_id": "B118",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Time Has a Cost Too"
         },
         {
           "character": "athlete",
           "event_id": "P118",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Time Has a Cost Too"
         },
         {
           "character": "college",
           "event_id": "C116",
           "chapter": 1,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Laundry Day Logistics"
         },
         {
           "character": "college",
           "event_id": "C119",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Tutoring or Another Shift?"
         },
         {
           "character": "college",
           "event_id": "C304",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Room to Rest"
         },
         {
           "character": "college",
           "event_id": "C312",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "A Proper Day Off"
         }
       ]
     },
@@ -1014,28 +1066,32 @@
           "event_id": "W110",
           "chapter": 1,
           "slot": 7,
-          "required": true
+          "required": true,
+          "title": "Borrowing Is Not Income"
         },
         {
           "character": "business",
           "event_id": "B110",
           "chapter": 1,
           "slot": 7,
-          "required": true
+          "required": true,
+          "title": "Borrowing Is Not Income"
         },
         {
           "character": "athlete",
           "event_id": "P110",
           "chapter": 1,
           "slot": 7,
-          "required": true
+          "required": true,
+          "title": "Borrowing Is Not Income"
         },
         {
           "character": "college",
           "event_id": "C110",
           "chapter": 1,
           "slot": 7,
-          "required": true
+          "required": true,
+          "title": "The Credit Card Table"
         }
       ]
     },
@@ -1087,21 +1143,24 @@
           "event_id": "W118",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Reports and Scores"
         },
         {
           "character": "business",
           "event_id": "B119",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Reports and Scores"
         },
         {
           "character": "athlete",
           "event_id": "P119",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Reports and Scores"
         }
       ]
     },
@@ -1154,21 +1213,24 @@
           "event_id": "W119",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "The Minimum Is Not the Total"
         },
         {
           "character": "business",
           "event_id": "B121",
           "chapter": 1,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "The Minimum Is Not the Total"
         },
         {
           "character": "athlete",
           "event_id": "P121",
           "chapter": 1,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "The Minimum Is Not the Total"
         }
       ]
     },
@@ -1220,35 +1282,40 @@
           "event_id": "W114",
           "chapter": 1,
           "slot": 9,
-          "required": true
+          "required": true,
+          "title": "Read the Whole Loan"
         },
         {
           "character": "business",
           "event_id": "B114",
           "chapter": 1,
           "slot": 9,
-          "required": true
+          "required": true,
+          "title": "Read the Whole Loan"
         },
         {
           "character": "athlete",
           "event_id": "P114",
           "chapter": 1,
           "slot": 9,
-          "required": true
+          "required": true,
+          "title": "Read the Whole Loan"
         },
         {
           "character": "college",
           "event_id": "C114",
           "chapter": 1,
           "slot": 9,
-          "required": true
+          "required": true,
+          "title": "The Small Payment Offer"
         },
         {
           "character": "college",
           "event_id": "C221",
           "chapter": 2,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Keeping Track of Borrowing"
         }
       ]
     },
@@ -1302,21 +1369,24 @@
           "event_id": "W121",
           "chapter": 1,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Rates, Fees, and Total Cost"
         },
         {
           "character": "business",
           "event_id": "B122",
           "chapter": 1,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Rates, Fees, and Total Cost"
         },
         {
           "character": "athlete",
           "event_id": "P122",
           "chapter": 1,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Rates, Fees, and Total Cost"
         }
       ]
     },
@@ -1368,21 +1438,24 @@
           "event_id": "W108",
           "chapter": 1,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Making a Repayment Plan"
         },
         {
           "character": "business",
           "event_id": "B123",
           "chapter": 1,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Making a Repayment Plan"
         },
         {
           "character": "athlete",
           "event_id": "P123",
           "chapter": 1,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Making a Repayment Plan"
         }
       ]
     },
@@ -1434,42 +1507,48 @@
           "event_id": "W120",
           "chapter": 1,
           "slot": 12,
-          "required": true
+          "required": true,
+          "title": "Pause and Verify"
         },
         {
           "character": "business",
           "event_id": "B120",
           "chapter": 1,
           "slot": 12,
-          "required": true
+          "required": true,
+          "title": "Pause and Verify"
         },
         {
           "character": "athlete",
           "event_id": "P120",
           "chapter": 1,
           "slot": 12,
-          "required": true
+          "required": true,
+          "title": "Pause and Verify"
         },
         {
           "character": "college",
           "event_id": "C120",
           "chapter": 1,
           "slot": 12,
-          "required": true
+          "required": true,
+          "title": "The Urgent Message"
         },
         {
           "character": "college",
           "event_id": "C210",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "The Scholarship Processing Fee"
         },
         {
           "character": "college",
           "event_id": "C213",
           "chapter": 2,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Guaranteed Double?"
         }
       ]
     },
@@ -1521,28 +1600,32 @@
           "event_id": "W122",
           "chapter": 1,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Protecting Account Access"
         },
         {
           "character": "business",
           "event_id": "B124",
           "chapter": 1,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Protecting Account Access"
         },
         {
           "character": "athlete",
           "event_id": "P124",
           "chapter": 1,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Protecting Account Access"
         },
         {
           "character": "college",
           "event_id": "C222",
           "chapter": 2,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Protecting Your Account"
         }
       ]
     },
@@ -1594,28 +1677,32 @@
           "event_id": "W104",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Withholding and the Final Bill"
         },
         {
           "character": "business",
           "event_id": "B202",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Withholding and the Final Bill"
         },
         {
           "character": "athlete",
           "event_id": "P106",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Withholding and the Final Bill"
         },
         {
           "character": "college",
           "event_id": "C305",
           "chapter": 3,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Your Tax Folder"
         }
       ]
     },
@@ -1667,49 +1754,56 @@
           "event_id": "W106",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Comparing an Offer"
         },
         {
           "character": "business",
           "event_id": "B203",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Comparing an Offer"
         },
         {
           "character": "athlete",
           "event_id": "P202",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Comparing an Offer"
         },
         {
           "character": "college",
           "event_id": "C202",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "The Higher Hourly Rate"
         },
         {
           "character": "college",
           "event_id": "C203",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "A Raise With More Responsibility"
         },
         {
           "character": "college",
           "event_id": "C223",
           "chapter": 2,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "The Internship Price Tag"
         },
         {
           "character": "college",
           "event_id": "C224",
           "chapter": 2,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Summer Work, Real Costs"
         }
       ]
     },
@@ -1761,21 +1855,24 @@
           "event_id": "W105",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Benefits Are Part of Compensation"
         },
         {
           "character": "business",
           "event_id": "B204",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Benefits Are Part of Compensation"
         },
         {
           "character": "athlete",
           "event_id": "P203",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Benefits Are Part of Compensation"
         }
       ]
     },
@@ -1827,28 +1924,32 @@
           "event_id": "W309",
           "chapter": 3,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "What Coverage Protects"
         },
         {
           "character": "business",
           "event_id": "B309",
           "chapter": 3,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "What Coverage Protects"
         },
         {
           "character": "athlete",
           "event_id": "P309",
           "chapter": 3,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "What Coverage Protects"
         },
         {
           "character": "college",
           "event_id": "C309",
           "chapter": 3,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "What Insurance Actually Does"
         }
       ]
     },
@@ -1900,21 +2001,24 @@
           "event_id": "W123",
           "chapter": 1,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Choosing a Deductible"
         },
         {
           "character": "business",
           "event_id": "B206",
           "chapter": 2,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Choosing a Deductible"
         },
         {
           "character": "athlete",
           "event_id": "P109",
           "chapter": 1,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Choosing a Deductible"
         }
       ]
     },
@@ -1966,21 +2070,24 @@
           "event_id": "W109",
           "chapter": 1,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Renting and Buying"
         },
         {
           "character": "business",
           "event_id": "B207",
           "chapter": 2,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Renting and Buying"
         },
         {
           "character": "athlete",
           "event_id": "P111",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Renting and Buying"
         }
       ]
     },
@@ -2032,21 +2139,24 @@
           "event_id": "W111",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Before You Sign"
         },
         {
           "character": "business",
           "event_id": "B209",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Before You Sign"
         },
         {
           "character": "athlete",
           "event_id": "P112",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Before You Sign"
         }
       ]
     },
@@ -2098,35 +2208,40 @@
           "event_id": "W125",
           "chapter": 1,
           "slot": 15,
-          "required": true
+          "required": true,
+          "title": "Review Before the Next Step"
         },
         {
           "character": "business",
           "event_id": "B125",
           "chapter": 1,
           "slot": 15,
-          "required": true
+          "required": true,
+          "title": "Review Before the Next Step"
         },
         {
           "character": "athlete",
           "event_id": "P125",
           "chapter": 1,
           "slot": 15,
-          "required": true
+          "required": true,
+          "title": "Review Before the Next Step"
         },
         {
           "character": "college",
           "event_id": "C125",
           "chapter": 1,
           "slot": 15,
-          "required": true
+          "required": true,
+          "title": "Home for the Holidays"
         },
         {
           "character": "college",
           "event_id": "C320",
           "chapter": 3,
           "slot": 10,
-          "required": true
+          "required": true,
+          "title": "Back at the Starting Line, Further Ahead"
         }
       ]
     },
@@ -2178,28 +2293,32 @@
           "event_id": "W201",
           "chapter": 2,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "Timing Can Change the Answer"
         },
         {
           "character": "business",
           "event_id": "B201",
           "chapter": 2,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "Timing Can Change the Answer"
         },
         {
           "character": "athlete",
           "event_id": "P201",
           "chapter": 2,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "Timing Can Change the Answer"
         },
         {
           "character": "college",
           "event_id": "C301",
           "chapter": 3,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "A Different Routine"
         }
       ]
     },
@@ -2251,28 +2370,32 @@
           "event_id": "W124",
           "chapter": 1,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "What Money Can Buy"
         },
         {
           "character": "business",
           "event_id": "B210",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "What Money Can Buy"
         },
         {
           "character": "athlete",
           "event_id": "P204",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "What Money Can Buy"
         },
         {
           "character": "college",
           "event_id": "C306",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Prices Have Changed"
         }
       ]
     },
@@ -2324,35 +2447,40 @@
           "event_id": "W205",
           "chapter": 2,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Soon or Later?"
         },
         {
           "character": "business",
           "event_id": "B205",
           "chapter": 2,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Soon or Later?"
         },
         {
           "character": "athlete",
           "event_id": "P205",
           "chapter": 2,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Soon or Later?"
         },
         {
           "character": "college",
           "event_id": "C208",
           "chapter": 2,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "Money for Soon, Money for Later"
         },
         {
           "character": "college",
           "event_id": "C307",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Keeping a Near-Term Goal Safe"
         }
       ]
     },
@@ -2404,21 +2532,24 @@
           "event_id": "W202",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Willing Versus Able"
         },
         {
           "character": "business",
           "event_id": "B211",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Willing Versus Able"
         },
         {
           "character": "athlete",
           "event_id": "P206",
           "chapter": 2,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Willing Versus Able"
         }
       ]
     },
@@ -2470,21 +2601,24 @@
           "event_id": "W203",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Growth on Earlier Growth"
         },
         {
           "character": "business",
           "event_id": "B213",
           "chapter": 2,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Growth on Earlier Growth"
         },
         {
           "character": "athlete",
           "event_id": "P207",
           "chapter": 2,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Growth on Earlier Growth"
         }
       ]
     },
@@ -2538,28 +2672,32 @@
           "event_id": "W208",
           "chapter": 2,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "Owning a Share"
         },
         {
           "character": "business",
           "event_id": "B208",
           "chapter": 2,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "Owning a Share"
         },
         {
           "character": "athlete",
           "event_id": "P208",
           "chapter": 2,
           "slot": 5,
-          "required": true
+          "required": true,
+          "title": "Owning a Share"
         },
         {
           "character": "college",
           "event_id": "C212",
           "chapter": 2,
           "slot": 7,
-          "required": true
+          "required": true,
+          "title": "What a Share Represents"
         }
       ]
     },
@@ -2611,28 +2749,32 @@
           "event_id": "W204",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Look at Total Return"
         },
         {
           "character": "business",
           "event_id": "B214",
           "chapter": 2,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Look at Total Return"
         },
         {
           "character": "athlete",
           "event_id": "P209",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Look at Total Return"
         },
         {
           "character": "college",
           "event_id": "C217",
           "chapter": 2,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "A Dividend Is Not Free Money"
         }
       ]
     },
@@ -2684,28 +2826,32 @@
           "event_id": "W206",
           "chapter": 2,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Lending Through a Bond"
         },
         {
           "character": "business",
           "event_id": "B216",
           "chapter": 2,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Lending Through a Bond"
         },
         {
           "character": "athlete",
           "event_id": "P210",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Lending Through a Bond"
         },
         {
           "character": "college",
           "event_id": "C308",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "What About Bonds?"
         }
       ]
     },
@@ -2759,21 +2905,24 @@
           "event_id": "W212",
           "chapter": 2,
           "slot": 7,
-          "required": true
+          "required": true,
+          "title": "What a Fund Holds"
         },
         {
           "character": "business",
           "event_id": "B212",
           "chapter": 2,
           "slot": 7,
-          "required": true
+          "required": true,
+          "title": "What a Fund Holds"
         },
         {
           "character": "athlete",
           "event_id": "P212",
           "chapter": 2,
           "slot": 7,
-          "required": true
+          "required": true,
+          "title": "What a Fund Holds"
         }
       ]
     },
@@ -2827,28 +2976,32 @@
           "event_id": "W215",
           "chapter": 2,
           "slot": 9,
-          "required": true
+          "required": true,
+          "title": "Spreading Exposure"
         },
         {
           "character": "business",
           "event_id": "B215",
           "chapter": 2,
           "slot": 9,
-          "required": true
+          "required": true,
+          "title": "Spreading Exposure"
         },
         {
           "character": "athlete",
           "event_id": "P215",
           "chapter": 2,
           "slot": 9,
-          "required": true
+          "required": true,
+          "title": "Spreading Exposure"
         },
         {
           "character": "college",
           "event_id": "C215",
           "chapter": 2,
           "slot": 9,
-          "required": true
+          "required": true,
+          "title": "One Basket or Many?"
         }
       ]
     },
@@ -2902,28 +3055,32 @@
           "event_id": "W218",
           "chapter": 2,
           "slot": 11,
-          "required": true
+          "required": true,
+          "title": "The Account and the Investment"
         },
         {
           "character": "business",
           "event_id": "B218",
           "chapter": 2,
           "slot": 11,
-          "required": true
+          "required": true,
+          "title": "The Account and the Investment"
         },
         {
           "character": "athlete",
           "event_id": "P218",
           "chapter": 2,
           "slot": 11,
-          "required": true
+          "required": true,
+          "title": "The Account and the Investment"
         },
         {
           "character": "college",
           "event_id": "C218",
           "chapter": 2,
           "slot": 11,
-          "required": true
+          "required": true,
+          "title": "The Account and What Goes Inside"
         }
       ]
     },
@@ -2977,35 +3134,40 @@
           "event_id": "W207",
           "chapter": 2,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Market or Limit?"
         },
         {
           "character": "business",
           "event_id": "B217",
           "chapter": 2,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Market or Limit?"
         },
         {
           "character": "athlete",
           "event_id": "P211",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Market or Limit?"
         },
         {
           "character": "college",
           "event_id": "C219",
           "chapter": 2,
           "slot": 12,
-          "required": false
+          "required": false,
+          "title": "Your First Simulated Order"
         },
         {
           "character": "college",
           "event_id": "C220",
           "chapter": 2,
           "slot": 12,
-          "required": false
+          "required": false,
+          "title": "A Small First Investment"
         }
       ]
     },
@@ -3057,28 +3219,32 @@
           "event_id": "W209",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Small Fees Add Up"
         },
         {
           "character": "business",
           "event_id": "B219",
           "chapter": 2,
           "slot": 12,
-          "required": false
+          "required": false,
+          "title": "Small Fees Add Up"
         },
         {
           "character": "athlete",
           "event_id": "P108",
           "chapter": 1,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Small Fees Add Up"
         },
         {
           "character": "college",
           "event_id": "C216",
           "chapter": 2,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "The Fee That Looks Tiny"
         }
       ]
     },
@@ -3130,28 +3296,32 @@
           "event_id": "W210",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Check the Source"
         },
         {
           "character": "business",
           "event_id": "B220",
           "chapter": 2,
           "slot": 12,
-          "required": false
+          "required": false,
+          "title": "Check the Source"
         },
         {
           "character": "athlete",
           "event_id": "P213",
           "chapter": 2,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Check the Source"
         },
         {
           "character": "college",
           "event_id": "C214",
           "chapter": 2,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "The Influencer's Favorite Stock"
         }
       ]
     },
@@ -3203,42 +3373,48 @@
           "event_id": "W211",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "A Price Move Is Not a Plan"
         },
         {
           "character": "business",
           "event_id": "B221",
           "chapter": 2,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "A Price Move Is Not a Plan"
         },
         {
           "character": "athlete",
           "event_id": "P214",
           "chapter": 2,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "A Price Move Is Not a Plan"
         },
         {
           "character": "college",
           "event_id": "C313",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "A Red Day on the Screen"
         },
         {
           "character": "college",
           "event_id": "C314",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "Should You Sell Everything?"
         },
         {
           "character": "college",
           "event_id": "C315",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "The Best Week Ever?"
         }
       ]
     },
@@ -3290,21 +3466,24 @@
           "event_id": "W225",
           "chapter": 2,
           "slot": 15,
-          "required": true
+          "required": true,
+          "title": "Accounts for a Future Goal"
         },
         {
           "character": "business",
           "event_id": "B225",
           "chapter": 2,
           "slot": 15,
-          "required": true
+          "required": true,
+          "title": "Accounts for a Future Goal"
         },
         {
           "character": "athlete",
           "event_id": "P225",
           "chapter": 2,
           "slot": 15,
-          "required": true
+          "required": true,
+          "title": "Accounts for a Future Goal"
         }
       ]
     },
@@ -3358,21 +3537,24 @@
           "event_id": "W213",
           "chapter": 2,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Understand the Match"
         },
         {
           "character": "business",
           "event_id": "B222",
           "chapter": 2,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Understand the Match"
         },
         {
           "character": "athlete",
           "event_id": "P216",
           "chapter": 2,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Understand the Match"
         }
       ]
     },
@@ -3426,21 +3608,24 @@
           "event_id": "W214",
           "chapter": 2,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Tax Timing in Retirement Accounts"
         },
         {
           "character": "business",
           "event_id": "B223",
           "chapter": 2,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Tax Timing in Retirement Accounts"
         },
         {
           "character": "athlete",
           "event_id": "P217",
           "chapter": 2,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Tax Timing in Retirement Accounts"
         }
       ]
     },
@@ -3494,21 +3679,24 @@
           "event_id": "W316",
           "chapter": 3,
           "slot": 8,
-          "required": true
+          "required": true,
+          "title": "A Mix That Fits the Goal"
         },
         {
           "character": "business",
           "event_id": "B316",
           "chapter": 3,
           "slot": 8,
-          "required": true
+          "required": true,
+          "title": "A Mix That Fits the Goal"
         },
         {
           "character": "athlete",
           "event_id": "P316",
           "chapter": 3,
           "slot": 8,
-          "required": true
+          "required": true,
+          "title": "A Mix That Fits the Goal"
         }
       ]
     },
@@ -3562,21 +3750,24 @@
           "event_id": "W216",
           "chapter": 2,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Returning to Your Intended Mix"
         },
         {
           "character": "business",
           "event_id": "B224",
           "chapter": 2,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Returning to Your Intended Mix"
         },
         {
           "character": "athlete",
           "event_id": "P219",
           "chapter": 2,
           "slot": 12,
-          "required": false
+          "required": false,
+          "title": "Returning to Your Intended Mix"
         }
       ]
     },
@@ -3628,21 +3819,24 @@
           "event_id": "W301",
           "chapter": 3,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "When Income Changes"
         },
         {
           "character": "business",
           "event_id": "B301",
           "chapter": 3,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "When Income Changes"
         },
         {
           "character": "athlete",
           "event_id": "P301",
           "chapter": 3,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "When Income Changes"
         }
       ]
     },
@@ -3694,21 +3888,24 @@
           "event_id": "W217",
           "chapter": 2,
           "slot": 10,
-          "required": false
+          "required": false,
+          "title": "Read What You Are Promising"
         },
         {
           "character": "business",
           "event_id": "B302",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Read What You Are Promising"
         },
         {
           "character": "athlete",
           "event_id": "P104",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Read What You Are Promising"
         }
       ]
     },
@@ -3759,21 +3956,24 @@
           "event_id": "W219",
           "chapter": 2,
           "slot": 12,
-          "required": false
+          "required": false,
+          "title": "Advice Has Terms Too"
         },
         {
           "character": "business",
           "event_id": "B303",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Advice Has Terms Too"
         },
         {
           "character": "athlete",
           "event_id": "P105",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Advice Has Terms Too"
         }
       ]
     },
@@ -3824,21 +4024,24 @@
           "event_id": "W220",
           "chapter": 2,
           "slot": 12,
-          "required": false
+          "required": false,
+          "title": "Revenue Is Not Profit"
         },
         {
           "character": "business",
           "event_id": "B104",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Revenue Is Not Profit"
         },
         {
           "character": "athlete",
           "event_id": "P220",
           "chapter": 2,
           "slot": 12,
-          "required": false
+          "required": false,
+          "title": "Revenue Is Not Profit"
         }
       ]
     },
@@ -3889,21 +4092,24 @@
           "event_id": "W221",
           "chapter": 2,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Costs That Move Differently"
         },
         {
           "character": "business",
           "event_id": "B105",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Costs That Move Differently"
         },
         {
           "character": "athlete",
           "event_id": "P221",
           "chapter": 2,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Costs That Move Differently"
         }
       ]
     },
@@ -3956,21 +4162,24 @@
           "event_id": "W222",
           "chapter": 2,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Covering the Costs"
         },
         {
           "character": "business",
           "event_id": "B304",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Covering the Costs"
         },
         {
           "character": "athlete",
           "event_id": "P222",
           "chapter": 2,
           "slot": 13,
-          "required": false
+          "required": false,
+          "title": "Covering the Costs"
         }
       ]
     },
@@ -4023,21 +4232,24 @@
           "event_id": "W223",
           "chapter": 2,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "A Price That Can Work"
         },
         {
           "character": "business",
           "event_id": "B106",
           "chapter": 1,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "A Price That Can Work"
         },
         {
           "character": "athlete",
           "event_id": "P223",
           "chapter": 2,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "A Price That Can Work"
         }
       ]
     },
@@ -4088,21 +4300,24 @@
           "event_id": "W224",
           "chapter": 2,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "An Invoice Is Not Cash"
         },
         {
           "character": "business",
           "event_id": "B108",
           "chapter": 1,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "An Invoice Is Not Cash"
         },
         {
           "character": "athlete",
           "event_id": "P224",
           "chapter": 2,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "An Invoice Is Not Cash"
         }
       ]
     },
@@ -4153,21 +4368,24 @@
           "event_id": "W302",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Funding the Gap"
         },
         {
           "character": "business",
           "event_id": "B109",
           "chapter": 1,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Funding the Gap"
         },
         {
           "character": "athlete",
           "event_id": "P302",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Funding the Gap"
         }
       ]
     },
@@ -4218,21 +4436,24 @@
           "event_id": "W303",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Borrowing or Sharing Ownership"
         },
         {
           "character": "business",
           "event_id": "B306",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Borrowing or Sharing Ownership"
         },
         {
           "character": "athlete",
           "event_id": "P303",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Borrowing or Sharing Ownership"
         }
       ]
     },
@@ -4285,21 +4506,24 @@
           "event_id": "W304",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "A Smaller Slice of a Changed Pie"
         },
         {
           "character": "business",
           "event_id": "B307",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "A Smaller Slice of a Changed Pie"
         },
         {
           "character": "athlete",
           "event_id": "P304",
           "chapter": 3,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "A Smaller Slice of a Changed Pie"
         }
       ]
     },
@@ -4350,21 +4574,24 @@
           "event_id": "W306",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Business Money and Personal Money"
         },
         {
           "character": "business",
           "event_id": "B111",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "Business Money and Personal Money"
         },
         {
           "character": "athlete",
           "event_id": "P306",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "Business Money and Personal Money"
         }
       ]
     },
@@ -4416,21 +4643,24 @@
           "event_id": "W305",
           "chapter": 3,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Setting Aside Is Not Paying Tax"
         },
         {
           "character": "business",
           "event_id": "B305",
           "chapter": 3,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Setting Aside Is Not Paying Tax"
         },
         {
           "character": "athlete",
           "event_id": "P305",
           "chapter": 3,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Setting Aside Is Not Paying Tax"
         }
       ]
     },
@@ -4481,21 +4711,24 @@
           "event_id": "W307",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "What Is Owned and Owed"
         },
         {
           "character": "business",
           "event_id": "B112",
           "chapter": 1,
           "slot": 8,
-          "required": false
+          "required": false,
+          "title": "What Is Owned and Owed"
         },
         {
           "character": "athlete",
           "event_id": "P307",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "What Is Owned and Owed"
         }
       ]
     },
@@ -4547,28 +4780,32 @@
           "event_id": "W308",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "What Matters From Here"
         },
         {
           "character": "business",
           "event_id": "B308",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "What Matters From Here"
         },
         {
           "character": "athlete",
           "event_id": "P308",
           "chapter": 3,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "What Matters From Here"
         },
         {
           "character": "college",
           "event_id": "C318",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "When Plans Change"
         }
       ]
     },
@@ -4620,21 +4857,24 @@
           "event_id": "W310",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Property Is an Investment Too"
         },
         {
           "character": "business",
           "event_id": "B310",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Property Is an Investment Too"
         },
         {
           "character": "athlete",
           "event_id": "P310",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Property Is an Investment Too"
         }
       ]
     },
@@ -4686,21 +4926,24 @@
           "event_id": "W311",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Giving With a Plan"
         },
         {
           "character": "business",
           "event_id": "B311",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Giving With a Plan"
         },
         {
           "character": "athlete",
           "event_id": "P311",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Giving With a Plan"
         }
       ]
     },
@@ -4752,28 +4995,32 @@
           "event_id": "W312",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Helping Without Overpromising"
         },
         {
           "character": "business",
           "event_id": "B312",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Helping Without Overpromising"
         },
         {
           "character": "athlete",
           "event_id": "P312",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Helping Without Overpromising"
         },
         {
           "character": "college",
           "event_id": "C310",
           "chapter": 3,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "Helping Without Overpromising"
         }
       ]
     },
@@ -4825,21 +5072,24 @@
           "event_id": "W313",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "Accessible When Needed"
         },
         {
           "character": "business",
           "event_id": "B313",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "Accessible When Needed"
         },
         {
           "character": "athlete",
           "event_id": "P313",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "Accessible When Needed"
         }
       ]
     },
@@ -4891,21 +5141,24 @@
           "event_id": "W314",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "The Too-Good Promise"
         },
         {
           "character": "business",
           "event_id": "B314",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "The Too-Good Promise"
         },
         {
           "character": "athlete",
           "event_id": "P314",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "The Too-Good Promise"
         }
       ]
     },
@@ -4959,21 +5212,24 @@
           "event_id": "W315",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "Measuring the Whole Result"
         },
         {
           "character": "business",
           "event_id": "B315",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "Measuring the Whole Result"
         },
         {
           "character": "athlete",
           "event_id": "P315",
           "chapter": 3,
           "slot": 7,
-          "required": false
+          "required": false,
+          "title": "Measuring the Whole Result"
         }
       ]
     },
@@ -5025,21 +5281,24 @@
           "event_id": "W317",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "Keeping Important Details Current"
         },
         {
           "character": "business",
           "event_id": "B317",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "Keeping Important Details Current"
         },
         {
           "character": "athlete",
           "event_id": "P317",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "Keeping Important Details Current"
         }
       ]
     },
@@ -5091,21 +5350,24 @@
           "event_id": "W318",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "A Clear Interest Example"
         },
         {
           "character": "business",
           "event_id": "B318",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "A Clear Interest Example"
         },
         {
           "character": "athlete",
           "event_id": "P318",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "A Clear Interest Example"
         }
       ]
     },
@@ -5157,21 +5419,24 @@
           "event_id": "W319",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "Know What Is Protected"
         },
         {
           "character": "business",
           "event_id": "B319",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "Know What Is Protected"
         },
         {
           "character": "athlete",
           "event_id": "P319",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "Know What Is Protected"
         }
       ]
     },
@@ -5223,21 +5488,24 @@
           "event_id": "W320",
           "chapter": 3,
           "slot": 10,
-          "required": true
+          "required": true,
+          "title": "A Sustainable Next Chapter"
         },
         {
           "character": "business",
           "event_id": "B320",
           "chapter": 3,
           "slot": 10,
-          "required": true
+          "required": true,
+          "title": "A Sustainable Next Chapter"
         },
         {
           "character": "athlete",
           "event_id": "P320",
           "chapter": 3,
           "slot": 10,
-          "required": true
+          "required": true,
+          "title": "A Sustainable Next Chapter"
         }
       ]
     },
@@ -5289,7 +5557,8 @@
           "event_id": "C117",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "A Scholarship Application"
         }
       ]
     },
@@ -5341,7 +5610,8 @@
           "event_id": "C118",
           "chapter": 1,
           "slot": 11,
-          "required": false
+          "required": false,
+          "title": "Selling What You No Longer Use"
         }
       ]
     },
@@ -5393,14 +5663,16 @@
           "event_id": "C123",
           "chapter": 1,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Before the First Final"
         },
         {
           "character": "college",
           "event_id": "C124",
           "chapter": 1,
           "slot": 14,
-          "required": false
+          "required": false,
+          "title": "Deadline Collision"
         }
       ]
     },
@@ -5452,7 +5724,8 @@
           "event_id": "C201",
           "chapter": 2,
           "slot": 1,
-          "required": true
+          "required": true,
+          "title": "What Your Aid Actually Covers"
         }
       ]
     },
@@ -5504,7 +5777,8 @@
           "event_id": "C204",
           "chapter": 2,
           "slot": 2,
-          "required": false
+          "required": false,
+          "title": "Learning a Skill for Work"
         }
       ]
     },
@@ -5556,14 +5830,16 @@
           "event_id": "C205",
           "chapter": 2,
           "slot": 3,
-          "required": true
+          "required": true,
+          "title": "Next Year's Address"
         },
         {
           "character": "college",
           "event_id": "C317",
           "chapter": 3,
           "slot": 9,
-          "required": false
+          "required": false,
+          "title": "Preparing for Next Year's Housing"
         }
       ]
     },
@@ -5615,7 +5891,8 @@
           "event_id": "C206",
           "chapter": 2,
           "slot": 4,
-          "required": false
+          "required": false,
+          "title": "The Roommate Agreement"
         }
       ]
     },
@@ -5667,7 +5944,8 @@
           "event_id": "C211",
           "chapter": 2,
           "slot": 6,
-          "required": false
+          "required": false,
+          "title": "A Side-Gig Offer"
         }
       ]
     },
@@ -5719,7 +5997,8 @@
           "event_id": "C225",
           "chapter": 2,
           "slot": 15,
-          "required": true
+          "required": true,
+          "title": "Choose Your Summer"
         }
       ]
     },
@@ -5771,7 +6050,8 @@
           "event_id": "C316",
           "chapter": 3,
           "slot": 8,
-          "required": true
+          "required": true,
+          "title": "A Plan Longer Than One Summer"
         }
       ]
     }
