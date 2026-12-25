@@ -102,6 +102,13 @@ export function CampaignEventModal({ onComplete }: { onComplete: () => void }) {
               <p className="surface-reading px-4 py-3 text-[15px] font-semibold">There is no event waiting right now.</p>
             ) : (
               <>
+                {/* Story first, so the lesson has a reason; the decision step repeats it with the exact terms. */}
+                {cur.stage === 'learn' && (
+                  <div className="surface-reading px-4 py-3.5">
+                    <p className="text-[16px] leading-relaxed font-semibold">{fillName(ev.scenario, names, run.role)}</p>
+                    <p className="mt-1.5 text-[13px] font-bold text-ink-soft">A short lesson first, then you decide what to do.</p>
+                  </div>
+                )}
                 <TransitionLedger run={run} cur={cur} ev={ev} step={step} />
                 {cur.stage === 'learn' && <LearnPhase ev={ev} cur={cur} mastery={mastery} step={step} />}
                 {cur.stage === 'decide' && <DecidePhase run={run} ev={ev} cur={cur} names={names} step={step} />}

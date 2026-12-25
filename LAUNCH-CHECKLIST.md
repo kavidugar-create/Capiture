@@ -31,8 +31,8 @@ Last updated: 2026-12-17 (rules section added).
 
 | Item | Status |
 |---|---|
-| Lesson appears before the story in every scene; consider story first | Open (design decision) |
-| The grown-up stories repeat the same four choices in many scenes, and about 30 scenes per story are "practice on paper" with no effect | Partly done: practice, advice, records and review scenes now each explain their own result; the choices and lack of effect are unchanged |
+| Lesson appeared before the story in every scene | Done: the story comes first, then the lesson and questions, then the decision |
+| The grown-up stories repeat the same four choices in many scenes, and about 30 scenes per story are "practice on paper" with no effect | Partly done: every scene now explains its own result; the repeated choice buttons and the lack of effect are unchanged |
 | No life matches a child's own age (allowance, first small job) | Open (design decision) |
 | Basketball Player, likely the favourite, unlocks last | Open (design decision) |
 | Progress can still be lost (Safari clears unused sites after about a week; shared school devices). Real fix needs accounts, which means collecting children's data | Open (needs a decision and qualified review) |
@@ -48,10 +48,10 @@ Last updated: 2026-12-17 (rules section added).
 | `#/showcase` art sheet now opens only in local development | Done |
 | Lessons and quizzes rewritten in easier words and sorted into Level 1 Starter, Level 2 Builder and Level 3 Expert (lesson median about grade 3.3, was 8.7; quizzes about grade 1.3, was 5.9). A qualified educator should still read them | Done (needs educator review) |
 | Story scenes in the Adult, Business and Athlete packs rewritten in plain words (scene median about grade 7–8.5, buttons about grade 2). College scenes and outcomes were later put in plain words too, with the same facts, prices and effects; 14 lowercase names fixed | Done, needs educator review |
-| Adult, Business and Athlete packs now have about 180 different outcomes across 280 choices (College has 280). The rest still repeat, mostly saving, bill and work scenes | Partly done; new text needs educator review |
+| Every story pack now has 280 different outcomes across its 280 choices | Done, needs educator review |
 | Daily Challenge now pays 10 FiCoins per correct answer (was 20); coins already earned are kept. It still follows the device clock | Done |
 | Streak, rival with a head start, and 60-second timer: check they suit young players (a 10-minute option exists) | Open (design decision) |
-| Main JavaScript file is about 1.1 MB, mostly the four story packs, which every life needs at startup. The compressed file grew from about 285 KB to 301 KB when the repeated story text was replaced, right at a common 300 KB guideline. Loading each story pack only when its life starts would bring it down | Measured, kept for now |
+| Main JavaScript file is about 1.1 MB, mostly the four story packs, which every life needs at startup. The compressed file grew from about 285 KB to 311 KB when the repeated story text was replaced, a little over a common 300 KB guideline. Loading each story pack only when its life starts would bring it down | Measured, kept for now |
 | Placeholder git identity ("Capiture local") on local commits | Open: set your own name and email |
 
 ## Already public

@@ -43,18 +43,9 @@ describe('campaign packs', () => {
     }
   })
 
-  it('gives every lesson its own outcome text in practice, advice, records and review scenes, and in all of college', () => {
-    for (const role of ALL_ROLES) {
-      const lessonFor = new Map<string, string>()
-      for (const e of eventsByRole[role]) {
-        if (role !== 'college' && !['practice', 'advice', 'records', 'review'].includes(e.mode)) continue
-        for (const c of e.choices) {
-          const owner = role === 'college' ? e.id + c.id : e.lessonId
-          assert.strictEqual(lessonFor.get(c.outcomeText) ?? owner, owner, `${e.id} ${c.id} repeats another scene`)
-          lessonFor.set(c.outcomeText, owner)
-        }
-      }
-    }
+  for (const role of ALL_ROLES) it(`${role}: no two choices share the same outcome text`, () => {
+    const texts = eventsByRole[role].flatMap((e) => e.choices.map((c) => c.outcomeText))
+    assert.deepStrictEqual(texts.filter((t, i) => texts.indexOf(t) !== i), [])
   })
 
   it('starts college with zero debt and treats the $5,000 loan as hypothetical', () => {

@@ -45,7 +45,7 @@ export function LifeCard({ life }: { life: LifeSim }) {
         <div className="min-w-0 flex-1">
           <h2 className="font-display truncate text-[22px] leading-tight text-ink">{life.name}</h2>
           <p className="text-[13px] font-bold text-ink-soft">
-            {life.archetype} · Age {life.age}
+            {life.archetype}, <span className="whitespace-nowrap">age {life.age}</span>
           </p>
         </div>
         <button
@@ -62,7 +62,7 @@ export function LifeCard({ life }: { life: LifeSim }) {
       {/* the life's money: green up, red owed, never FiCoins */}
       <div className="mx-3.5 grid grid-cols-3 divide-x-2 divide-dashed divide-parch-300 rounded-[10px] border-2 border-parch-300 bg-parch-100">
         <Money icon="cash" label={life.id === 'entrepreneur' ? 'Studio' : 'Checking'} value={life.cash} tone="text-cash-700" exact />
-        <Money icon="bill" label="Owed" value={life.debt} tone="text-ember-700" exact />
+        <Money icon="bill" label="Owed" value={life.debt} tone={life.debt > 0 ? 'text-ember-700' : 'text-ink'} exact />
         <Money icon="gem" label="Saved+" value={life.assets} tone="text-ink" exact />
       </div>
 

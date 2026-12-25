@@ -92,12 +92,12 @@ export function TopBar() {
               onClick={() => setMoneyOpen((o) => !o)}
               aria-expanded={moneyOpen}
               aria-label={`${life.name}'s money: ${formatMoneyExact(life.cash)} in ${accountLabel}. Show all accounts`}
-              className="flex h-9 items-center gap-2 rounded-[10px] border-[3px] border-ink bg-gradient-to-b from-[#2f9a55] to-cash-700 py-0.5 pr-2.5 pl-0.5 shadow-[inset_0_2px_0_rgb(255_255_255/0.3)] "
+              className="flex h-9 items-center gap-2 rounded-[10px] border-[3px] sm:h-11 border-ink bg-gradient-to-b from-[#2f9a55] to-cash-700 py-0.5 pr-2.5 pl-0.5 shadow-[inset_0_2px_0_rgb(255_255_255/0.3)] "
             >
               <Portrait lifeId={life.id} worldId={life.worldId} className="hidden h-7 w-7 rounded-[6px] border-2 border-ink min-[360px]:flex" />
               <span className="flex flex-col items-start leading-none">
-                <span className="hidden text-[10px] font-extrabold tracking-wide text-cash-300 uppercase sm:block">
-                  <span className="inline-block max-w-[7rem] truncate align-bottom">{life.name.split(' ')[0]}</span>&rsquo;s {accountLabel}
+                <span className="hidden text-[10px] leading-[11px] font-extrabold tracking-wide text-cash-300 uppercase sm:flex">
+                  <span className="max-w-[7rem] truncate">{life.name.split(' ')[0]}</span>&rsquo;s {accountLabel}
                 </span>
                 <span className="txt-game-sm text-[15px] leading-none tabular-nums lg:text-base">{Math.abs(cash) < 10000 ? formatMoneyExact(cash) : formatMoneyShort(cash)}</span>
               </span>
