@@ -23,7 +23,7 @@ import { force, newCtx, openAt, play, reconciles } from './helpers'
 const md = (m: number, d: number) => dayOfYear(m, d)
 const indexOf = (id: string) => chapterStart(getEvent(id).chapter) + getEvent(id).slot - 1
 const at = (role: RoleId, id: string, seed = 3, ctx: Ctx = newCtx(role, seed)) => openAt(force(ctx, id), indexOf(id), { shortfall: 'transfer' })
-const find = (role: RoleId, pred: (e: ReturnType<typeof getEvent>) => boolean) => eventsByRole[role].find(pred)!
+const find = (role: RoleId, pred: (e: ReturnType<typeof getEvent>) => boolean) => eventsByRole[role]!.find(pred)!
 
 describe('working adult', () => {
   it('starts with $900/$600, no debt, and a first-bill gap it asks about', () => {

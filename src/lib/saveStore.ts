@@ -1,5 +1,5 @@
 import { gameStorage } from './accountSession'
-import { eventsById, getEvent, lessonForEvent, lessonKey, lessons } from '../campaign/content'
+import { eventIndex, lessonForEvent, lessonKey, lessons } from '../campaign/content'
 import { COINS_PER_CORRECT, mergeMastery, receiptCoins, type Mastery, type MasteryRecord } from '../campaign/mastery'
 import { ROLES, roleOfLife } from '../campaign/roles'
 import type { CampaignRun, LedgerEntry } from '../campaign/run'
@@ -92,7 +92,7 @@ export function cleanName(name: unknown, fallback: string): string {
 }
 
 const remapQuestion = (eventId: string, oldQid: string) => {
-  const quiz = lessonForEvent(getEvent(eventId)).quiz
+  const quiz = lessonForEvent(eventIndex[eventId]).quiz
   const n = Number(oldQid.match(/Q(\d+)$/)?.[1] ?? 0)
   return quiz[n - 1]?.id
 }
@@ -106,8 +106,8 @@ export function rekeyMastery(old: Obj): Mastery {
   let out: Mastery = {}
   for (const rec of Object.values(old ?? {}) as Obj[]) {
     const firstEventId = rec?.firstEventId as string
-    if (!firstEventId || !eventsById[firstEventId]) continue
-    const lesson = lessonForEvent(getEvent(firstEventId))
+    if (!firstEventId || !eventIndex[firstEventId]) continue
+    const lesson = lessonForEvent(eventIndex[firstEventId])
     const receipts: MasteryRecord['receipts'] = {}
     for (const [qid, r] of Object.entries((rec.receipts ?? {}) as Obj)) {
       const id = remapQuestion(firstEventId, qid)
@@ -184,7 +184,7 @@ export function migrateCollegeRun(old: Obj): CampaignRun {
         detail: l.detail,
       }),
     ),
-    history: (old.history ?? []).map(({ conceptKey: _old, ...h }: Obj) => ({ ...h, lessonKey: lessonKey(lessonForEvent(getEvent(h.eventId))) })),
+    history: (old.history ?? []).map(({ conceptKey: _old, ...h }: Obj) => ({ ...h, lessonKey: lessonKey(lessonForEvent(eventIndex[h.eventId])) })),
     utilities: old.utilities ?? [],
     notices,
     tags: old.tags,
@@ -240,7 +240,7 @@ export function isPlayableRun(r: unknown, lifeId: LifeId): r is CampaignRun {
     isInt(run.rev) && run.rev >= 0 && isInt(run.seed) &&
     Array.isArray(run.positions) && run.positions.length === 40 &&
     run.positions.every((p, i) => p && p.chapter === (i < 15 ? 1 : i < 30 ? 2 : 3) && p.slot === (i % 15) + 1 &&
-      eventsById[p.eventId]?.role === role && eventsById[p.eventId].slot === p.slot && eventsById[p.eventId].chapter === p.chapter) &&
+      eventIndex[p.eventId]?.character === role && eventIndex[p.eventId].slot === p.slot && eventIndex[p.eventId].chapter === p.chapter) &&
     isInt(run.index) && run.index >= 0 && run.index <= 40 && run.finished === (run.index === 40) &&
     isInt(run.day) && integers(run.accounts) && Object.values(run.accounts).every(v => v >= 0) &&
     ROLES[role].accounts.every(a => isInt(run.accounts[a])) && integers(run.opening) &&
@@ -280,7 +280,7 @@ function cleanMastery(raw: unknown): Mastery {
     }
     out[key] = { receipts, acknowledged, completed: acknowledged.length === lesson.quiz.length,
       source: rec.source === 'learn' || rec.source === 'story' ? rec.source : 'migrated',
-      firstEventId: typeof rec.firstEventId === 'string' && eventsById[rec.firstEventId]?.role ? rec.firstEventId : undefined }
+      firstEventId: typeof rec.firstEventId === 'string' && eventIndex[rec.firstEventId] ? rec.firstEventId : undefined }
   }
   return out
 }

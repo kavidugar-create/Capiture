@@ -33,7 +33,7 @@ export function selectPositions(role: RoleId, seed: number): Position[] {
     for (let slot = 1; slot <= count; slot++) {
       const options = eventsAt(role, chapter, slot)
       const pick = options.find((e) => e.required) ?? options[Math.floor(next() * options.length)]
-      out.push({ chapter, slot, eventId: pick.id })
+      out.push({ chapter, slot, eventId: pick.eventId })
     }
   })
   return out

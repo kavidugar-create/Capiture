@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { afterEach, beforeEach, describe, it } from 'node:test'
+import '../../campaign/__tests__/helpers'
 import { lessonsById } from '../../campaign/content'
 import { createRun } from '../../campaign/run'
 import { gameReducer, initialState } from '../../state/gameReducer'

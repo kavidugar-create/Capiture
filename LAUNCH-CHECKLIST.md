@@ -51,7 +51,7 @@ Last updated: 2026-12-17 (rules section added).
 | Every story pack now has 280 different outcomes across its 280 choices | Done, needs educator review |
 | Daily Challenge now pays 10 FiCoins per correct answer (was 20); coins already earned are kept. It still follows the device clock | Done |
 | Streak, rival with a head start, and 60-second timer: check they suit young players (a 10-minute option exists) | Open (design decision) |
-| Main JavaScript file is about 1.1 MB, mostly the four story packs, which every life needs at startup. The compressed file grew from about 285 KB to 311 KB when the repeated story text was replaced, a little over a common 300 KB guideline. Loading each story pack only when its life starts would bring it down | Measured, kept for now |
+| Each story pack now loads when its life is chosen; College loads with the game. The main JavaScript file went from 311 KB to 197 KB compressed, and each story adds about 30 KB. A life that has not been opened since the page loaded needs a connection the first time | Done |
 | Placeholder git identity ("Capiture local") on local commits | Open: set your own name and email |
 
 ## Already public

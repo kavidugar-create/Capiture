@@ -86,7 +86,7 @@ export type CampaignOp =
   | { op: 'summarySeen'; chapter: number }
 
 export type GameAction =
-  | { type: 'selectLife'; lifeId: LifeId }
+  | { type: 'selectLife'; lifeId: LifeId; tab?: TabId }
   | { type: 'setTab'; tab: TabId }
   | { type: 'openEvent' }
   | { type: 'closeEvent' }
@@ -112,7 +112,6 @@ export type GameAction =
   | { type: 'openShopItem'; itemId: string | null }
   | { type: 'shopFocusDone' }
   | { type: 'dismissUnlock' }
-  | { type: 'goToUnlocked' }
   | { type: 'grantCoins'; amount: number }
 
 const placeholderRuns = Object.fromEntries(lifeOrder.map((id) => [id, createRun(roleOfLife[id], 1)])) as Record<LifeId, CampaignRun>
@@ -227,8 +226,12 @@ const finishTutorial = (state: GameState, rewarded: boolean): GameState => ({
 
 export function gameReducer(state: GameState, action: GameAction): GameState {
   switch (action.type) {
-    case 'selectLife':
-      return lifeUnlocked(state.runs, lifeOrder, action.lifeId) ? { ...state, activeLifeId: action.lifeId } : state
+    case 'selectLife': {
+      if (!lifeUnlocked(state.runs, lifeOrder, action.lifeId)) return state
+      // Its story may have only just loaded, so its situation text is written now.
+      const selected = syncLives({ ...state, activeLifeId: action.lifeId })
+      return action.tab ? gameReducer(selected, { type: 'setTab', tab: action.tab }) : selected
+    }
     case 'setTab': {
       const moved = { ...state, tab: action.tab, eventOpen: false, learnFocus: action.tab === 'learn' ? state.learnFocus : null }
       // Opening the shop is what the "Visit the Shop" step asks for.
@@ -362,8 +365,6 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
     }
     case 'dismissUnlock':
       return state.unlockPrompt ? { ...state, unlockPrompt: null } : state
-    case 'goToUnlocked':
-      return state.unlockPrompt ? { ...state, activeLifeId: state.unlockPrompt, unlockPrompt: null, tab: 'home', eventOpen: false } : state
     case 'grantCoins':
       return Number.isInteger(action.amount) && action.amount > 0 ? syncLives({ ...state, coinBase: state.coinBase + action.amount }) : state
     case 'shopGoal': {
