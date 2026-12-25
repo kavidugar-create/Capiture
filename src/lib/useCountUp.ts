@@ -1,7 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-
-const reducedMotion = () =>
-  typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+import { reducedMotion } from './motion'
 
 /** Rolls a displayed number toward its target, like a game counter. */
 export function useCountUp(target: number, duration = 700, initial = target) {

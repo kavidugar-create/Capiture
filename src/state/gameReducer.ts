@@ -7,6 +7,7 @@ import type { AssetId } from '../campaign/types'
 import { sampleAccount } from '../data/account'
 import { shopItems, type Slot } from '../data/shop'
 import type { RoadEvent } from '../data/chapters'
+import { badgeGoals } from '../data/badges'
 import { lifeOrder, sampleLives } from '../data/lives'
 import { ONBOARDING_FINAL, onboardingSteps } from '../data/onboarding'
 import { TUTORIAL_FINAL, TUTORIAL_XP, tourSteps } from '../data/tutorial'
@@ -151,9 +152,7 @@ export function syncLives(state: GameState): GameState {
   const earned = Math.max(0, lessonsCompleted - state.account.lessonsCompleted) * 25
   const account = earned ? grantXp(state.account, earned) : state.account
   const percent = Math.round(100 * lessonsCompleted / lessons.length)
-  const badges = [
-    { count: 1, name: 'First Lesson' }, { count: 10, name: 'Study Regular' }, { count: lessons.length, name: 'Library Scholar' },
-  ].filter(b => lessonsCompleted >= b.count).map(b => ({ id: 'lessons-' + b.count, name: b.name, description: b.count === 1 ? 'Completed a first lesson.' : 'Completed ' + b.count + ' lessons.' }))
+  const badges = badgeGoals.filter(b => lessonsCompleted >= b.count).map(b => ({ id: 'lessons-' + b.count, name: b.name, description: b.count === 1 ? 'Completed a first lesson.' : 'Completed ' + b.count + ' lessons.' }))
   return { ...state, lives, history, account: { ...account, fiCoins, lessonsCompleted, badges, mastery: { topic: 'Lessons completed', percent } } }
 }
 

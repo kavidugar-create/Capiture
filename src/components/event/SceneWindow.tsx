@@ -12,12 +12,15 @@ export function SceneWindow({ life, sceneId, npcs }: { life: LifeSim; sceneId: S
   // 5:1 strip of world, matched to the box so nothing crops unexpectedly. A scene can
   // ask for a taller strip to keep something like a hoop in view; past 104 tall the
   // world runs out of width, so the strip gets a little deeper than 5:1 instead.
-  const h = scene.windowTop === undefined ? 64 : y + 8 - scene.windowTop
+  const top = scene.windowTop ?? y - 56
+  // Someone standing nearer the front needs room for the role written under their feet.
+  const bottom = Math.max(y + 8, ...(npcs?.length ? scene.npcSpots.map((s) => s.y + 13) : []))
+  const h = bottom - top
   const w = Math.min(520, h * 5)
   return (
     <figure className="relative -mx-1 shrink-0 overflow-hidden rounded-[12px] border-[3px] border-ink">
       <svg
-        viewBox={`${Math.max(-100, Math.min(420 - w, x - w / 2))} ${y - h + 8} ${w} ${h}`}
+        viewBox={`${Math.max(-100, Math.min(420 - w, x - w / 2))} ${top} ${w} ${h}`}
         preserveAspectRatio="xMidYMax slice"
         shapeRendering="crispEdges"
         className="block w-full"

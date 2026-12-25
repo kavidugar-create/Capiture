@@ -4,6 +4,7 @@ import { homedir } from 'node:os'
 import { dirname, extname, join, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { execFileSync } from 'node:child_process'
+import { X509Certificate } from 'node:crypto'
 import { openAccounts, RequestError } from './accounts.mjs'
 
 process.umask(0o077)
@@ -21,7 +22,8 @@ if (command === 'invite') {
   if (!existsSync(join(app, 'index.html'))) throw Error('Build the website first with npm run build.')
   const cert = join(directory, 'capiture-server.pem')
   const key = join(directory, 'localhost-key.pem')
-  if (!existsSync(cert)) {
+  // An expired certificate is replaced; the browser will ask to trust the new one.
+  if (!existsSync(cert) || new X509Certificate(readFileSync(cert)).validToDate < new Date()) {
     if (!existsSync(key)) {
       writeFileSync(key, execFileSync('openssl', ['genpkey', '-algorithm', 'RSA', '-pkeyopt', 'rsa_keygen_bits:3072'], { stdio: ['ignore', 'pipe', 'ignore'] }), { mode: 0o600, flag: 'wx' })
     }
@@ -29,7 +31,7 @@ if (command === 'invite') {
       '-subj', '/CN=Capiture Local Preview', '-addext', 'subjectAltName=IP:127.0.0.1',
       '-addext', 'basicConstraints=critical,CA:FALSE', '-addext', 'keyUsage=critical,digitalSignature,keyEncipherment',
       '-addext', 'extendedKeyUsage=serverAuth'])
-    writeFileSync(cert, pem, { mode: 0o600, flag: 'wx' })
+    writeFileSync(cert, pem, { mode: 0o600 })
   }
   const port = Number(process.env.CAPITURE_PORT || 8443)
   const origin = 'https://127.0.0.1:' + port

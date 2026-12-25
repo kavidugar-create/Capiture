@@ -18,6 +18,7 @@ import {
   type Slot,
 } from '../data/shop'
 import { formatNumber } from '../lib/format'
+import { scrollBehavior } from '../lib/motion'
 import { purchase, readStoredProgress, type PurchaseOutcome } from '../lib/saveStore'
 import { ensureAsset, useAsset } from '../lib/shopAssets'
 import { goalStatus, spentCoins, type GoalStatus, type Loadout } from '../lib/shopStore'
@@ -44,7 +45,7 @@ const rarityTone: Record<Rarity, string> = {
 
 function RarityChip({ rarity }: { rarity: Rarity }) {
   return (
-    <span className={`inline-flex items-center rounded-full border-2 bg-black/70 px-1.5 py-px text-[11px] leading-tight font-extrabold ${rarityTone[rarity]}`}>
+    <span className={`inline-flex items-center self-start rounded-full border-2 bg-black/70 px-1.5 py-px text-[11px] leading-tight font-extrabold ${rarityTone[rarity]}`}>
       {rarityLabel[rarity]}
     </span>
   )
@@ -295,9 +296,8 @@ export function ShopScreen() {
   }, [shopFocus, owned, dispatch])
 
   const changeGoal = () => {
-    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     const tab = tabRefs.current[category]
-    tab?.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' })
+    tab?.scrollIntoView({ block: 'center', behavior: scrollBehavior() })
     tab?.focus({ preventScroll: true })
   }
 
@@ -336,8 +336,7 @@ export function ShopScreen() {
     setNotice(null)
     setPreviewId((p) => (p === item.id ? null : item.id))
     if (window.matchMedia('(max-width: 1023px)').matches) {
-      const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      stageRef.current?.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' })
+      stageRef.current?.scrollIntoView({ block: 'start', behavior: scrollBehavior() })
     }
   }
 

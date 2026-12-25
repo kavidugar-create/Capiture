@@ -46,10 +46,11 @@ export function TopBar() {
             <span className="txt-game-sm relative text-lg leading-none lg:text-xl">{account.knowledgeLevel}</span>
             <span className="sr-only">Knowledge level</span>
           </span>
-          <div className="-ml-3">
-            <div className="bar-track h-6 w-14 pl-2.5 min-[340px]:w-[4.25rem] min-[420px]:w-24 sm:w-36 lg:w-44">
+          {/* Phones have no room for the bar beside the coins and cash; Profile shows it. */}
+          <div className="-ml-3 hidden sm:block">
+            <div className="bar-track h-6 w-24 pl-2.5 md:w-36 lg:w-44">
               <div className="bar-fill bg-gradient-to-b from-[#5fd0f2] to-xp-500" style={{ width: `${xpPct}%` }} />
-              <span className="txt-game-sm absolute inset-0 flex items-center justify-center pl-2 text-[10px] leading-none tabular-nums min-[340px]:text-[11px] min-[420px]:text-[12px]">
+              <span className="txt-game-sm absolute inset-0 flex items-center justify-center pl-2 text-[12px] leading-none tabular-nums">
                 {account.xp}/{account.xpToNext}
                 <span className="ml-1 hidden sm:inline">XP</span>
               </span>
@@ -80,7 +81,7 @@ export function TopBar() {
             <div className="flex h-8 items-center rounded-full border-[3px] border-ink bg-ink/70 pr-1 pl-2 min-[380px]:-ml-1.5 min-[380px]:rounded-l-none min-[380px]:border-l-0 min-[380px]:pl-3">
               <span className="txt-game-sm text-[15px] leading-none tabular-nums lg:text-base">{formatNumber(account.fiCoins)}</span>
               <span className="ml-1 hidden text-[11px] font-extrabold text-brass-300 lg:inline">FiCoins</span>
-              <Icon name="coin" className="-mr-2.5 ml-1 h-7 w-7 drop-shadow min-[400px]:-mr-3 min-[400px]:ml-1.5 min-[400px]:h-8 min-[400px]:w-8-[0_2px_0_rgb(0_0_0/0.4)]" label="FiCoins" />
+              <Icon name="coin" className="-mr-2.5 ml-1 h-7 w-7 drop-shadow min-[400px]:-mr-3 min-[400px]:ml-1.5 min-[400px]:h-8 min-[400px]:w-8" label="FiCoins" />
             </div>
           </div>
 

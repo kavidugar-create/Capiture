@@ -55,6 +55,11 @@ export default function App() {
   useLayoutEffect(() => {
     for (const [k, v] of Object.entries(themeVars(themeId))) document.documentElement.style.setProperty(k, String(v))
   }, [themeId])
+  // Each page opens at its top; the Life Road then scrolls to the current event itself.
+  useLayoutEffect(() => {
+    // Braces matter: newer browsers return a promise from scrollTo, which React would try to run as a clean-up.
+    window.scrollTo(0, 0)
+  }, [tab])
   // Bumped after each event so the character on stage can react.
   const [reactKey, setReactKey] = useState(0)
 
